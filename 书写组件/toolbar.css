@@ -1,0 +1,30 @@
+@media screen {
+  .sx-ready #multiquiz td.q input[inputmode="decimal"] { width:8ch; max-width:100%; box-sizing:border-box }
+  .sx-ready body { padding-bottom:calc(var(--sx-bar-height,56px) + 12px) }
+  .sx-ready body > aside { padding-bottom:calc(var(--sx-bar-height,56px) + 12px); box-sizing:border-box }
+  .sx-ready body > :is(.back-top,.backtop,.scrolltop,#topbutton,button#top,#toTop,#topbtn,#toast) { bottom:calc(var(--sx-bar-height,56px) + 12px) }
+}
+[data-sx-toolbar] { position:fixed; z-index:2147483000; inset:auto 0 0; padding:6px max(8px,env(safe-area-inset-right)) max(6px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left)); background:#f2f5fa; color:#1f334d; border-top:1px solid #bac7d6; box-shadow:0 1px 5px #162d4812; font:15px/1.3 "PingFang SC","Microsoft YaHei",sans-serif; display:flex; justify-content:center; flex-wrap:wrap; align-items:center; gap:4px 8px; box-sizing:border-box }
+[data-sx-toolbar] .sx-group { display:inline-flex; align-items:center; gap:2px }
+[data-sx-toolbar] .sx-index,[data-sx-toolbar] button { appearance:none; background:transparent; color:#2e415a; border:1px solid transparent; border-radius:7px; display:inline-flex;align-items:center;justify-content:center;gap:3px;text-decoration:none;box-sizing:border-box;padding:8px 9px; margin:0; font:inherit; font-weight:550; min-height:40px; min-width:38px; box-shadow:none; touch-action:manipulation; cursor:pointer; white-space:nowrap }
+[data-sx-toolbar] .sx-index:hover,[data-sx-toolbar] button:hover { background:#e5ebf4 }
+[data-sx-toolbar] .sx-index:focus-visible,[data-sx-toolbar] button:focus-visible { outline:2px solid #1c58b0; outline-offset:1px }
+[data-sx-toolbar] button[aria-pressed="true"] { background:#dce8fb; color:#184682; border-color:#7399d6 }
+[data-sx-toolbar] button:disabled { color:#697789; opacity:.55; cursor:default }
+[data-sx-toolbar] .sx-colors { position:relative }
+[data-sx-toolbar] .sx-palette { position:absolute; right:0; top:calc(100% + 7px); display:flex; gap:3px; padding:5px; border:1px solid #abbaca; border-radius:8px; background:white; box-shadow:0 6px 16px #13335124 }
+[data-sx-toolbar] .sx-swatch { display:inline-block; width:16px; height:16px; border:1px solid #0003; background:var(--swatch); border-radius:50%; vertical-align:-2px }
+[data-sx-toolbar] .sx-current-color { display:flex; align-items:center; gap:5px }
+[data-sx-toolbar] [hidden],.sx-toast[hidden] { display:none!important }
+.sx-toast { position:fixed; z-index:2147483001; right:12px; bottom:calc(var(--sx-bar-height) + 8px); max-width:min(90vw,360px); background:#21354c; color:white; border-radius:6px; padding:9px 14px; font:14px/1.5 "PingFang SC",sans-serif; box-shadow:0 2px 10px #162d4825; pointer-events:none }
+@media(max-width:760px) {
+  [data-sx-toolbar] { gap:2px 5px; padding:4px 4px max(4px,env(safe-area-inset-bottom)) }
+  [data-sx-toolbar] .sx-index,[data-sx-toolbar] button { padding:5px 7px; min-height:36px; min-width:32px; font-size:14px }
+}
+@media print { [data-sx-toolbar],.sx-toast { display:none!important } }
+body.sx-writing [data-sx-content] { touch-action:pan-y pinch-zoom; -webkit-user-select:none; user-select:none; -webkit-touch-callout:none }
+[data-sx-toolbar] .sx-palette { position:fixed; top:auto; right:auto; display:grid; grid-template-columns:repeat(4,1fr); width:min(212px,96vw); padding:8px }
+[data-sx-toolbar] .sx-palette button { min-height:42px }
+[data-sx-toolbar] .sx-widths { grid-column:1/-1; display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid #d6dee8; padding-top:4px }
+.sx-preview-line { grid-column:1/-1; height:var(--sample-width); background:var(--swatch); border-radius:4px; margin:9px 10px }
+.sx-preview-line { opacity:var(--sample-opacity,1) }

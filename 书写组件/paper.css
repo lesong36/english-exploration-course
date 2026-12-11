@@ -1,0 +1,10 @@
+.sx-paper{display:none}
+body.sx-writing .sx-paper{display:block;margin:6px 0 16px}
+.sx-paper-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:2px 0}
+.sx-paper-controls button,.sx-paper-controls select{margin:0;min-height:40px;padding:6px 13px;border:1px solid #b1c6d7;border-radius:7px;background:#f4f8fb;color:#244563;font:500 14px/1.4 system-ui,sans-serif;cursor:pointer}
+.sx-paper-controls button[aria-expanded="true"]{background:#e0ebf6;border-color:#7798b7}
+.sx-paper-surface{position:relative;isolation:isolate;width:100%;height:clamp(180px,25vh,260px);box-sizing:border-box;margin-top:5px;border:1px solid #b7c6d2;border-radius:5px;background-color:#fffefa}
+.sx-paper-surface[data-format="grid"]{background-image:linear-gradient(to right,#89a8c039 1px,transparent 1px),linear-gradient(to bottom,#89a8c039 1px,transparent 1px);background-size:20px 20px}
+.sx-paper [hidden]{display:none!important}
+
+body.sx-writing :is([hidden],.quiz-hidden) + .sx-paper {display:none}

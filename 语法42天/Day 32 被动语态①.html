@@ -1,0 +1,2849 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Day 32｜改变观察角度：主动语态与被动语态</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}body{margin:0;background:#f7f8fa;color:#263344;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;font-size:16px;line-height:1.8}aside{position:fixed;inset:0 auto 0 0;width:295px;background:#fff;border-right:1px solid #dde3eb;display:flex;flex-direction:column;z-index:10;padding:18px 12px;transition:transform .2s}aside h2{font-size:17px;margin:0;color:#29486a}aside nav{overflow-y:auto;flex:1;margin-top:10px;overscroll-behavior:contain}nav details{border-bottom:1px solid #edf0f3;padding:4px 0}nav summary{cursor:pointer;list-style:none;display:flex;gap:4px;align-items:baseline}nav summary::before{content:'▸';color:#8592a3}nav details[open] summary::before{content:'▾'}nav a{display:block;color:#4e6074;text-decoration:none;padding:5px 7px;border-radius:5px;font-size:12px;line-height:1.55}nav summary a{flex:1;font-weight:600}nav details>a{padding-left:23px}nav a.active{background:#dfebfc;color:#245db3;font-weight:700}nav a:hover{background:#eef4f9}.navtop{display:flex;align-items:center;justify-content:space-between;gap:6px}.navmeta{font-size:12px;color:#637589;margin-top:12px}.progress{height:7px;background:#e6ecf3;border-radius:8px;overflow:hidden}.progress i{display:block;height:100%;background:#5486cf;width:0;transition:width .2s}.toolbar{position:sticky;top:0;z-index:8;background:rgba(247,248,250,.96);border-bottom:1px solid #e0e5eb;display:flex;align-items:center;gap:12px;padding:10px 24px;margin-left:295px;min-height:51px}.toolbar span{font-size:13px;color:#596b7e;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}main{margin-left:295px;padding:25px 38px 80px;max-width:1250px}.page{max-width:840px;margin:auto;background:#fff;padding:34px 42px 56px;border:1px solid #e1e5eb;border-radius:16px;box-shadow:0 4px 18px #142c4610}body.hide-nav aside{transform:translateX(-100%)}body.hide-nav main,body.hide-nav .toolbar{margin-left:0}h1{font-size:30px;line-height:1.4;letter-spacing:-.5px;color:#234666;margin:0 0 12px}h2{font-size:24px;line-height:1.45;color:#294e75;margin:52px 0 20px;border-top:1px solid #e2e7ec;padding-top:24px}h3{font-size:18px;line-height:1.5;color:#355d83;margin:30px 0 10px}p{margin:10px 0}strong{color:#254a75}hr{border:0;border-top:1px solid #e1e6ec;margin:30px 0}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;margin:14px 0 24px;table-layout:auto}td,th{text-align:left;padding:9px 11px;border-bottom:1px solid #e3e8ee;overflow-wrap:anywhere;vertical-align:top}th{background:#eaf0f7;color:#29496a}tr:nth-child(even) td{background:#f7f9fb}.blocks{display:flex;align-items:stretch;gap:7px;flex-wrap:wrap;margin:12px 0}.tile{border-radius:8px;padding:12px 10px;min-width:64px;text-align:center;flex:1;font-size:15px;line-height:1.5;overflow-wrap:anywhere}.tile small{font-size:12px;display:block;margin-top:5px;font-weight:400}.green{background:#dff2e5;color:#24623c}.blue{background:#dfebfc;color:#245db3}.orange{background:#fce8d5;color:#b45a19}.gray{background:#edf1f5;color:#435269}.purple{background:#e8e3f3;color:#625280}.red{background:#fce1e1;color:#b33f42}.formula{border:1px solid #b7cce8;background:#f3f7fc;color:#214d8c;padding:14px;text-align:center;border-radius:8px;font-size:20px;font-weight:650;margin:15px 0}.diagram{width:100%;max-width:550px;height:auto;display:block;margin:15px auto;color:#263344}.diagram text{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}.two>div{border:1px solid #e1e6ec;border-radius:12px;padding:12px;text-align:center}.step{display:flex;gap:14px;align-items:center;border-bottom:1px solid #e1e6ec;margin:10px 0;padding:12px 0}.step svg{width:110px;flex:none;margin:0}.step p{margin:3px 0}.arrow{text-align:center;color:#8592a3}.lab{border:1px solid #dce3ed;border-radius:13px;padding:18px;margin:20px 0;background:#fff;box-shadow:0 2px 8px #254b7510}.lab h3{margin:0 0 8px;color:#263f5c}.muted,small{color:#617085;font-size:13px}.question{padding:13px 0;border-bottom:1px solid #e4e8ee}.question>div:first-child{font-weight:600}.option{display:flex;align-items:baseline;gap:8px;margin:5px 0;cursor:pointer;padding:3px 6px;border-radius:6px}.option:hover{background:#eef4fb}input[type=radio],input[type=checkbox]{accent-color:#356db4;flex:none;width:16px;height:16px}input[type=text],select,textarea{font:inherit;width:100%;border:1px solid #c9d4e1;border-radius:7px;background:#fff;color:#25364b;padding:9px 11px;margin:5px 0}textarea{resize:vertical;min-height:100px}button{font:inherit;line-height:1.3;background:#2c609f;color:white;border:1px solid #2c609f;border-radius:7px;padding:8px 13px;font-size:13px;cursor:pointer}button:hover{filter:brightness(.95)}button.secondary{background:white;color:#345577;border-color:#c7d3e1}button:disabled{opacity:.4;cursor:default}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}.controls button{flex:1}.choice{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}.choice button{background:white;color:#345577;border-color:#c7d3e1}.choice button.selected{background:#dfebfc;border-color:#5486cf;color:#245db3}.correct{color:#177447}.wrong{color:#ae3d3d}.result{margin:7px 0;font-size:13px}.score{font-size:20px;font-weight:bold;color:#245db3}.ref{white-space:pre-wrap;background:#f3f6f9;padding:14px;border-radius:8px}.rhyme{text-align:center;background:#f4f8fd;border:1px solid #dbe6f4;padding:20px;border-radius:12px;font-size:18px;line-height:2}.labcenter{text-align:center;padding:15px}.notice{font-size:12px;color:#6a7788;background:#f1f4f8;border-radius:6px;padding:9px;margin:16px 0}.nav-actions{display:flex;gap:4px;margin:8px 0}.nav-actions button{font-size:11px;padding:5px 7px;flex:1}@media(max-width:850px){aside{width:260px;box-shadow:4px 0 20px #172c4420}main,.toolbar{margin-left:0;padding:12px}body:not(.hide-nav) main{margin-left:0}.page{padding:22px 18px}h1{font-size:26px}h2{font-size:21px}table{font-size:13px}td,th{padding:7px 6px}.tile{font-size:13px}}@media(max-width:500px){.two{gap:6px}.two>div{padding:5px}.step svg{width:75px}.page{padding:14px 12px}main{padding:6px}h1{font-size:23px}.tile{padding:8px 6px}.toolbar{padding:8px}.formula{font-size:17px}}@media print{aside,.toolbar,.controls{display:none!important}main{margin:0!important;padding:0}.page{border:0;padding:0;box-shadow:none}.lab,.diagram,table{break-inside:avoid}body{background:#fff}}</style><style id="sx-study-style">
+@media screen {
+  .sx-ready #multiquiz td.q input[inputmode="decimal"] { width:8ch; max-width:100%; box-sizing:border-box }
+  .sx-ready body { padding-bottom:calc(var(--sx-bar-height,56px) + 12px) }
+  .sx-ready body > aside { padding-bottom:calc(var(--sx-bar-height,56px) + 12px); box-sizing:border-box }
+  .sx-ready body > :is(.back-top,.backtop,.scrolltop,#topbutton,button#top,#toTop,#topbtn,#toast) { bottom:calc(var(--sx-bar-height,56px) + 12px) }
+}
+[data-sx-toolbar] { position:fixed; z-index:2147483000; inset:auto 0 0; padding:6px max(8px,env(safe-area-inset-right)) max(6px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left)); background:#f2f5fa; color:#1f334d; border-top:1px solid #bac7d6; box-shadow:0 1px 5px #162d4812; font:15px/1.3 "PingFang SC","Microsoft YaHei",sans-serif; display:flex; justify-content:center; flex-wrap:wrap; align-items:center; gap:4px 8px; box-sizing:border-box }
+[data-sx-toolbar] .sx-group { display:inline-flex; align-items:center; gap:2px }
+[data-sx-toolbar] .sx-index,[data-sx-toolbar] button { appearance:none; background:transparent; color:#2e415a; border:1px solid transparent; border-radius:7px; display:inline-flex;align-items:center;justify-content:center;gap:3px;text-decoration:none;box-sizing:border-box;padding:8px 9px; margin:0; font:inherit; font-weight:550; min-height:40px; min-width:38px; box-shadow:none; touch-action:manipulation; cursor:pointer; white-space:nowrap }
+[data-sx-toolbar] .sx-index:hover,[data-sx-toolbar] button:hover { background:#e5ebf4 }
+[data-sx-toolbar] .sx-index:focus-visible,[data-sx-toolbar] button:focus-visible { outline:2px solid #1c58b0; outline-offset:1px }
+[data-sx-toolbar] button[aria-pressed="true"] { background:#dce8fb; color:#184682; border-color:#7399d6 }
+[data-sx-toolbar] button:disabled { color:#697789; opacity:.55; cursor:default }
+[data-sx-toolbar] .sx-colors { position:relative }
+[data-sx-toolbar] .sx-palette { position:absolute; right:0; top:calc(100% + 7px); display:flex; gap:3px; padding:5px; border:1px solid #abbaca; border-radius:8px; background:white; box-shadow:0 6px 16px #13335124 }
+[data-sx-toolbar] .sx-swatch { display:inline-block; width:16px; height:16px; border:1px solid #0003; background:var(--swatch); border-radius:50%; vertical-align:-2px }
+[data-sx-toolbar] .sx-current-color { display:flex; align-items:center; gap:5px }
+[data-sx-toolbar] [hidden],.sx-toast[hidden] { display:none!important }
+.sx-toast { position:fixed; z-index:2147483001; right:12px; bottom:calc(var(--sx-bar-height) + 8px); max-width:min(90vw,360px); background:#21354c; color:white; border-radius:6px; padding:9px 14px; font:14px/1.5 "PingFang SC",sans-serif; box-shadow:0 2px 10px #162d4825; pointer-events:none }
+@media(max-width:760px) {
+  [data-sx-toolbar] { gap:2px 5px; padding:4px 4px max(4px,env(safe-area-inset-bottom)) }
+  [data-sx-toolbar] .sx-index,[data-sx-toolbar] button { padding:5px 7px; min-height:36px; min-width:32px; font-size:14px }
+}
+@media print { [data-sx-toolbar],.sx-toast { display:none!important } }
+body.sx-writing [data-sx-content] { touch-action:pan-y pinch-zoom; -webkit-user-select:none; user-select:none; -webkit-touch-callout:none }
+[data-sx-toolbar] .sx-palette { position:fixed; top:auto; right:auto; display:grid; grid-template-columns:repeat(4,1fr); width:min(212px,96vw); padding:8px }
+[data-sx-toolbar] .sx-palette button { min-height:42px }
+[data-sx-toolbar] .sx-widths { grid-column:1/-1; display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid #d6dee8; padding-top:4px }
+.sx-preview-line { grid-column:1/-1; height:var(--sample-width); background:var(--swatch); border-radius:4px; margin:9px 10px }
+.sx-preview-line { opacity:var(--sample-opacity,1) }
+
+.sx-paper{display:none}
+body.sx-writing .sx-paper{display:block;margin:6px 0 16px}
+.sx-paper-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:2px 0}
+.sx-paper-controls button,.sx-paper-controls select{margin:0;min-height:40px;padding:6px 13px;border:1px solid #b1c6d7;border-radius:7px;background:#f4f8fb;color:#244563;font:500 14px/1.4 system-ui,sans-serif;cursor:pointer}
+.sx-paper-controls button[aria-expanded="true"]{background:#e0ebf6;border-color:#7798b7}
+.sx-paper-surface{position:relative;isolation:isolate;width:100%;height:clamp(180px,25vh,260px);box-sizing:border-box;margin-top:5px;border:1px solid #b7c6d2;border-radius:5px;background-color:#fffefa}
+.sx-paper-surface[data-format="grid"]{background-image:linear-gradient(to right,#89a8c039 1px,transparent 1px),linear-gradient(to bottom,#89a8c039 1px,transparent 1px);background-size:20px 20px}
+.sx-paper [hidden]{display:none!important}
+
+body.sx-writing :is([hidden],.quiz-hidden) + .sx-paper {display:none}
+
+</style></head><body><aside><div class="navtop"><h2 style="padding:0;border:0">DAY 32 · 章节目录</h2><button id="close-nav" class="secondary" aria-label="折叠目录">‹</button></div><div class="navmeta"><span id="section-progress">第 1 / 37 章</span> · 阅读 <span id="read-percent">0%</span></div><div class="progress"><i id="read-progress"></i></div><div class="nav-actions"><button id="open-all" class="secondary">展开全部</button><button id="close-all" class="secondary">折叠全部</button></div><nav id="toc"><details><summary><a href="#chapter-01">一、故事导入：我们一起制作水果沙拉</a></summary><a href="#chapter-01-1">1.1 从做事情的人的角度观察</a><a href="#chapter-01-2">1.2 从水果的角度观察</a><a href="#chapter-01-3">1.3 两句话描述的是同一件事吗？</a></details><details><summary><a href="#chapter-02">二、英语为什么需要被动语态？</a></summary><a href="#chapter-02-1">2.1 就像改变摄像机的拍摄对象</a><a href="#chapter-02-2">2.2 被动语态的四种常见使用情境</a><a href="#chapter-02-3">2.3 四种用途总览</a></details><details><summary><a href="#chapter-03">三、主动语态与被动语态的核心结构</a></summary><a href="#chapter-03-1">3.1 主动语态</a><a href="#chapter-03-2">3.2 被动语态</a><a href="#chapter-03-3">3.3 句子成分发生了什么变化？</a></details><details><summary><a href="#chapter-04">四、观察角度实验室</a></summary></details><details><summary><a href="#chapter-05">五、被动语态的发动机：be + 过去分词</a></summary><a href="#chapter-05-1">5.1 为什么一定需要 be？</a><a href="#chapter-05-2">5.2 为什么一定需要过去分词？</a></details><details><summary><a href="#chapter-06">六、重新认识动词的过去分词</a></summary><a href="#chapter-06-1">6.1 动词的五种基本形式</a><a href="#chapter-06-2">6.2 规则动词</a><a href="#chapter-06-3">6.3 不规则动词</a><a href="#chapter-06-4">6.4 三条记忆路线</a></details><details><summary><a href="#chapter-07">七、过去分词拼写实验室</a></summary></details><details><summary><a href="#chapter-08">八、主动句变被动句：五步转换法</a></summary><a href="#chapter-08-1">8.1 第一步：找到句子的骨架</a><a href="#chapter-08-2">8.2 第二步：把原来的宾语移到主语位置</a><a href="#chapter-08-3">8.3 第三步：根据原句时态和新主语选择 be</a><a href="#chapter-08-4">8.4 第四步：把实义动词变成过去分词</a><a href="#chapter-08-5">8.5 第五步：决定是否添加 by + 原主语</a><a href="#chapter-08-6">8.6 转换过程完整图解</a></details><details><summary><a href="#chapter-09">九、改变句子以后，代词也需要变形</a></summary><a href="#chapter-09-1">9.1 原来的宾格变成主格</a><a href="#chapter-09-2">9.2 原来的主格变成宾格</a><a href="#chapter-09-3">9.3 人称代词转换表</a></details><details><summary><a href="#chapter-10">十、主动变被动积木实验室</a></summary></details><details><summary><a href="#chapter-11">十一、时态和语态是两个不同的维度</a></summary><a href="#chapter-11-1">11.1 同一时态，可以有两种语态</a><a href="#chapter-11-2">11.2 同一种语态，可以有不同时态</a></details><details><summary><a href="#chapter-12">十二、第一种：一般现在时的被动语态</a></summary><a href="#chapter-12-1">12.1 核心公式</a><a href="#chapter-12-2">12.2 观察日常生活</a><a href="#chapter-12-3">12.3 主谓一致</a></details><details><summary><a href="#chapter-13">十三、第二种：一般过去时的被动语态</a></summary><a href="#chapter-13-1">13.1 核心公式</a><a href="#chapter-13-2">13.2 观察例句</a><a href="#chapter-13-3">13.3 单数与复数比较</a></details><details><summary><a href="#chapter-14">十四、第三种：一般将来时的被动语态</a></summary><a href="#chapter-14-1">14.1 核心公式</a><a href="#chapter-14-2">14.2 观察例句</a><a href="#chapter-14-3">14.3 be going to 的被动形式</a></details><details><summary><a href="#chapter-15">十五、第四种：现在进行时的被动语态</a></summary><a href="#chapter-15-1">15.1 先回忆现在进行时</a><a href="#chapter-15-2">15.2 核心公式</a><a href="#chapter-15-3">15.3 being 是怎样产生的？</a><a href="#chapter-15-4">15.4 三句话的区别</a></details><details><summary><a href="#chapter-16">十六、第五种：过去进行时的被动语态</a></summary><a href="#chapter-16-1">16.1 核心公式</a><a href="#chapter-16-2">16.2 观察过去的某个时间点</a><a href="#chapter-16-3">16.3 对比一般过去时</a></details><details><summary><a href="#chapter-17">十七、第六种：现在完成时的被动语态</a></summary><a href="#chapter-17-1">17.1 先回忆现在完成时</a><a href="#chapter-17-2">17.2 核心公式</a><a href="#chapter-17-3">17.3 进行与完成的区别</a></details><details><summary><a href="#chapter-18">十八、六大时态与被动语态总览</a></summary><a href="#chapter-18-1">18.1 六大时态完整对照表</a><a href="#chapter-18-2">18.2 六大时态被动结构公式</a><a href="#chapter-18-3">18.3 为什么不需要死记六套独立公式？</a></details><details><summary><a href="#chapter-19">十九、时态与语态组合实验室</a></summary></details><details><summary><a href="#chapter-20">二十、情态动词与被动语态</a></summary><a href="#chapter-20-1">20.1 核心公式</a><a href="#chapter-20-2">20.2 三种最重要的表达</a><a href="#chapter-20-3">20.3 主动与被动对照</a><a href="#chapter-20-4">20.4 常见错误</a></details><details><summary><a href="#chapter-21">二十一、被动语态的肯定、否定和疑问</a></summary><a href="#chapter-21-1">21.1 肯定句变否定句</a><a href="#chapter-21-2">21.2 肯定句变一般疑问句</a><a href="#chapter-21-3">21.3 七类被动结构的句型转换表</a><a href="#chapter-21-4">21.4 被动语态的特殊疑问句</a><a href="#chapter-21-5">21.5 当疑问词本身充当主语</a></details><details><summary><a href="#chapter-22">二十二、句型变身实验室</a></summary></details><details><summary><a href="#chapter-23">二十三、什么时候需要 by？什么时候可以省略？</a></summary><a href="#chapter-23-1">23.1 执行者很重要时</a><a href="#chapter-23-2">23.2 执行者不知道时</a><a href="#chapter-23-3">23.3 执行者显而易见或不重要时</a><a href="#chapter-23-4">23.4 by 不一定表示动作执行者</a><a href="#chapter-23-5">23.5 by 与 with 的区别</a></details><details><summary><a href="#chapter-24">二十四、最容易产生的误解：be + 过去分词一定是被动吗？</a></summary><a href="#chapter-24-1">24.1 动作被动与状态描述</a><a href="#chapter-24-2">24.2 重新认识情绪分词</a><a href="#chapter-24-3">24.3 判断路线</a></details><details><summary><a href="#chapter-25">二十五、所有主动句都可以变成被动句吗？</a></summary><a href="#chapter-25-1">25.1 普通主谓宾结构</a><a href="#chapter-25-2">25.2 不及物动词构成的主谓句</a><a href="#chapter-25-3">25.3 主系表句型</a><a href="#chapter-25-4">25.4 有宾语也不一定适合改写</a></details><details><summary><a href="#chapter-26">二十六、课文精读一：How to Make Fruit Salad</a></summary><a href="#chapter-26-1">26.1 食材准备</a><a href="#chapter-26-2">26.2 祈使句与被动句的比较</a><a href="#chapter-26-3">26.3 同一篇文章的两种写法</a><a href="#chapter-26-4">26.4 逐词精读一个被动句</a></details><details><summary><a href="#chapter-27">二十七、课文情境拓展：How Zongzi Is Made</a></summary><a href="#chapter-27-1">27.1 制作步骤</a><a href="#chapter-27-2">27.2 制作流程短文</a><a href="#chapter-27-3">27.3 流程图</a><a href="#chapter-27-4">27.4 一个助动词，多个过去分词</a><a href="#chapter-27-5">27.5 为什么有时用 is，有时用 are？</a></details><details><summary><a href="#chapter-28">二十八、长句侦探：从被动语态到完整句子分析</a></summary><a href="#chapter-28-1">28.1 例句一</a><a href="#chapter-28-2">28.2 例句二</a><a href="#chapter-28-3">28.3 五步阅读分析法</a></details><details><summary><a href="#chapter-29">二十九、今日知识地图</a></summary></details><details><summary><a href="#chapter-30">三十、必背必写</a></summary><a href="#chapter-30-1">30.1 五个核心母句</a><a href="#chapter-30-2">30.2 两个进阶母句</a><a href="#chapter-30-3">30.3 核心母句背写实验室</a><a href="#chapter-30-4">30.4 六大时态结构默写</a></details><details><summary><a href="#chapter-31">三十一、综合训练</a></summary><a href="#chapter-31-1">第一关：判断主动语态还是被动语态</a><a href="#chapter-31-2">第二关：选择正确的被动结构</a><a href="#chapter-31-3">第三关：主动句改被动句</a><a href="#chapter-31-4">第四关：肯定、否定与疑问句转换</a><a href="#chapter-31-5">第五关：语法医生</a><a href="#chapter-31-6">第六关：理解意思，选择合适的时态与语态</a></details><details><summary><a href="#chapter-32">三十二、独立表达：我的水果沙拉制作说明</a></summary><a href="#chapter-32-1">32.1 写作任务</a><a href="#chapter-32-2">32.2 写作词汇</a><a href="#chapter-32-3">32.3 独立写作实验室</a><a href="#chapter-32-4">32.4 写作检查清单</a></details><details><summary><a href="#chapter-33">三十三、独立表达升级：同一件事情的两种报道</a></summary><a href="#chapter-33-1">33.1 从建设者的角度介绍</a><a href="#chapter-33-2">33.2 从图书馆的角度介绍</a><a href="#chapter-33-3">33.3 综合语法分析</a><a href="#chapter-33-4">33.4 自主写作挑战</a></details><details><summary><a href="#chapter-34">三十四、Day 32 一页 Cheat Sheet</a></summary><a href="#chapter-34-1">主动语态与被动语态速查表</a></details><details><summary><a href="#chapter-35">三十五、今日学习成果</a></summary><a href="#chapter-35-1">分层掌握标准</a></details><details><summary><a href="#chapter-36">三十六、Day 32 与前后课程的关系</a></summary></details><details><summary><a href="#chapter-37">三十七、最终记忆口诀</a></summary></details></nav><small>阅读位置及练习记录保存在本地浏览器。</small></aside><div class="toolbar"><button id="toggle" class="secondary">☰ 目录</button><span id="current">课程导读</span></div><main><article class="page"><h1>Day 32｜改变观察角度：主动语态与被动语态</h1>
+<p><em>Active and Passive Voice — Two Ways to Describe the Same Event</em></p>
+<div class="blocks"><div class="tile blue"><b>Day 25 · 六大时态</b><small>动作在什么时候发生？ Tense</small></div><div class="tile green"><b>Day 31 · 分词系统</b><small>动词可以承担哪些工作？ Participle</small></div></div>
+<div class="blocks"><div class="tile orange"><b>Day 32 · 语态 Voice</b><small>站在谁的角度描述动作？ 动作执行者 · 动作承受者</small></div></div>
+<p>过去的31天，我们已经学习了句子的基本骨架、名词性成分、谓语动词、六大时态以及非谓语动词。</p>
+<p>今天，我们给英语句子增加一个新的观察维度——<strong>语态（Voice）</strong>。</p>
+<p>以前，我们习惯于寻找：</p>
+<ul>
+<li>谁做了这件事情？</li>
+<li>做了什么事情？</li>
+<li>事情在什么时候发生？</li>
+</ul>
+<p>今天还需要思考：</p>
+<p><strong>如果我们更关心被处理的东西，而不是做事情的人，应该怎样表达？</strong></p>
+<p>这正是被动语态需要解决的问题。</p>
+<p>本课按照归档中的 Day 8 教材式课程结构展开，以《高级14天英语语法 V2.0 总体大纲》为教学边界，并结合《谓语与动词性成分》《句子结构与句子扩展》两份讲义。</p>
+<table>
+<thead>
+<tr>
+<th>今日学习模块</th>
+<th>核心任务</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>语态的本质</td>
+<td>理解主动与被动的观察角度</td>
+</tr>
+<tr>
+<td>句子结构</td>
+<td>理解主语、谓语、宾语的重新组织</td>
+</tr>
+<tr>
+<td>动词材料</td>
+<td>掌握 be + 过去分词</td>
+</tr>
+<tr>
+<td>时态与语态</td>
+<td>六大时态与被动语态组合</td>
+</tr>
+<tr>
+<td>情态动词</td>
+<td>can、must、should 的被动形式</td>
+</tr>
+<tr>
+<td>句型转换</td>
+<td>主动变被动、否定句、疑问句</td>
+</tr>
+<tr>
+<td>阅读理解</td>
+<td>看懂制作过程与被动表达</td>
+</tr>
+<tr>
+<td>背写与创造</td>
+<td>母句默写、改写、独立表达</td>
+</tr>
+</tbody>
+</table>
+<p>建议学习时间：60分钟，可将理解探索与背写训练分为两个学习时段。</p>
+<h2 id="chapter-01">一、故事导入：我们一起制作水果沙拉</h2>
+<p><em>Let's Make a Fruit Salad!</em></p>
+<svg class="diagram" viewbox="0 0 360 185" xmlns="http://www.w3.org/2000/svg"><rect fill="#F5EEE0" height="179" rx="15" width="354" x="3" y="3"></rect><rect fill="#BC9673" height="10" rx="5" width="320" x="20" y="119"></rect><rect fill="#947454" height="40" width="12" x="28" y="129"></rect><rect fill="#947454" height="40" width="12" x="320" y="129"></rect><ellipse cx="180" cy="65" fill="#C6E4EC" rx="66" ry="15"></ellipse><path d="M114 65 Q122 117 180 119 Q238 117 246 65" fill="#6EADBB" stroke="#438895" stroke-width="2"></path><rect fill="#E86B62" height="16" rx="5" transform="rotate(9 144 60)" width="20" x="134" y="52"></rect><rect fill="#EABD48" height="16" rx="5" transform="rotate(0 165 51)" width="20" x="155" y="43"></rect><rect fill="#7CB35B" height="16" rx="5" transform="rotate(-10 185 62)" width="20" x="175" y="54"></rect><rect fill="#ED9845" height="16" rx="5" transform="rotate(10 205 50)" width="20" x="195" y="42"></rect><rect fill="#E86B62" height="16" rx="5" transform="rotate(-6 219 65)" width="20" x="209" y="57"></rect><rect fill="#E86B62" height="16" rx="5" transform="rotate(12 177 44)" width="20" x="167" y="36"></rect><circle cx="55" cy="105" fill="#D65A50" r="14"></circle><path d="M55 92 Q53 84 59 82" fill="none" stroke="#705B36" stroke-width="3"></path><ellipse cx="63" cy="88" fill="#75A65C" rx="8" ry="4" transform="rotate(-25 63 88)"></ellipse><circle cx="89" cy="105" fill="#EFA743" r="13"></circle><path d="M89 93 l4 -5" stroke="#658952" stroke-width="3"></path><rect fill="#E3C49A" height="25" rx="6" width="57" x="269" y="91"></rect><rect fill="#E99455" height="12" rx="3" width="10" x="274" y="96"></rect><rect fill="#E99455" height="12" rx="3" width="10" x="291" y="96"></rect><rect fill="#E99455" height="12" rx="3" width="10" x="307" y="96"></rect><text fill="#795E45" font-size="13" font-weight="bold" text-anchor="middle" x="180" y="24">Let's make a fruit salad!</text><text fill="#795E45" font-size="11" text-anchor="middle" x="180" y="158">Wash · Cut · Mix · Enjoy</text></svg>
+<p>今天，妈妈和孩子们准备制作一份美味的水果沙拉。</p>
+<p>首先需要清洗水果，然后切水果，最后把水果混合在一起。</p>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>英语表达</th>
+<th>词性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>清洗</td>
+<td>wash</td>
+<td>动词 v.</td>
+</tr>
+<tr>
+<td>切</td>
+<td>cut</td>
+<td>动词 v.</td>
+</tr>
+<tr>
+<td>放入</td>
+<td>put</td>
+<td>动词 v.</td>
+</tr>
+<tr>
+<td>混合</td>
+<td>mix</td>
+<td>动词 v.</td>
+</tr>
+<tr>
+<td>制作</td>
+<td>make</td>
+<td>动词 v.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chapter-01-1">1.1 从做事情的人的角度观察</h3>
+<p>Mum washes the fruit.</p>
+<p>妈妈清洗水果。</p>
+<svg class="diagram" viewbox="0 0 340 120" xmlns="http://www.w3.org/2000/svg"><circle cx="58" cy="40" fill="#EAC2A0" r="17"></circle><path d="M40 40 Q35 8 59 14 Q83 16 75 43 L71 26 Q55 34 40 32" fill="#79533B"></path><path d="M33 97 Q32 61 58 60 Q83 60 86 97" fill="#C9839D"></path><path d="M80 69 Q113 85 130 54" fill="none" stroke="#EAC2A0" stroke-linecap="round" stroke-width="10"></path><path d="M230 70 Q255 102 303 70" fill="#80B7D0"></path><circle cx="247" cy="68" fill="#E16B58" r="11"></circle><path d="M247 57 l3 -7" stroke="#739C5B" stroke-width="3"></path><circle cx="265" cy="68" fill="#E16B58" r="11"></circle><path d="M265 57 l3 -7" stroke="#739C5B" stroke-width="3"></path><circle cx="282" cy="68" fill="#E16B58" r="11"></circle><path d="M282 57 l3 -7" stroke="#739C5B" stroke-width="3"></path><rect fill="none" height="102" rx="12" stroke="#16A34A" stroke-dasharray="5 4" stroke-width="2.5" width="86" x="22" y="4"></rect><path d="M140 57 H213 M203 48 L214 57 L203 66" fill="none" stroke="#64748B" stroke-width="2"></path><text font-size="12" text-anchor="middle" x="178" y="44">washes</text></svg>
+<div class="blocks"><div class="tile green"><b>Mum</b><small>主语 S · 执行者</small></div><div class="tile blue"><b>washes</b><small>谓语 V · 动作</small></div><div class="tile orange"><b>the fruit</b><small>宾语 O · 承受者</small></div></div>
+<p>这句话首先告诉我们：谁清洗水果？</p>
+<p>答案是 Mum。</p>
+<p>这种表达方式叫作<strong>主动语态（Active Voice）</strong>。</p>
+<h3 id="chapter-01-2">1.2 从水果的角度观察</h3>
+<p>The fruit is washed by Mum.</p>
+<p>水果由妈妈清洗。</p>
+<svg class="diagram" viewbox="0 0 340 120" xmlns="http://www.w3.org/2000/svg"><g transform="translate(340 0) scale(-1 1)"><circle cx="58" cy="40" fill="#EAC2A0" r="17"></circle><path d="M40 40 Q35 8 59 14 Q83 16 75 43 L71 26 Q55 34 40 32" fill="#79533B"></path><path d="M33 97 Q32 61 58 60 Q83 60 86 97" fill="#C9839D"></path><path d="M80 69 Q113 85 130 54" fill="none" stroke="#EAC2A0" stroke-linecap="round" stroke-width="10"></path><path d="M230 70 Q255 102 303 70" fill="#80B7D0"></path><circle cx="247" cy="68" fill="#E16B58" r="11"></circle><path d="M247 57 l3 -7" stroke="#739C5B" stroke-width="3"></path><circle cx="265" cy="68" fill="#E16B58" r="11"></circle><path d="M265 57 l3 -7" stroke="#739C5B" stroke-width="3"></path><circle cx="282" cy="68" fill="#E16B58" r="11"></circle><path d="M282 57 l3 -7" stroke="#739C5B" stroke-width="3"></path></g><rect fill="none" height="71" rx="12" stroke="#EA8A36" stroke-dasharray="5 4" stroke-width="2.5" width="110" x="15" y="35"></rect><path d="M218 57 H140 M150 48 L139 57 L150 66" fill="none" stroke="#64748B" stroke-width="2"></path><text font-size="12" text-anchor="middle" x="179" y="43">wash</text></svg>
+<div class="blocks"><div class="tile orange"><b>The fruit</b><small>主语 S · 承受者</small></div><div class="tile blue"><b>is washed</b><small>完整谓语 V</small></div><div class="tile green"><b>by Mum</b><small>介词短语 · 执行者</small></div></div>
+<p>这一次，我们首先介绍的是水果，然后说明水果被怎样处理。</p>
+<p>这种表达方式叫作<strong>被动语态（Passive Voice）</strong>。</p>
+<h3 id="chapter-01-3">1.3 两句话描述的是同一件事吗？</h3>
+<p>是的。</p>
+<p>妈妈没有改变，水果没有改变，清洗水果这个动作也没有改变。</p>
+<p>唯一改变的是：</p>
+<p><strong>我们选择从谁的角度来描述这件事情。</strong></p>
+<h2 id="chapter-02">二、英语为什么需要被动语态？</h2>
+<h3 id="chapter-02-1">2.1 就像改变摄像机的拍摄对象</h3>
+<p>假设我们正在拍摄一部关于制作水果沙拉的影片。</p>
+<div class="two"><div>
+<svg class="diagram" viewbox="0 0 340 120" xmlns="http://www.w3.org/2000/svg"><circle cx="58" cy="40" fill="#EAC2A0" r="17"></circle><path d="M40 40 Q35 8 59 14 Q83 16 75 43 L71 26 Q55 34 40 32" fill="#79533B"></path><path d="M33 97 Q32 61 58 60 Q83 60 86 97" fill="#C9839D"></path><path d="M80 69 Q113 85 130 54" fill="none" stroke="#EAC2A0" stroke-linecap="round" stroke-width="10"></path><path d="M230 70 Q255 102 303 70" fill="#80B7D0"></path><circle cx="247" cy="68" fill="#E16B58" r="11"></circle><path d="M247 57 l3 -7" stroke="#739C5B" stroke-width="3"></path><circle cx="265" cy="68" fill="#E16B58" r="11"></circle><path d="M265 57 l3 -7" stroke="#739C5B" stroke-width="3"></path><circle cx="282" cy="68" fill="#E16B58" r="11"></circle><path d="M282 57 l3 -7" stroke="#739C5B" stroke-width="3"></path><rect fill="none" height="102" rx="12" stroke="#16A34A" stroke-dasharray="5 4" stroke-width="2.5" width="86" x="22" y="4"></rect><path d="M140 57 H213 M203 48 L214 57 L203 66" fill="none" stroke="#64748B" stroke-width="2"></path><text font-size="12" text-anchor="middle" x="178" y="44">washes</text></svg>
+<p><strong>主动语态</strong></p>
+<p>Mum washes the fruit.</p>
+<p>镜头对准妈妈</p>
+</div><div>
+<svg class="diagram" viewbox="0 0 340 120" xmlns="http://www.w3.org/2000/svg"><g transform="translate(340 0) scale(-1 1)"><circle cx="58" cy="40" fill="#EAC2A0" r="17"></circle><path d="M40 40 Q35 8 59 14 Q83 16 75 43 L71 26 Q55 34 40 32" fill="#79533B"></path><path d="M33 97 Q32 61 58 60 Q83 60 86 97" fill="#C9839D"></path><path d="M80 69 Q113 85 130 54" fill="none" stroke="#EAC2A0" stroke-linecap="round" stroke-width="10"></path><path d="M230 70 Q255 102 303 70" fill="#80B7D0"></path><circle cx="247" cy="68" fill="#E16B58" r="11"></circle><path d="M247 57 l3 -7" stroke="#739C5B" stroke-width="3"></path><circle cx="265" cy="68" fill="#E16B58" r="11"></circle><path d="M265 57 l3 -7" stroke="#739C5B" stroke-width="3"></path><circle cx="282" cy="68" fill="#E16B58" r="11"></circle><path d="M282 57 l3 -7" stroke="#739C5B" stroke-width="3"></path></g><rect fill="none" height="71" rx="12" stroke="#EA8A36" stroke-dasharray="5 4" stroke-width="2.5" width="110" x="15" y="35"></rect><path d="M218 57 H140 M150 48 L139 57 L150 66" fill="none" stroke="#64748B" stroke-width="2"></path><text font-size="12" text-anchor="middle" x="179" y="43">wash</text></svg>
+<p><strong>被动语态</strong></p>
+<p>The fruit is washed.</p>
+<p>镜头对准水果</p>
+</div></div>
+<p>主动语态适合介绍人物做了什么。</p>
+<p>被动语态适合介绍物品经历了什么。</p>
+<h3 id="chapter-02-2">2.2 被动语态的四种常见使用情境</h3>
+<p><strong>情境一：更关心动作的承受者</strong></p>
+<p>The classroom is cleaned every day.</p>
+<p>教室每天都有人打扫。</p>
+<p>我们关心的是教室的清洁，而不是具体由谁打扫。</p>
+<p><strong>情境二：不知道动作是谁做的</strong></p>
+<p>My bike was stolen.</p>
+<p>我的自行车被偷了。</p>
+<p>我们可能并不知道偷车的人是谁。</p>
+<p><strong>情境三：没有必要说明执行者</strong></p>
+<p>English is spoken in many countries.</p>
+<p>许多国家的人都说英语。</p>
+<p>没有必要列出说英语的所有人。</p>
+<p><strong>情境四：介绍物品的制作过程</strong></p>
+<p>The fruit is washed first.</p>
+<p>首先清洗水果。</p>
+<p>The fruit is then cut into small pieces.</p>
+<p>然后把水果切成小块。</p>
+<p>当我们介绍制作方法时，经常需要依次说明材料是怎样被处理的。</p>
+<h3 id="chapter-02-3">2.3 四种用途总览</h3>
+<table>
+<thead>
+<tr>
+<th>使用情境</th>
+<th>被动句示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>关注承受者</td>
+<td>The classroom is cleaned every day.</td>
+</tr>
+<tr>
+<td>不知道执行者</td>
+<td>My bike was stolen.</td>
+</tr>
+<tr>
+<td>不需要说明执行者</td>
+<td>English is spoken in many countries.</td>
+</tr>
+<tr>
+<td>介绍制作过程</td>
+<td>The fruit is cut into small pieces.</td>
+</tr>
+</tbody>
+</table>
+<p>被动语态不是为了让句子变复杂，而是为了让我们想表达的重点更加清楚。</p>
+<h2 id="chapter-03">三、主动语态与被动语态的核心结构</h2>
+<h3 id="chapter-03-1">3.1 主动语态</h3>
+<p>Active Voice</p>
+<div class="formula">S + V + O</div>
+<p>对于今天研究的普通主谓宾句型：</p>
+<ul>
+<li>S：Subject，主语</li>
+<li>V：Verb / Predicate，谓语动词或谓语部分</li>
+<li>O：Object，宾语</li>
+</ul>
+<p>例如：</p>
+<div class="blocks"><div class="tile green"><b>Tom</b><small>Subject · 主语</small></div><div class="tile blue"><b>makes</b><small>Verb · 谓语</small></div><div class="tile orange"><b>a kite</b><small>Object · 宾语</small></div></div>
+<svg class="diagram" viewbox="0 0 320 70" xmlns="http://www.w3.org/2000/svg"><path d="M48 5 Q158 100 272 5" fill="none" stroke="#64748B" stroke-width="1.8"></path><path d="M272 5 l-10 3 l5 7Z" fill="#64748B"></path><text font-size="12" text-anchor="middle" x="160" y="60">动作从执行者指向承受者</text></svg>
+<p>Tom makes a kite.</p>
+<p>汤姆制作一个风筝。</p>
+<h3 id="chapter-03-2">3.2 被动语态</h3>
+<p>Passive Voice</p>
+<div class="formula">S + be + V<sub>pp</sub> + (by + 执行者)</div>
+<p>其中：</p>
+<ul>
+<li>be：构成被动语态的助动词。</li>
+<li>V<sub>pp</sub>：动词的过去分词，Past Participle。</li>
+<li>by：介词，表示动作由谁实施。</li>
+<li>括号表示 by 短语不是必需成分。</li>
+</ul>
+<div class="blocks"><div class="tile orange"><b>A kite</b><small>新主语 S</small></div><div class="tile blue"><b>is made</b><small>完整谓语 V</small></div><div class="tile green"><b>by Tom</b><small>介词短语</small></div></div>
+<p>A kite is made by Tom.</p>
+<p>一个风筝由汤姆制作。</p>
+<h3 id="chapter-03-3">3.3 句子成分发生了什么变化？</h3>
+<table>
+<thead>
+<tr>
+<th>内容</th>
+<th>主动句</th>
+<th>被动句</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tom</td>
+<td>主语</td>
+<td>by 后的介词宾语</td>
+</tr>
+<tr>
+<td>a kite</td>
+<td>宾语</td>
+<td>主语</td>
+</tr>
+<tr>
+<td>make</td>
+<td>主动谓语的核心动词</td>
+<td>被动谓语的过去分词</td>
+</tr>
+<tr>
+<td>语态</td>
+<td>主动</td>
+<td>被动</td>
+</tr>
+<tr>
+<td>时态</td>
+<td>一般现在时</td>
+<td>一般现在时</td>
+</tr>
+</tbody>
+</table>
+<p>特别注意：</p>
+<p><strong>被动句中的主语不一定是做动作的人。</strong></p>
+<p>主语是句子的语法成分；动作执行者、动作承受者则是参与事件的角色。</p>
+<p>不能把主语永远理解成动作执行者。</p>
+<h2 id="chapter-04">四、观察角度实验室</h2>
+<p>试着切换观察对象，看看同一个事件怎样产生两种不同的句子。</p>
+<div class="lab" data-data='[["清洗水果", "Mum", "washes", "the fruit", "The fruit", "is washed", "妈妈清洗水果。", "水果由妈妈清洗。", "🍎"], ["制作风筝", "Tom", "makes", "a kite", "A kite", "is made", "汤姆制作一个风筝。", "一个风筝由汤姆制作。", "🪁"], ["阅读图书", "Lingling", "reads", "the book", "The book", "is read", "玲玲阅读这本书。", "这本书由玲玲阅读。", "📖"], ["打扫教室", "The children", "clean", "the classroom", "The classroom", "is cleaned", "孩子们打扫教室。", "教室由孩子们打扫。", "🏫"]]' data-kind="voice" id="voice"><h3>Voice Lab · 语态观察实验室</h3><p class="muted"></p><div class="labbody"></div></div>
+<p>探索问题：</p>
+<p>切换语态以后，水果会不会反过来清洗妈妈？当然不会。</p>
+<p>动作本身的方向没有改变。</p>
+<p><strong>改变的是句子组织方式，而不是事件本身。</strong></p>
+<h2 id="chapter-05">五、被动语态的发动机：be + 过去分词</h2>
+<p>这是今天最重要的一条公式。</p>
+<div class="blocks"><div class="tile blue"><b>be</b><small>语法发动机 · 参与构成时态、主谓一致</small></div><div class="tile orange"><b>V-pp</b><small>动作材料 · 过去分词 · 提供动作含义</small></div></div>
+<div class="formula">be + 过去分词</div>
+<p>两部分共同构成被动语态，缺一不可。</p>
+<p>例如：</p>
+<table>
+<thead>
+<tr>
+<th>正确表达</th>
+<th>错误表达</th>
+<th>错误原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>is washed</td>
+<td>is wash</td>
+<td>没有使用过去分词</td>
+</tr>
+<tr>
+<td>is made</td>
+<td>is make</td>
+<td>没有使用过去分词</td>
+</tr>
+<tr>
+<td>is written</td>
+<td>is wrote</td>
+<td>使用了过去式</td>
+</tr>
+<tr>
+<td>was taken</td>
+<td>was took</td>
+<td>混淆过去式与过去分词</td>
+</tr>
+<tr>
+<td>can be seen</td>
+<td>can seen</td>
+<td>缺少被动结构中的 be</td>
+</tr>
+<tr>
+<td>has been cleaned</td>
+<td>has cleaned</td>
+<td>后者是主动完成时</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chapter-05-1">5.1 为什么一定需要 be？</h3>
+<p>单独一个 washed 并不能确定句子是主动还是被动。</p>
+<p>例如：</p>
+<p>Mum <strong>washed</strong> the fruit yesterday.</p>
+<p>妈妈昨天洗了水果。</p>
+<p>这里的 washed 是过去式，构成一般过去时。</p>
+<p>The fruit <strong>was washed</strong> yesterday.</p>
+<p>水果昨天被清洗了。</p>
+<p>这里的 washed 是过去分词，与 was 共同构成一般过去时的被动语态。</p>
+<h3 id="chapter-05-2">5.2 为什么一定需要过去分词？</h3>
+<p>被动语态不是简单地在实义动词前面添加 be。</p>
+<p>❌ The fruit is wash.</p>
+<p>❌ The fruit is washing.</p>
+<p>✅ The fruit is washed.</p>
+<p>第二个句子虽然具有进行时的形式，但在这个情境中，水果并不是正在清洗其他东西，因此不能用它表达水果被清洗的意思。</p>
+<p>必须使用过去分词 washed。</p>
+<h2 id="chapter-06">六、重新认识动词的过去分词</h2>
+<p>在 Day 24 学习现在完成时时，我们第一次系统使用过去分词。</p>
+<p>在 Day 31 学习分词时，我们认识了过去分词修饰名词的功能。</p>
+<p>今天，过去分词有了第三项重要工作：</p>
+<p><strong>与 be 共同构成被动谓语。</strong></p>
+<h3 id="chapter-06-1">6.1 动词的五种基本形式</h3>
+<p>以 write 为例：</p>
+<div class="blocks"><div class="tile gray"><b>write</b><small>原形</small></div><div class="tile gray"><b>writes</b><small>第三人称单数</small></div><div class="tile gray"><b>wrote</b><small>过去式</small></div><div class="tile gray"><b>writing</b><small>现在分词</small></div><div class="tile orange"><b>written</b><small>过去分词 Past Participle</small></div></div>
+<div class="blocks"><div class="tile blue"><b>is</b><small></small></div><div class="tile orange"><b>written</b><small>过去分词</small></div><div class="tile blue"><b>is written</b><small>完整谓语</small></div></div>
+<h3 id="chapter-06-2">6.2 规则动词</h3>
+<p>规则动词的过去式和过去分词通常具有相同形式。</p>
+<table>
+<thead>
+<tr>
+<th>动词原形</th>
+<th>过去式</th>
+<th>过去分词</th>
+<th>中文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>wash</td>
+<td>washed</td>
+<td>washed</td>
+<td>清洗</td>
+</tr>
+<tr>
+<td>clean</td>
+<td>cleaned</td>
+<td>cleaned</td>
+<td>打扫</td>
+</tr>
+<tr>
+<td>help</td>
+<td>helped</td>
+<td>helped</td>
+<td>帮助</td>
+</tr>
+<tr>
+<td>open</td>
+<td>opened</td>
+<td>opened</td>
+<td>打开</td>
+</tr>
+<tr>
+<td>close</td>
+<td>closed</td>
+<td>closed</td>
+<td>关闭</td>
+</tr>
+<tr>
+<td>finish</td>
+<td>finished</td>
+<td>finished</td>
+<td>完成</td>
+</tr>
+<tr>
+<td>carry</td>
+<td>carried</td>
+<td>carried</td>
+<td>搬运</td>
+</tr>
+<tr>
+<td>stop</td>
+<td>stopped</td>
+<td>stopped</td>
+<td>停止</td>
+</tr>
+<tr>
+<td>use</td>
+<td>used</td>
+<td>used</td>
+<td>使用</td>
+</tr>
+<tr>
+<td>mix</td>
+<td>mixed</td>
+<td>mixed</td>
+<td>混合</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chapter-06-3">6.3 不规则动词</h3>
+<p>不规则动词才是被动语态拼写训练的重点。</p>
+<table>
+<thead>
+<tr>
+<th>原形 V</th>
+<th>过去式 V-ed</th>
+<th>过去分词 V-pp</th>
+<th>中文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>make</td>
+<td>made</td>
+<td>made</td>
+<td>制作</td>
+</tr>
+<tr>
+<td>cut</td>
+<td>cut</td>
+<td>cut</td>
+<td>切</td>
+</tr>
+<tr>
+<td>put</td>
+<td>put</td>
+<td>put</td>
+<td>放</td>
+</tr>
+<tr>
+<td>read</td>
+<td>read</td>
+<td>read</td>
+<td>阅读</td>
+</tr>
+<tr>
+<td>build</td>
+<td>built</td>
+<td>built</td>
+<td>建造</td>
+</tr>
+<tr>
+<td>buy</td>
+<td>bought</td>
+<td>bought</td>
+<td>购买</td>
+</tr>
+<tr>
+<td>find</td>
+<td>found</td>
+<td>found</td>
+<td>找到</td>
+</tr>
+<tr>
+<td>teach</td>
+<td>taught</td>
+<td>taught</td>
+<td>教</td>
+</tr>
+<tr>
+<td>bring</td>
+<td>brought</td>
+<td>brought</td>
+<td>带来</td>
+</tr>
+<tr>
+<td>hold</td>
+<td>held</td>
+<td>held</td>
+<td>举办、握住</td>
+</tr>
+<tr>
+<td>send</td>
+<td>sent</td>
+<td>sent</td>
+<td>发送</td>
+</tr>
+<tr>
+<td>take</td>
+<td>took</td>
+<td>taken</td>
+<td>拿、拍摄</td>
+</tr>
+<tr>
+<td>write</td>
+<td>wrote</td>
+<td>written</td>
+<td>写</td>
+</tr>
+<tr>
+<td>eat</td>
+<td>ate</td>
+<td>eaten</td>
+<td>吃</td>
+</tr>
+<tr>
+<td>see</td>
+<td>saw</td>
+<td>seen</td>
+<td>看见</td>
+</tr>
+<tr>
+<td>give</td>
+<td>gave</td>
+<td>given</td>
+<td>给</td>
+</tr>
+<tr>
+<td>speak</td>
+<td>spoke</td>
+<td>spoken</td>
+<td>说</td>
+</tr>
+<tr>
+<td>break</td>
+<td>broke</td>
+<td>broken</td>
+<td>打破</td>
+</tr>
+<tr>
+<td>choose</td>
+<td>chose</td>
+<td>chosen</td>
+<td>选择</td>
+</tr>
+<tr>
+<td>do</td>
+<td>did</td>
+<td>done</td>
+<td>做</td>
+</tr>
+<tr>
+<td>know</td>
+<td>knew</td>
+<td>known</td>
+<td>知道</td>
+</tr>
+</tbody>
+</table>
+<p>注意 read 的过去式和过去分词虽然拼写与原形相同，但发音是 /red/，而原形通常读 /riːd/。</p>
+<h3 id="chapter-06-4">6.4 三条记忆路线</h3>
+<div class="blocks"><div class="tile gray"><b>AAA 型</b><small>cut → cut → cut · 三种形式相同</small></div><div class="tile gray"><b>ABB 型</b><small>make → made → made · 过去式与过去分词相同</small></div><div class="tile gray"><b>ABC 型</b><small>write → wrote → written · 三种形式不同</small></div></div>
+<p>最容易写错的是 ABC 型，因为孩子往往记得过去式，却忘记过去分词。</p>
+<h2 id="chapter-07">七、过去分词拼写实验室</h2>
+<div class="lab" data-data='[["wash", "washed", "washed", "清洗"], ["make", "made", "made", "制作"], ["cut", "cut", "cut", "切"], ["take", "took", "taken", "拿、拍摄"], ["write", "wrote", "written", "写"], ["eat", "ate", "eaten", "吃"], ["see", "saw", "seen", "看见"], ["give", "gave", "given", "给"], ["speak", "spoke", "spoken", "说"], ["break", "broke", "broken", "打破"], ["choose", "chose", "chosen", "选择"], ["do", "did", "done", "做"], ["build", "built", "built", "建造"], ["teach", "taught", "taught", "教"], ["send", "sent", "sent", "发送"], ["carry", "carried", "carried", "搬运"]]' data-kind="flash" id="verbs"><h3>Past Participle Lab</h3><p class="muted"></p><div class="labbody"></div></div>
+<p>训练目标不是认识答案，而是看到动词原形以后，能够自己写出正确的过去分词。</p>
+<h2 id="chapter-08">八、主动句变被动句：五步转换法</h2>
+<p>我们使用原始语法讲义中的例句。</p>
+<p>四上 Lesson 22：</p>
+<p>People take photos of us.</p>
+<p>人们给我们拍照。</p>
+<h3 id="chapter-08-1">8.1 第一步：找到句子的骨架</h3>
+<div class="blocks"><div class="tile green"><b>People</b><small>S 主语</small></div><div class="tile blue"><b>take</b><small>V 谓语</small></div><div class="tile orange"><b>photos of us</b><small>O 宾语</small></div></div>
+<h3 id="chapter-08-2">8.2 第二步：把原来的宾语移到主语位置</h3>
+<p>photos of us → Photos of us</p>
+<p>特别注意，应当移动完整的名词短语，而不是只移动 photos。</p>
+<h3 id="chapter-08-3">8.3 第三步：根据原句时态和新主语选择 be</h3>
+<p>原句 take 是一般现在时。</p>
+<p>新主语 photos of us 的中心词是 photos，属于复数。</p>
+<p>因此：</p>
+<div class="formula">be → are</div>
+<p>这里需要同时使用 Day 16 的名词性成分知识，以及 Day 29 的主谓一致知识。</p>
+<h3 id="chapter-08-4">8.4 第四步：把实义动词变成过去分词</h3>
+<div class="formula">take → took → taken</div>
+<p>正确选择 taken，而不是 took。</p>
+<p>Photos of us are taken.</p>
+<h3 id="chapter-08-5">8.5 第五步：决定是否添加 by + 原主语</h3>
+<p>原来的主语 People 可以变成 by people。</p>
+<p>Photos of us are taken by people.</p>
+<p>不过，by people 没有提供多少有价值的新信息，因此通常可以省略。</p>
+<h3 id="chapter-08-6">8.6 转换过程完整图解</h3>
+<p>原来的主动句</p>
+<svg class="diagram" viewbox="0 0 340 174" xmlns="http://www.w3.org/2000/svg"><rect fill="#DFF2E5" height="37" rx="6" width="90" x="5" y="8"></rect><rect fill="#DFEBFC" height="37" rx="6" width="90" x="113" y="8"></rect><rect fill="#FCE8D5" height="37" rx="6" width="114" x="221" y="8"></rect><g font-size="13" font-weight="bold" text-anchor="middle"><text fill="#24623C" x="50" y="31">People</text><text fill="#245DB3" x="158" y="31">take</text><text fill="#B45A19" x="278" y="31">photos of us</text></g><defs><marker id="arr32o" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5"><path d="M0 0 L7 3.5 L0 7Z" fill="#E29348"></path></marker><marker id="arr32b" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5"><path d="M0 0 L7 3.5 L0 7Z" fill="#5486CF"></path></marker><marker id="arr32g" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5"><path d="M0 0 L7 3.5 L0 7Z" fill="#65A77A"></path></marker></defs><path d="M278 45 C278 78 62 76 62 125" fill="none" marker-end="url(#arr32o)" stroke="#E29348" stroke-width="2.2"></path><path d="M158 45 L168 125" fill="none" marker-end="url(#arr32b)" stroke="#5486CF" stroke-width="2.2"></path><path d="M50 45 C50 100 281 81 281 125" fill="none" marker-end="url(#arr32g)" stroke="#65A77A" stroke-dasharray="5 3" stroke-width="2"></path><rect fill="#FCE8D5" height="39" rx="6" width="114" x="5" y="128"></rect><rect fill="#DFEBFC" height="39" rx="6" width="90" x="125" y="128"></rect><rect fill="#DFF2E5" height="39" rx="6" width="114" x="221" y="128"></rect><g font-size="13" font-weight="bold" text-anchor="middle"><text fill="#B45A19" x="62" y="152">Photos of us</text><text fill="#245DB3" x="170" y="152">are taken</text><text fill="#24623C" x="278" y="152">by people</text></g></svg>
+<p>转换后的被动句</p>
+<p>Photos of us are taken.</p>
+<p>记忆口诀：</p>
+<p><strong>宾语提前作主语，时态不变选助词，动词改成过去分词，执行者放在 by 后面。</strong></p>
+<h2 id="chapter-09">九、改变句子以后，代词也需要变形</h2>
+<p>还记得 Day 6 学习的主格与宾格吗？</p>
+<p>在主动句与被动句的转换中，它们会再次发挥作用。</p>
+<h3 id="chapter-09-1">9.1 原来的宾格变成主格</h3>
+<p>Tom helps me.</p>
+<p>汤姆帮助我。</p>
+<p>改为被动句：</p>
+<p>I am helped by Tom.</p>
+<p>这里不能写成 Me am helped by Tom.</p>
+<p>因为 me 原来是宾格，现在承担主语的工作，必须变成主格 I。</p>
+<h3 id="chapter-09-2">9.2 原来的主格变成宾格</h3>
+<p>He helps us.</p>
+<p>他帮助我们。</p>
+<p>We are helped by him.</p>
+<p>我们受到他的帮助。</p>
+<div class="blocks"><div class="tile green"><b>He</b><small>主格</small></div><div class="tile gray"><b>→</b><small></small></div><div class="tile green"><b>by him</b><small>介词 + 宾格</small></div></div>
+<div class="blocks"><div class="tile orange"><b>us</b><small>宾格</small></div><div class="tile gray"><b>→</b><small></small></div><div class="tile orange"><b>We</b><small>主格</small></div></div>
+<h3 id="chapter-09-3">9.3 人称代词转换表</h3>
+<table>
+<thead>
+<tr>
+<th>主格</th>
+<th>宾格</th>
+<th>by 短语</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I</td>
+<td>me</td>
+<td>by me</td>
+</tr>
+<tr>
+<td>you</td>
+<td>you</td>
+<td>by you</td>
+</tr>
+<tr>
+<td>he</td>
+<td>him</td>
+<td>by him</td>
+</tr>
+<tr>
+<td>she</td>
+<td>her</td>
+<td>by her</td>
+</tr>
+<tr>
+<td>it</td>
+<td>it</td>
+<td>by it</td>
+</tr>
+<tr>
+<td>we</td>
+<td>us</td>
+<td>by us</td>
+</tr>
+<tr>
+<td>they</td>
+<td>them</td>
+<td>by them</td>
+</tr>
+</tbody>
+</table>
+<p>例如：</p>
+<table>
+<thead>
+<tr>
+<th>主动语态</th>
+<th>被动语态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>She teaches us.</td>
+<td>We are taught by her.</td>
+</tr>
+<tr>
+<td>They invited him.</td>
+<td>He was invited by them.</td>
+</tr>
+<tr>
+<td>He helped me.</td>
+<td>I was helped by him.</td>
+</tr>
+<tr>
+<td>We can help them.</td>
+<td>They can be helped by us.</td>
+</tr>
+</tbody>
+</table>
+<p>主格与宾格并不是单词永远不变的身份，而是根据它在句子中承担的工作来选择的形式。</p>
+<h2 id="chapter-10">十、主动变被动积木实验室</h2>
+<div class="lab" data-data='[["Mum", "washes", "the fruit", "The fruit", "is", "washed", "by Mum", "一般现在时，fruit 在此处为不可数名词"], ["Tom", "made", "two kites", "Two kites", "were", "made", "by Tom", "一般过去时，kites 为复数"], ["She", "helped", "me", "I", "was", "helped", "by her", "一般过去时，me 变为主格 I"], ["The teacher", "will read", "the story", "The story", "will be", "read", "by the teacher", "一般将来时，使用 will be"], ["He", "is writing", "two letters", "Two letters", "are being", "written", "by him", "现在进行时，新主语是复数"]]' data-kind="builder" id="builder"><h3>Sentence Builder · 句子变身实验室</h3><p class="muted"></p><div class="labbody"></div></div>
+<p>每次转换时，先自己说出下一步应该怎样变化，再点击验证。</p>
+<h2 id="chapter-11">十一、时态和语态是两个不同的维度</h2>
+<p>这是 Day 32 最重要的认知升级。</p>
+<p>许多学生以为被动语态是第七种时态。</p>
+<p>这种理解是不正确的。</p>
+<p><strong>时态解决时间与动作状态的问题，语态解决叙述角度的问题。</strong></p>
+<h3 id="chapter-11-1">11.1 同一时态，可以有两种语态</h3>
+<table>
+<thead>
+<tr>
+<th>时态</th>
+<th>主动</th>
+<th>被动</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一般现在时</td>
+<td>Mum washes the fruit.</td>
+<td>The fruit is washed.</td>
+</tr>
+<tr>
+<td>一般过去时</td>
+<td>Mum washed the fruit.</td>
+<td>The fruit was washed.</td>
+</tr>
+<tr>
+<td>一般将来时</td>
+<td>Mum will wash the fruit.</td>
+<td>The fruit will be washed.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chapter-11-2">11.2 同一种语态，可以有不同时态</h3>
+<p>观察下面三个被动句：</p>
+<svg class="diagram" viewbox="0 0 340 195" xmlns="http://www.w3.org/2000/svg"><line stroke="#94A3B8" stroke-width="2" x1="23" x2="315" y1="90" y2="90"></line><path d="M315 90 l-9 -5 v10Z" fill="#94A3B8"></path><g text-anchor="middle"><circle cx="58" cy="90" fill="#D79A48" r="6"></circle><circle cx="170" cy="90" fill="#4C90CF" r="6"></circle><circle cx="282" cy="90" fill="#69A777" r="6"></circle><rect fill="#F8EAD5" height="62" rx="8" width="108" x="4" y="5"></rect><text fill="#A66A24" font-size="11" x="58" y="21">过去</text><text fill="#855820" font-size="11" font-weight="bold" x="58" y="39">was washed</text><text fill="#855820" font-size="9" x="58" y="55">昨天被清洗</text><rect fill="#DFEBFC" height="62" rx="8" width="108" x="116" y="5"></rect><text fill="#245DB3" font-size="11" x="170" y="21">一般现在</text><text fill="#245DB3" font-size="11" font-weight="bold" x="170" y="39">is washed</text><text fill="#245DB3" font-size="9" x="170" y="55">按常规被清洗</text><rect fill="#DFF2E5" height="62" rx="8" width="108" x="228" y="5"></rect><text fill="#24623C" font-size="11" x="282" y="21">将来</text><text fill="#24623C" font-size="11" font-weight="bold" x="282" y="39">will be washed</text><text fill="#24623C" font-size="9" x="282" y="55">将要被清洗</text><text font-size="10" x="58" y="111">过去</text><text font-size="10" x="170" y="111">现在</text><text font-size="10" x="282" y="111">将来</text><rect fill="#94A3B8" height="45" opacity=".13" rx="9" width="296" x="22" y="133"></rect><text font-size="12" font-weight="bold" x="170" y="151">washed 始终是过去分词</text><text font-size="10" x="170" y="166">时间改变，语态仍然是被动</text></g></svg>
+<p>这说明过去分词虽然名字中有“过去”两个字，却并不意味着事件一定发生在过去。</p>
+<p>例如：</p>
+<p>The homework will be finished tomorrow.</p>
+<p>家庭作业将在明天完成。</p>
+<p>finished 是过去分词，但是整个句子表达的是将来时间。</p>
+<h2 id="chapter-12">十二、第一种：一般现在时的被动语态</h2>
+<p>Simple Present Passive</p>
+<h3 id="chapter-12-1">12.1 核心公式</h3>
+<div class="formula">am/is/are + V<sub>pp</sub></div>
+<p>用于描述经常发生的被动动作、常规流程、普遍事实等。</p>
+<h3 id="chapter-12-2">12.2 观察日常生活</h3>
+<div class="blocks"><div class="tile green"><svg class="diagram" viewbox="0 0 140 90"><rect fill="#E6EFE7" height="80" rx="8" width="130" x="5" y="5"></rect><rect fill="#52816B" height="33" rx="4" width="102" x="19" y="14"></rect><rect fill="#B69570" height="8" width="39" x="25" y="59"></rect><rect fill="#B69570" height="8" width="39" x="77" y="59"></rect><rect fill="#8C765F" height="14" width="4" x="29" y="67"></rect><rect fill="#8C765F" height="14" width="4" x="60" y="67"></rect><rect fill="#8C765F" height="14" width="4" x="81" y="67"></rect><rect fill="#8C765F" height="14" width="4" x="112" y="67"></rect><path d="M105 24 L88 77" stroke="#C79B6F" stroke-width="4"></path><path d="M79 71 L94 76 L90 84 L74 79Z" fill="#E6B849"></path></svg><b>The classroom is cleaned every day.</b><small>教室每天都有人打扫。</small></div><div class="tile blue"><svg class="diagram" viewbox="0 0 140 90"><rect fill="#E2EDF9" height="80" rx="8" width="130" x="5" y="5"></rect><rect fill="#FFFFFF" height="56" rx="3" stroke="#A9BACD" width="76" x="32" y="17"></rect><path d="M70 17 V73" stroke="#A9BACD"></path><path d="M40 27 H63 M77 27 H100" stroke="#B4BDC6" stroke-width="1.5"></path><path d="M40 34 H63 M77 34 H100" stroke="#B4BDC6" stroke-width="1.5"></path><path d="M40 41 H63 M77 41 H100" stroke="#B4BDC6" stroke-width="1.5"></path><path d="M40 48 H63 M77 48 H100" stroke="#B4BDC6" stroke-width="1.5"></path><path d="M40 55 H63 M77 55 H100" stroke="#B4BDC6" stroke-width="1.5"></path><path d="M40 62 H63 M77 62 H100" stroke="#B4BDC6" stroke-width="1.5"></path><text fill="#4F79A7" font-size="10" font-weight="bold" text-anchor="middle" x="88" y="39">ABC</text></svg><b>English is taught at our school.</b><small>我们学校开设英语课。</small></div></div>
+<h3 id="chapter-12-3">12.3 主谓一致</h3>
+<table>
+<thead>
+<tr>
+<th>新主语</th>
+<th>be</th>
+<th>例句</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I</td>
+<td>am</td>
+<td>I am invited to the party every year.</td>
+</tr>
+<tr>
+<td>the book</td>
+<td>is</td>
+<td>The book is read in class.</td>
+</tr>
+<tr>
+<td>the fruit</td>
+<td>is</td>
+<td>The fruit is washed first.</td>
+</tr>
+<tr>
+<td>the apples</td>
+<td>are</td>
+<td>The apples are washed first.</td>
+</tr>
+<tr>
+<td>the books</td>
+<td>are</td>
+<td>The books are kept in the library.</td>
+</tr>
+</tbody>
+</table>
+<p>尤其要注意：</p>
+<p>Mum washes the apples.</p>
+<p>The apples <strong>are</strong> washed.</p>
+<p>不能因为原来的主语 Mum 是第三人称单数，就继续使用 is。</p>
+<p>被动句的助动词要与<strong>新主语</strong>相匹配。</p>
+<h2 id="chapter-13">十三、第二种：一般过去时的被动语态</h2>
+<p>Simple Past Passive</p>
+<h3 id="chapter-13-1">13.1 核心公式</h3>
+<div class="formula">was/were + V<sub>pp</sub></div>
+<p>用于描述过去发生的被动事件。</p>
+<h3 id="chapter-13-2">13.2 观察例句</h3>
+<p>Tom made a kite yesterday.</p>
+<p>汤姆昨天制作了一个风筝。</p>
+<p>A kite was made by Tom yesterday.</p>
+<p>昨天汤姆制作了一个风筝。（从风筝的角度表达。）</p>
+<svg class="diagram" viewbox="0 0 340 122" xmlns="http://www.w3.org/2000/svg"><rect fill="#F5EDE0" height="112" rx="12" width="330" x="5" y="5"></rect><path d="M15 92 Q75 74 145 93 Q230 71 325 90 V112 H15Z" fill="#ACCA94"></path><path d="M235 14 L268 45 L235 79 L202 45Z" fill="#E88C68" stroke="#A46D49" stroke-width="1.8"></path><path d="M235 14 L235 79 M202 45 H268" stroke="#A46D49" stroke-width="1.4"></path><path d="M235 79 Q259 94 218 104 Q200 108 195 93" fill="none" stroke="#997953" stroke-width="1.5"></path><rect fill="#FFFFFF" height="65" rx="7" stroke="#DCC8A7" width="133" x="24" y="17"></rect><text fill="#A66A24" font-size="12" text-anchor="middle" x="90" y="35">Yesterday</text><text fill="#855820" font-size="18" font-weight="bold" text-anchor="middle" x="90" y="59">was made</text><text fill="#855820" font-size="9" text-anchor="middle" x="90" y="73">一般过去时 · 被动</text></svg>
+<h3 id="chapter-13-3">13.3 单数与复数比较</h3>
+<table>
+<thead>
+<tr>
+<th>主动语态</th>
+<th>被动语态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dad repaired my bike.</td>
+<td>My bike was repaired.</td>
+</tr>
+<tr>
+<td>Dad repaired our bikes.</td>
+<td>Our bikes were repaired.</td>
+</tr>
+<tr>
+<td>She wrote a letter.</td>
+<td>A letter was written.</td>
+</tr>
+<tr>
+<td>She wrote two letters.</td>
+<td>Two letters were written.</td>
+</tr>
+</tbody>
+</table>
+<p>过去时主要检查两个问题：</p>
+<p>第一，选择 was 还是 were？</p>
+<p>第二，使用的是过去式还是过去分词？</p>
+<p>错误：</p>
+<p>Two letters were wrote.</p>
+<p>正确：</p>
+<p>Two letters were written.</p>
+<h2 id="chapter-14">十四、第三种：一般将来时的被动语态</h2>
+<p>Simple Future Passive</p>
+<h3 id="chapter-14-1">14.1 核心公式</h3>
+<div class="formula">will + be + V<sub>pp</sub></div>
+<p>will 后面使用动词原形，因此被动语态的 be 必须保持原形。</p>
+<h3 id="chapter-14-2">14.2 观察例句</h3>
+<p>We will clean the classroom tomorrow.</p>
+<p>我们明天将打扫教室。</p>
+<p>The classroom will be cleaned tomorrow.</p>
+<p>教室将在明天被打扫。</p>
+<div class="blocks"><div class="tile gray"><b>The classroom</b><small></small></div><div class="tile green"><b>will</b><small>将来</small></div><div class="tile blue"><b>be</b><small>原形</small></div><div class="tile orange"><b>cleaned</b><small>过去分词</small></div></div>
+<p>will be cleaned — 完整谓语</p>
+<p>其他例句：</p>
+<p>The work will be finished tomorrow.</p>
+<p>这项工作将在明天完成。</p>
+<p>The books will be sent to the school next week.</p>
+<p>这些书将在下周寄到学校。</p>
+<h3 id="chapter-14-3">14.3 be going to 的被动形式</h3>
+<p>一般将来时还有一种常见表达方式。</p>
+<div class="formula">am/is/are + going to + be + V<sub>pp</sub></div>
+<p>They are going to build a new library.</p>
+<p>他们打算建造一座新图书馆。</p>
+<p>A new library is going to be built.</p>
+<p>一座新图书馆将要建成。</p>
+<p>注意 is going to be 中的两个 be 形式承担不同的语法工作，不能随意删除。</p>
+<h2 id="chapter-15">十五、第四种：现在进行时的被动语态</h2>
+<p>Present Continuous Passive</p>
+<p>这是今天较难的一部分。</p>
+<h3 id="chapter-15-1">15.1 先回忆现在进行时</h3>
+<div class="formula">be + V<sub>ing</sub></div>
+<p>Mum is washing the fruit.</p>
+<p>妈妈正在清洗水果。</p>
+<p>如果需要从水果的角度描述这件正在发生的事情，就不能只说：</p>
+<p>The fruit is washed.</p>
+<p>因为这通常不表达此刻正在清洗的过程。</p>
+<h3 id="chapter-15-2">15.2 核心公式</h3>
+<div class="formula">am/is/are + being + V<sub>pp</sub></div>
+<p>The fruit is being washed.</p>
+<p>水果正在被清洗。</p>
+<h3 id="chapter-15-3">15.3 being 是怎样产生的？</h3>
+<p>进行时结构</p>
+<div class="blocks"><div class="tile blue"><b>is</b></div><div class="tile orange"><b>doing</b></div></div>
+<p>被动结构</p>
+<div class="blocks"><div class="tile blue"><b>be</b></div><div class="tile orange"><b>done</b></div></div>
+<p>进行时与被动语态叠加 ↓</p>
+<div class="blocks"><div class="tile blue"><b>is</b><small>进行时助词</small></div><div class="tile green"><b>being</b><small>be 的-ing形式</small></div><div class="tile orange"><b>done</b><small>过去分词</small></div></div>
+<p>我们不能直接把 washing 改成 washed 然后结束。</p>
+<p>必须保留进行时需要的 -ing 形式，而这个 -ing 由被动助动词 be 承担，变成 being。</p>
+<h3 id="chapter-15-4">15.4 三句话的区别</h3>
+<table>
+<thead>
+<tr>
+<th>句子</th>
+<th>时态与语态</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mum is washing the fruit.</td>
+<td>现在进行时·主动</td>
+<td>妈妈正在洗水果</td>
+</tr>
+<tr>
+<td>The fruit is washed.</td>
+<td>一般现在时·被动</td>
+<td>水果被清洗（如常规步骤）</td>
+</tr>
+<tr>
+<td>The fruit is being washed.</td>
+<td>现在进行时·被动</td>
+<td>水果正在被清洗</td>
+</tr>
+</tbody>
+</table>
+<p>其他例句：</p>
+<p>A new bridge is being built.</p>
+<p>一座新桥正在建造。</p>
+<p>The windows are being cleaned.</p>
+<p>窗户正在被清洁。</p>
+<p>The letters are being written.</p>
+<p>这些信正在被书写。</p>
+<h2 id="chapter-16">十六、第五种：过去进行时的被动语态</h2>
+<p>Past Continuous Passive</p>
+<h3 id="chapter-16-1">16.1 核心公式</h3>
+<div class="formula">was/were + being + V<sub>pp</sub></div>
+<p>与现在进行时的被动语态相比，只需要把第一部分助动词改成过去时的形式。</p>
+<table>
+<thead>
+<tr>
+<th>现在进行时</th>
+<th>过去进行时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>is being washed</td>
+<td>was being washed</td>
+</tr>
+<tr>
+<td>are being washed</td>
+<td>were being washed</td>
+</tr>
+<tr>
+<td>is being built</td>
+<td>was being built</td>
+</tr>
+<tr>
+<td>are being cleaned</td>
+<td>were being cleaned</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chapter-16-2">16.2 观察过去的某个时间点</h3>
+<p>At eight yesterday morning, Mum was washing the fruit.</p>
+<p>昨天早晨八点，妈妈正在洗水果。</p>
+<p>At eight yesterday morning, the fruit was being washed.</p>
+<p>昨天早晨八点，水果正在被清洗。</p>
+<svg class="diagram" viewbox="0 0 340 140" xmlns="http://www.w3.org/2000/svg"><rect fill="#94A3B8" height="130" opacity=".09" rx="12" width="330" x="5" y="5"></rect><rect fill="#D7E9D8" height="24" rx="12" width="176" x="27" y="32"></rect><line stroke="#94A3B8" stroke-width="2" x1="23" x2="316" y1="69" y2="69"></line><line stroke="#4D9666" stroke-dasharray="4 3" stroke-width="1.8" x1="115" x2="115" y1="18" y2="92"></line><circle cx="115" cy="69" fill="#4D9666" r="5"></circle><g font-size="11" text-anchor="middle"><text x="115" y="13">昨天 8:00</text><text fill="#326445" font-weight="bold" x="115" y="48">was being washed</text><text x="27" y="83">之前</text><text x="203" y="83">之后</text><text x="302" y="83">现在</text><text font-size="12" x="170" y="118">站在过去的时间点观察正在进行的被动动作</text></g><path d="M25 69 l7 -4 v8Z M317 69 l-7 -4 v8Z" fill="#94A3B8"></path></svg>
+<h3 id="chapter-16-3">16.3 对比一般过去时</h3>
+<p>The classroom was cleaned yesterday.</p>
+<p>教室昨天被打扫了。</p>
+<p>The classroom was being cleaned at eight yesterday morning.</p>
+<p>昨天早晨八点，教室正在被打扫。</p>
+<p>前者关注过去发生的事件。</p>
+<p>后者关注过去某一时刻正在进行的过程，并不单独说明这个过程后来是否完成。</p>
+<h2 id="chapter-17">十七、第六种：现在完成时的被动语态</h2>
+<p>Present Perfect Passive</p>
+<h3 id="chapter-17-1">17.1 先回忆现在完成时</h3>
+<div class="formula">have/has + V<sub>pp</sub></div>
+<p>Mum has washed the fruit.</p>
+<p>妈妈已经洗了水果。</p>
+<p>从水果的角度观察：</p>
+<p>The fruit has been washed.</p>
+<p>水果已经洗好了。</p>
+<h3 id="chapter-17-2">17.2 核心公式</h3>
+<div class="formula">have/has + been + V<sub>pp</sub></div>
+<p>为什么使用 been，而不是 being？</p>
+<p>因为完成时要求 have/has 后面使用过去分词。</p>
+<p>be 的过去分词正是 been。</p>
+<p>完成时结构</p>
+<div class="blocks"><div class="tile blue"><b>has</b></div><div class="tile orange"><b>done</b></div></div>
+<p>被动结构</p>
+<div class="blocks"><div class="tile blue"><b>be</b></div><div class="tile orange"><b>done</b></div></div>
+<p>完成时与被动语态叠加 ↓</p>
+<div class="blocks"><div class="tile blue"><b>has</b><small>完成时助词</small></div><div class="tile green"><b>been</b><small>be 的过去分词</small></div><div class="tile orange"><b>done</b><small>实义动词过去分词</small></div></div>
+<h3 id="chapter-17-3">17.3 进行与完成的区别</h3>
+<div class="two"><div>
+<svg class="diagram" viewbox="0 0 150 100" xmlns="http://www.w3.org/2000/svg"><rect fill="#E4EFF8" height="90" rx="10" width="140" x="5" y="5"></rect><path d="M49 35 V18 H93 Q110 18 110 35 V42" fill="none" stroke="#98A8B9" stroke-width="9"></path><path d="M99 46 q-8 10 0 15 q8 -5 0 -15" fill="#65B8E1"></path><path d="M110 46 q-8 10 0 15 q8 -5 0 -15" fill="#65B8E1"></path><path d="M121 46 q-8 10 0 15 q8 -5 0 -15" fill="#65B8E1"></path><ellipse cx="75" cy="76" fill="#9CC4DB" rx="53" ry="15"></ellipse><circle cx="47" cy="72" fill="#DF7462" r="12"></circle><circle cx="69" cy="72" fill="#DF7462" r="12"></circle><circle cx="91" cy="72" fill="#DF7462" r="12"></circle><circle cx="108" cy="72" fill="#DF7462" r="12"></circle></svg>
+<p><strong>is being washed</strong></p>
+<p>正在清洗</p>
+<p>过程尚在进行</p>
+</div><div>
+<svg class="diagram" viewbox="0 0 150 100" xmlns="http://www.w3.org/2000/svg"><rect fill="#E8F2E5" height="90" rx="10" width="140" x="5" y="5"></rect><ellipse cx="75" cy="77" fill="#FFFFFF" rx="54" ry="15" stroke="#9BB6BF"></ellipse><circle cx="45" cy="69" fill="#DF7462" r="13"></circle><path d="M45 56 l2 -7" stroke="#689456" stroke-width="3"></path><circle cx="67" cy="69" fill="#DF7462" r="13"></circle><path d="M67 56 l2 -7" stroke="#689456" stroke-width="3"></path><circle cx="88" cy="69" fill="#DF7462" r="13"></circle><path d="M88 56 l2 -7" stroke="#689456" stroke-width="3"></path><circle cx="109" cy="69" fill="#DF7462" r="13"></circle><path d="M109 56 l2 -7" stroke="#689456" stroke-width="3"></path><circle cx="75" cy="27" fill="#70AB7D" r="15"></circle><path d="M67 27 l6 6 l11 -13" fill="none" stroke="white" stroke-linecap="round" stroke-width="3"></path></svg>
+<p><strong>has been washed</strong></p>
+<p>已经清洗</p>
+<p>关注现有结果</p>
+</div></div>
+<p>例句：</p>
+<p>The homework has been finished.</p>
+<p>家庭作业已经完成。</p>
+<p>The windows have been cleaned.</p>
+<p>窗户已经清洁干净。</p>
+<p>The books have been sent to the school.</p>
+<p>这些书已经寄往学校。</p>
+<p>这里的 have 或 has 同样要根据新的主语选择。</p>
+<h2 id="chapter-18">十八、六大时态与被动语态总览</h2>
+<p>到这里，我们已经把 Day 8、Day 11 及中级时态课程学习的六种时态，与今天的被动语态组合起来了。</p>
+<h3 id="chapter-18-1">18.1 六大时态完整对照表</h3>
+<p>以 make 为例：</p>
+<table>
+<thead>
+<tr>
+<th>时态</th>
+<th>主动谓语</th>
+<th>被动谓语</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一般现在时</td>
+<td>makes</td>
+<td>is made</td>
+</tr>
+<tr>
+<td>一般过去时</td>
+<td>made</td>
+<td>was made</td>
+</tr>
+<tr>
+<td>一般将来时</td>
+<td>will make</td>
+<td>will be made</td>
+</tr>
+<tr>
+<td>现在进行时</td>
+<td>is making</td>
+<td>is being made</td>
+</tr>
+<tr>
+<td>过去进行时</td>
+<td>was making</td>
+<td>was being made</td>
+</tr>
+<tr>
+<td>现在完成时</td>
+<td>has made</td>
+<td>has been made</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chapter-18-2">18.2 六大时态被动结构公式</h3>
+<p>一般现在时</p>
+<div class="blocks"><div class="tile blue"><b>am / is / are</b></div><div class="tile orange"><b>done</b></div></div>
+<p>一般过去时</p>
+<div class="blocks"><div class="tile blue"><b>was / were</b></div><div class="tile orange"><b>done</b></div></div>
+<p>一般将来时</p>
+<div class="blocks"><div class="tile blue"><b>will</b></div><div class="tile green"><b>be</b></div><div class="tile orange"><b>done</b></div></div>
+<p>现在进行时</p>
+<div class="blocks"><div class="tile blue"><b>am / is / are</b></div><div class="tile green"><b>being</b></div><div class="tile orange"><b>done</b></div></div>
+<p>过去进行时</p>
+<div class="blocks"><div class="tile blue"><b>was / were</b></div><div class="tile green"><b>being</b></div><div class="tile orange"><b>done</b></div></div>
+<p>现在完成时</p>
+<div class="blocks"><div class="tile blue"><b>have / has</b></div><div class="tile green"><b>been</b></div><div class="tile orange"><b>done</b></div></div>
+<p>限定助动词 · 被动 be 的相应形式 · 实义动词过去分词</p>
+<p>在这些结构中，done 代表实义动词的过去分词，并不是说所有动词都必须变成单词 done。</p>
+<h3 id="chapter-18-3">18.3 为什么不需要死记六套独立公式？</h3>
+<p>因为它们都可以从同一个基础结构推导出来：</p>
+<div class="formula">be + V<sub>pp</sub></div>
+<p>给这个结构增加不同的时态要求即可。</p>
+<table>
+<thead>
+<tr>
+<th>外层语法要求</th>
+<th>be 应采用的形式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一般现在时</td>
+<td>am / is / are</td>
+</tr>
+<tr>
+<td>一般过去时</td>
+<td>was / were</td>
+</tr>
+<tr>
+<td>will 后面</td>
+<td>be</td>
+</tr>
+<tr>
+<td>进行时需要 -ing</td>
+<td>being</td>
+</tr>
+<tr>
+<td>完成时需要过去分词</td>
+<td>been</td>
+</tr>
+<tr>
+<td>情态动词后面</td>
+<td>be</td>
+</tr>
+</tbody>
+</table>
+<p>理解这一点，比单独记忆七组被动语态公式更加重要。</p>
+<h2 id="chapter-19">十九、时态与语态组合实验室</h2>
+<p>下面我们建立一个可以同时改变时态、语态和主语数量的语法实验室。</p>
+<div class="lab" data-data='[["制作风筝 make", "a kite", "two kites", "make", "makes", "made", "making", "made"], ["写信 write", "a letter", "two letters", "write", "writes", "wrote", "writing", "written"], ["清洁窗户 clean", "a window", "two windows", "clean", "cleans", "cleaned", "cleaning", "cleaned"], ["读书 read", "a book", "two books", "read", "reads", "read", "reading", "read"]]' data-kind="tense" id="tense"><h3>Tense × Voice Lab</h3><p class="muted"></p><div class="labbody"></div></div>
+<p>请完成三个探索任务：</p>
+<ol>
+<li>保持动作不变，依次切换六种时态，观察被动结构中的变化。</li>
+<li>保持时态不变，把一个物品变成两个，观察 is、are、was、were、has、have 的变化。</li>
+<li>切换主动和被动语态，判断原句的时态是否发生改变。</li>
+</ol>
+<p>最终发现：</p>
+<p><strong>无论被动结构怎样变化，表示主要动作的实义动词始终采用过去分词。</strong></p>
+<h2 id="chapter-20">二十、情态动词与被动语态</h2>
+<p>Modal Verbs + Passive Voice</p>
+<p>在 Day 13 和 Day 26，我们学习了情态动词的不同含义。</p>
+<p>今天让情态动词与被动语态组合。</p>
+<h3 id="chapter-20-1">20.1 核心公式</h3>
+<div class="formula">情态动词 + be + V<sub>pp</sub></div>
+<p>因为情态动词后面需要动词原形，所以这里必须使用 be。</p>
+<h3 id="chapter-20-2">20.2 三种最重要的表达</h3>
+<div class="blocks"><div class="tile blue"><b>can</b></div><div class="tile green"><b>be</b></div><div class="tile orange"><b>reused</b></div></div>
+<p>Paper can be reused.</p>
+<p>纸张可以被再次使用。 能力、可能性</p>
+<div class="blocks"><div class="tile blue"><b>must</b></div><div class="tile green"><b>be</b></div><div class="tile orange"><b>washed</b></div></div>
+<p>The fruit must be washed.</p>
+<p>水果必须清洗。 必须、要求</p>
+<div class="blocks"><div class="tile blue"><b>should</b></div><div class="tile green"><b>be</b></div><div class="tile orange"><b>protected</b></div></div>
+<p>Animals should be protected.</p>
+<p>动物应该受到保护。 建议、责任</p>
+<h3 id="chapter-20-3">20.3 主动与被动对照</h3>
+<table>
+<thead>
+<tr>
+<th>主动句</th>
+<th>被动句</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>We can reuse paper.</td>
+<td>Paper can be reused.</td>
+</tr>
+<tr>
+<td>We must follow the rules.</td>
+<td>The rules must be followed.</td>
+</tr>
+<tr>
+<td>We should protect animals.</td>
+<td>Animals should be protected.</td>
+</tr>
+<tr>
+<td>You can open the door.</td>
+<td>The door can be opened.</td>
+</tr>
+<tr>
+<td>We must finish the work.</td>
+<td>The work must be finished.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chapter-20-4">20.4 常见错误</h3>
+<table>
+<thead>
+<tr>
+<th>错误</th>
+<th>正确</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>can washed</td>
+<td>can be washed</td>
+<td>缺少 be</td>
+</tr>
+<tr>
+<td>can be wash</td>
+<td>can be washed</td>
+<td>缺少过去分词</td>
+</tr>
+<tr>
+<td>must is cleaned</td>
+<td>must be cleaned</td>
+<td>情态动词后使用原形</td>
+</tr>
+<tr>
+<td>should be protect</td>
+<td>should be protected</td>
+<td>被动语态需要过去分词</td>
+</tr>
+</tbody>
+</table>
+<p>这里需要同时满足两个要求：</p>
+<p>情态动词要求 be 使用原形；被动语态要求实义动词使用过去分词。</p>
+<h2 id="chapter-21">二十一、被动语态的肯定、否定和疑问</h2>
+<p>Day 9 和 Day 17 已经系统讲解了句型转换。</p>
+<p>其实，被动语态并不需要学习一套全新的转换规则。</p>
+<p>只需要找到<strong>完整谓语中的第一个限定助动词</strong>。</p>
+<h3 id="chapter-21-1">21.1 肯定句变否定句</h3>
+<p>在第一个助动词后面添加 not。</p>
+<p>肯定句</p>
+<div class="blocks"><div class="tile gray"><b>The fruit</b></div><div class="tile blue"><b>has</b></div><div class="tile gray"><b>been washed.</b></div></div>
+<p>↓ 否定句</p>
+<div class="blocks"><div class="tile gray"><b>The fruit</b></div><div class="tile blue"><b>has</b></div><div class="tile red"><b>not</b></div><div class="tile gray"><b>been washed.</b></div></div>
+<p>The fruit has not been washed.</p>
+<p>水果还没有清洗。</p>
+<h3 id="chapter-21-2">21.2 肯定句变一般疑问句</h3>
+<p>把第一个助动词移动到主语前面。</p>
+<svg class="diagram" viewbox="0 0 340 150" xmlns="http://www.w3.org/2000/svg"><rect fill="#E5E7EB" height="36" rx="6" width="93" x="7" y="5"></rect><rect fill="#DFEBFC" height="36" rx="6" width="48" x="106" y="5"></rect><rect fill="#E1EFDD" height="36" rx="6" width="69" x="160" y="5"></rect><rect fill="#FCE8D5" height="36" rx="6" width="98" x="235" y="5"></rect><g font-size="12" text-anchor="middle"><text fill="#374151" x="53" y="27">The fruit</text><text fill="#245DB3" font-weight="bold" x="130" y="27">has</text><text fill="#326445" x="194" y="27">been</text><text fill="#B45A19" x="284" y="27">washed.</text></g><path d="M130 42 Q130 78 31 100" fill="none" stroke="#5486CF" stroke-width="2.4"></path><path d="M31 100 l8 -1 l-4 -7Z" fill="#5486CF"></path><path d="M53 42 Q53 68 104 100" fill="none" stroke="#94A3B8" stroke-width="1.6"></path><path d="M194 42 V100 M284 42 V100" stroke="#94A3B8" stroke-dasharray="4 3" stroke-width="1.3"></path><rect fill="#DFEBFC" height="36" rx="6" width="48" x="7" y="105"></rect><rect fill="#E5E7EB" height="36" rx="6" width="93" x="61" y="105"></rect><rect fill="#E1EFDD" height="36" rx="6" width="69" x="160" y="105"></rect><rect fill="#FCE8D5" height="36" rx="6" width="98" x="235" y="105"></rect><g font-size="12" text-anchor="middle"><text fill="#245DB3" font-weight="bold" x="31" y="127">Has</text><text fill="#374151" x="107" y="127">the fruit</text><text fill="#326445" x="194" y="127">been</text><text fill="#B45A19" x="284" y="127">washed?</text></g></svg>
+<p>Has the fruit been washed?</p>
+<p>水果已经清洗了吗？</p>
+<p>简略回答：</p>
+<p>Yes, it has.</p>
+<p>No, it hasn't.</p>
+<h3 id="chapter-21-3">21.3 七类被动结构的句型转换表</h3>
+<table>
+<thead>
+<tr>
+<th>肯定句</th>
+<th>否定句</th>
+<th>一般疑问句</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>It is made.</td>
+<td>It isn't made.</td>
+<td>Is it made?</td>
+</tr>
+<tr>
+<td>It was made.</td>
+<td>It wasn't made.</td>
+<td>Was it made?</td>
+</tr>
+<tr>
+<td>It will be made.</td>
+<td>It won't be made.</td>
+<td>Will it be made?</td>
+</tr>
+<tr>
+<td>It is being made.</td>
+<td>It isn't being made.</td>
+<td>Is it being made?</td>
+</tr>
+<tr>
+<td>It was being made.</td>
+<td>It wasn't being made.</td>
+<td>Was it being made?</td>
+</tr>
+<tr>
+<td>It has been made.</td>
+<td>It hasn't been made.</td>
+<td>Has it been made?</td>
+</tr>
+<tr>
+<td>It can be made.</td>
+<td>It can't be made.</td>
+<td>Can it be made?</td>
+</tr>
+</tbody>
+</table>
+<p>特别注意：这些结构中已经有助动词，所以不再添加 do、does 或 did。</p>
+<p>错误：</p>
+<p>Does the fruit is washed?</p>
+<p>正确：</p>
+<p>Is the fruit washed?</p>
+<h3 id="chapter-21-4">21.4 被动语态的特殊疑问句</h3>
+<p>我们仍然可以利用特殊疑问词询问时间、地点、方式或执行者。</p>
+<table>
+<thead>
+<tr>
+<th>疑问词</th>
+<th>例句</th>
+<th>中文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>When</td>
+<td>When was the bridge built?</td>
+<td>这座桥是什么时候建造的？</td>
+</tr>
+<tr>
+<td>Where</td>
+<td>Where was the kite made?</td>
+<td>这个风筝是在哪里制作的？</td>
+</tr>
+<tr>
+<td>How</td>
+<td>How is fruit salad made?</td>
+<td>水果沙拉是怎样制作的？</td>
+</tr>
+<tr>
+<td>Who</td>
+<td>Who was the picture painted by?</td>
+<td>这幅画是谁画的？</td>
+</tr>
+<tr>
+<td>Why</td>
+<td>Why was the door closed?</td>
+<td>门为什么被关上了？</td>
+</tr>
+</tbody>
+</table>
+<p>询问执行者时，也可以使用较正式的表达：</p>
+<p>By whom was the picture painted?</p>
+<p>现阶段能够理解即可，不要求熟练使用 whom。</p>
+<h3 id="chapter-21-5">21.5 当疑问词本身充当主语</h3>
+<p>What was made yesterday?</p>
+<p>昨天制作了什么？</p>
+<p>这里 What 就是主语，不需要再添加一个主语。</p>
+<h2 id="chapter-22">二十二、句型变身实验室</h2>
+<div class="lab" data-data="[[&quot;一般现在时&quot;, &quot;The fruit&quot;, &quot;is&quot;, &quot;washed&quot;, &quot;isn't&quot;, &quot;it&quot;], [&quot;一般过去时&quot;, &quot;The letters&quot;, &quot;were&quot;, &quot;written&quot;, &quot;weren't&quot;, &quot;they&quot;], [&quot;一般将来时&quot;, &quot;The room&quot;, &quot;will&quot;, &quot;be cleaned&quot;, &quot;won't&quot;, &quot;it&quot;], [&quot;现在进行时&quot;, &quot;The bridge&quot;, &quot;is&quot;, &quot;being built&quot;, &quot;isn't&quot;, &quot;it&quot;], [&quot;过去进行时&quot;, &quot;The windows&quot;, &quot;were&quot;, &quot;being cleaned&quot;, &quot;weren't&quot;, &quot;they&quot;], [&quot;现在完成时&quot;, &quot;The books&quot;, &quot;have&quot;, &quot;been sent&quot;, &quot;haven't&quot;, &quot;they&quot;], [&quot;情态动词&quot;, &quot;The work&quot;, &quot;must&quot;, &quot;be finished&quot;, &quot;mustn't&quot;, &quot;it&quot;]]" data-kind="forms" id="forms"><h3>Sentence Transformation Lab</h3><p class="muted"></p><div class="labbody"></div></div>
+<p>无论完整谓语有两个、三个还是更多单词，都不需要逐个移动。</p>
+<p>只处理第一个助动词。</p>
+<h2 id="chapter-23">二十三、什么时候需要 by？什么时候可以省略？</h2>
+<h3 id="chapter-23-1">23.1 执行者很重要时</h3>
+<p>The picture was painted by my grandfather.</p>
+<p>这幅画是我爷爷画的。</p>
+<p>这里 by my grandfather 提供了重要信息。</p>
+<p>如果删掉它，虽然语法仍然正确，但我们就不知道画是谁画的了。</p>
+<h3 id="chapter-23-2">23.2 执行者不知道时</h3>
+<p>My bike was stolen last night.</p>
+<p>我的自行车昨晚被偷了。</p>
+<p>我们不知道是谁偷的，因此没有必要添加 by somebody。</p>
+<h3 id="chapter-23-3">23.3 执行者显而易见或不重要时</h3>
+<p>The classroom is cleaned every day.</p>
+<p>教室每天都有人打扫。</p>
+<p>English is spoken in many countries.</p>
+<p>许多国家的人都说英语。</p>
+<p>The fruit is washed first.</p>
+<p>首先清洗水果。</p>
+<p>这些句子已经能够完整地表达主要内容。</p>
+<h3 id="chapter-23-4">23.4 by 不一定表示动作执行者</h3>
+<p>这也是介词知识的重要应用。</p>
+<table>
+<thead>
+<tr>
+<th>表达</th>
+<th>by 的含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The book was written by Tom.</td>
+<td>由汤姆创作</td>
+</tr>
+<tr>
+<td>I go to school by bus.</td>
+<td>乘坐公交车</td>
+</tr>
+<tr>
+<td>The boy stands by the window.</td>
+<td>在窗户旁边</td>
+</tr>
+<tr>
+<td>Please finish it by Friday.</td>
+<td>在星期五或之前完成</td>
+</tr>
+</tbody>
+</table>
+<p>不能一看到 by 就认为句子使用了被动语态。</p>
+<h3 id="chapter-23-5">23.5 by 与 with 的区别</h3>
+<p>The apple was cut <strong>by Tom</strong> <strong>with a knife</strong>.</p>
+<p>苹果是汤姆用刀切的。</p>
+<div class="blocks"><div class="tile gray"><b>🧑 by Tom</b><small>动作执行者</small></div><div class="tile gray"><b>🔪 with a knife</b><small>使用的工具</small></div><div class="tile gray"><b>🍎 the apple</b><small>动作承受者</small></div></div>
+<p>by 告诉我们是谁做的。</p>
+<p>with 在这个句子中告诉我们使用了什么工具。</p>
+<h2 id="chapter-24">二十四、最容易产生的误解：be + 过去分词一定是被动吗？</h2>
+<p>这部分需要连接昨天 Day 31 的分词知识。</p>
+<p>观察下面四句话：</p>
+<table>
+<thead>
+<tr>
+<th>句子</th>
+<th>主要结构</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>She is happy.</td>
+<td>系动词 + 形容词</td>
+</tr>
+<tr>
+<td>She is reading.</td>
+<td>进行时助动词 + 现在分词</td>
+</tr>
+<tr>
+<td>The book is read every day.</td>
+<td>被动助动词 + 过去分词</td>
+</tr>
+<tr>
+<td>She is interested in science.</td>
+<td>系动词 + 分词形容词及补足成分</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chapter-24-1">24.1 动作被动与状态描述</h3>
+<p>比较：</p>
+<p>The door was closed by Tom at eight.</p>
+<p>汤姆八点关上了门。</p>
+<p>The door was closed all day.</p>
+<p>门一整天都是关着的。</p>
+<div class="two"><div>
+<svg class="diagram" viewbox="0 0 150 130" xmlns="http://www.w3.org/2000/svg"><rect fill="#EFE8D9" height="120" rx="8" width="140" x="5" y="5"></rect><rect fill="#B69D78" height="100" width="67" x="24" y="15"></rect><path d="M27 17 L57 33 V111 L27 115Z" fill="#DBB281" stroke="#947554" stroke-width="2"></path><circle cx="49" cy="76" fill="#877055" r="3"></circle><path d="M94 64 Q85 50 66 54 M66 54 l7 -6 M66 54 l8 4" fill="none" stroke="#B57336" stroke-width="2"></path><circle cx="115" cy="42" fill="#E8C4A2" r="10"></circle><path d="M102 79 Q101 55 115 55 Q129 55 130 79" fill="#7799B6"></path><path d="M104 62 L87 69" stroke="#E8C4A2" stroke-linecap="round" stroke-width="7"></path><path d="M110 79 L106 108 M122 79 L126 108" stroke="#64748B" stroke-width="7"></path></svg>
+<p><strong>关门这个动作</strong></p>
+<p>动作性被动</p>
+</div><div>
+<svg class="diagram" viewbox="0 0 150 130" xmlns="http://www.w3.org/2000/svg"><rect fill="#E5EEE5" height="120" rx="8" width="140" x="5" y="5"></rect><rect fill="#947554" height="100" rx="2" width="64" x="43" y="15"></rect><rect fill="#C9A777" height="92" width="54" x="48" y="20"></rect><rect fill="#D7B88A" height="36" rx="3" stroke="#B28D60" width="40" x="55" y="29"></rect><rect fill="#D7B88A" height="29" rx="3" stroke="#B28D60" width="40" x="55" y="75"></rect><circle cx="91" cy="70" fill="#8E704D" r="4"></circle></svg>
+<p><strong>门关着的状态</strong></p>
+<p>状态性描述</p>
+</div></div>
+<p>两句话中都出现了 was closed。</p>
+<p>但是第一句强调关门的事件，第二句主要描述门所处的状态。</p>
+<h3 id="chapter-24-2">24.2 重新认识情绪分词</h3>
+<table>
+<thead>
+<tr>
+<th>表达</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The boy is excited.</td>
+<td>男孩感到兴奋。</td>
+</tr>
+<tr>
+<td>She is worried.</td>
+<td>她感到担心。</td>
+</tr>
+<tr>
+<td>I am interested in science.</td>
+<td>我对科学感兴趣。</td>
+</tr>
+<tr>
+<td>They are tired.</td>
+<td>他们感到疲倦。</td>
+</tr>
+</tbody>
+</table>
+<p>这些句子在通常的语境中主要描述人的情绪或状态，可以按主系表结构理解，而不必机械地翻译成“被兴奋”“被担心”。</p>
+<h3 id="chapter-24-3">24.3 判断路线</h3>
+<div class="blocks"><div class="tile gray"><b>看到 be + 过去分词形式</b></div></div>
+<p>↓ 句子主要在描述什么？</p>
+<div class="blocks"><div class="tile blue"><b>受到某种动作</b><small>The window was broken by Tom. → 被动事件</small></div><div class="tile orange"><b>处于某种状态</b><small>The window remained broken. → 状态、形容词性表达</small></div></div>
+<p>需要注意的是，某些过去分词结构可以有不止一种分析，要结合上下文判断。by 短语、动作发生的具体时间、是否强调事件过程等都可以帮助我们理解，但不是绝对的判断标准。</p>
+<h2 id="chapter-25">二十五、所有主动句都可以变成被动句吗？</h2>
+<p>答案是否定的。</p>
+<p>这是 Day 33 将深入研究的内容，今天先建立基本边界。</p>
+<h3 id="chapter-25-1">25.1 普通主谓宾结构</h3>
+<p>Tom reads the book.</p>
+<p>主语 + 谓语 + 宾语。</p>
+<p>存在一个可以提升为新主语的宾语，因此可以改写为：</p>
+<p>The book is read by Tom.</p>
+<h3 id="chapter-25-2">25.2 不及物动词构成的主谓句</h3>
+<p>The rain stops.</p>
+<p>雨停了。</p>
+<p>The baby sleeps.</p>
+<p>婴儿睡觉。</p>
+<p>The sun rises.</p>
+<p>太阳升起。</p>
+<p>这些句子没有可以直接移动到主语位置的宾语，因此不能按照今天的五步转换法变成普通被动句。</p>
+<p>错误：</p>
+<p>The rain is stopped.</p>
+<p>如果想表达原句中“雨自然停了”的意思，不能这样转换；is stopped 在其他语境中可能表达被某种力量阻止。</p>
+<h3 id="chapter-25-3">25.3 主系表句型</h3>
+<p>The fish tastes good.</p>
+<p>鱼尝起来很好吃。</p>
+<p>其中 good 是形容词，作表语，而不是宾语。</p>
+<p>不能改写成：</p>
+<p>The fish is tasted good.</p>
+<h3 id="chapter-25-4">25.4 有宾语也不一定适合改写</h3>
+<p>I have a bike.</p>
+<p>我有一辆自行车。</p>
+<p>这里 have 表示拥有关系，虽然有宾语，但通常不能自然地改成 A bike is had by me 来表达同样的拥有关系。</p>
+<p>因此，判断是否适合使用被动语态，不仅要检查有没有宾语，还需要理解动词的实际含义。</p>
+<p>明天 Day 33 将进一步学习双宾语的被动、make sb. do 的特殊被动形式、need doing，以及 be made of/from/in 等结构。</p>
+<h2 id="chapter-26">二十六、课文精读一：How to Make Fruit Salad</h2>
+<p>四年级上册 Unit 5 Lesson 18。</p>
+<p>今天重新回到已经学习过的水果沙拉课文。这一次，我们不再仅仅观察名词的数量和祈使句，而是尝试改变整篇文章的叙述方式。</p>
+<h3 id="chapter-26-1">26.1 食材准备</h3>
+<svg class="diagram" viewbox="0 0 340 135" xmlns="http://www.w3.org/2000/svg"><rect fill="#F5EFE3" height="127" rx="14" width="332" x="4" y="4"></rect><circle cx="40" cy="54" fill="#D85E50" r="21"></circle><path d="M40 35 l3 -12" stroke="#806242" stroke-width="4"></path><ellipse cx="48" cy="28" fill="#74A15A" rx="10" ry="5" transform="rotate(-20 48 28)"></ellipse><path d="M85 29 Q91 76 123 42 Q121 68 102 78 Q76 73 78 34Z" fill="#E7C34B" stroke="#C6A13D" stroke-width="1.2"></path><path d="M164 34 C151 34 156 48 146 58 C131 86 190 88 183 59 Q174 49 174 36Z" fill="#A7BA58"></path><path d="M168 35 l4 -10" stroke="#806242" stroke-width="3"></path><circle cx="225" cy="37" fill="#9774AC" r="10" stroke="#846297" stroke-width="1"></circle><circle cx="214" cy="49" fill="#9774AC" r="10" stroke="#846297" stroke-width="1"></circle><circle cx="237" cy="49" fill="#9774AC" r="10" stroke="#846297" stroke-width="1"></circle><circle cx="225" cy="61" fill="#9774AC" r="10" stroke="#846297" stroke-width="1"></circle><circle cx="213" cy="64" fill="#9774AC" r="10" stroke="#846297" stroke-width="1"></circle><circle cx="238" cy="64" fill="#9774AC" r="10" stroke="#846297" stroke-width="1"></circle><circle cx="225" cy="78" fill="#9774AC" r="10" stroke="#846297" stroke-width="1"></circle><path d="M226 26 l7 -9" stroke="#71975E" stroke-width="3"></path><path d="M269 51 L287 93 L305 51Z" fill="#D7A86E"></path><circle cx="287" cy="42" fill="#F2D8C8" r="22" stroke="#E8C9B7"></circle><g fill="#6E5943" font-size="11" text-anchor="middle"><text x="40" y="112">apple</text><text x="102" y="112">banana</text><text x="165" y="112">pear</text><text x="225" y="112">grapes</text><text x="287" y="112">ice cream</text></g></svg>
+<p>课文食材：</p>
+<p>We need one apple, one banana, one pear, some grapes and some ice cream.</p>
+<p>我们需要一个苹果、一根香蕉、一个梨、一些葡萄和一些冰激凌。</p>
+<h3 id="chapter-26-2">26.2 祈使句与被动句的比较</h3>
+<p>原来的制作说明使用祈使句，直接告诉读者应该做什么。</p>
+<p>我们可以把这些步骤转换成被动语态，从食材的角度说明它们怎样被处理。</p>
+<div class="step">
+<svg class="diagram" viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect fill="#E3EDF8" height="94" rx="12" width="94" x="3" y="3"></rect><path d="M22 31 V13 H65 Q79 13 79 32" fill="none" stroke="#9BA9B5" stroke-width="7"></path><path d="M70 37 q-7 9 0 14 q7 -5 0 -14" fill="#67B1D7"></path><path d="M79 37 q-7 9 0 14 q7 -5 0 -14" fill="#67B1D7"></path><path d="M88 37 q-7 9 0 14 q7 -5 0 -14" fill="#67B1D7"></path><ellipse cx="50" cy="75" fill="#8BBBD2" rx="37" ry="13"></ellipse><circle cx="30" cy="68" fill="#DC7460" r="11"></circle><circle cx="48" cy="68" fill="#DC7460" r="11"></circle><circle cx="66" cy="68" fill="#DC7460" r="11"></circle></svg>
+<div>
+<p>Step 1 · 清洗</p>
+<p>First, wash the fruit.</p>
+<p>首先，清洗水果。</p>
+<p><strong>First, the fruit is washed.</strong></p>
+<p>wash → washed</p>
+</div></div>
+<div class="step">
+<svg class="diagram" viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect fill="#F2EADB" height="94" rx="12" width="94" x="3" y="3"></rect><rect fill="#D7B58D" height="58" rx="6" width="74" x="13" y="25"></rect><rect fill="#E2A54D" height="16" rx="4" width="16" x="23" y="37"></rect><rect fill="#E2A54D" height="16" rx="4" width="16" x="45" y="37"></rect><rect fill="#E2A54D" height="16" rx="4" width="16" x="23" y="59"></rect><rect fill="#E2A54D" height="16" rx="4" width="16" x="45" y="59"></rect><path d="M74 14 L78 65 L66 65 L63 17Z" fill="#B9C3CB"></path><rect fill="#7D8D96" height="22" rx="4" width="13" x="62" y="8"></rect></svg>
+<div>
+<p>Step 2 · 切好</p>
+<p>Next, cut the fruit.</p>
+<p>接下来，切好水果。</p>
+<p><strong>Next, the fruit is cut.</strong></p>
+<p>cut → cut，不添加 -ed</p>
+</div></div>
+<div class="step">
+<svg class="diagram" viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect fill="#E6EFE5" height="94" rx="12" width="94" x="3" y="3"></rect><ellipse cx="50" cy="58" fill="#FFFFFF" rx="40" ry="31" stroke="#A6C0BE" stroke-width="2"></ellipse><rect fill="#D96C5D" height="16" rx="4" width="16" x="20" y="36"></rect><rect fill="#E4BA51" height="16" rx="4" width="16" x="41" y="31"></rect><rect fill="#98B35E" height="16" rx="4" width="16" x="60" y="40"></rect><rect fill="#9C7DB2" height="16" rx="4" width="16" x="28" y="57"></rect><rect fill="#DE9651" height="16" rx="4" width="16" x="51" y="59"></rect></svg>
+<div>
+<p>Step 3 · 放入盘子</p>
+<p>Then, put all the fruit on a plate.</p>
+<p>然后，将水果放在盘子上。</p>
+<p><strong>Then, all the fruit is put on a plate.</strong></p>
+<p>put → put</p>
+</div></div>
+<div class="step">
+<svg class="diagram" viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect fill="#E6EFE5" height="94" rx="12" width="94" x="3" y="3"></rect><ellipse cx="50" cy="58" fill="#FFFFFF" rx="40" ry="31" stroke="#A6C0BE" stroke-width="2"></ellipse><rect fill="#D96C5D" height="16" rx="4" width="16" x="20" y="36"></rect><rect fill="#E4BA51" height="16" rx="4" width="16" x="41" y="31"></rect><rect fill="#98B35E" height="16" rx="4" width="16" x="60" y="40"></rect><rect fill="#9C7DB2" height="16" rx="4" width="16" x="28" y="57"></rect><rect fill="#DE9651" height="16" rx="4" width="16" x="51" y="59"></rect><circle cx="49" cy="44" fill="#F5D8BF" r="21" stroke="#E9C4A6"></circle><path d="M40 32 Q36 39 38 43" fill="none" stroke="#FFF8F0" stroke-width="3"></path></svg>
+<div>
+<p>Step 4 · 添加冰激凌</p>
+<p>Last, put ice cream on the fruit.</p>
+<p>最后，在水果上放冰激凌。</p>
+<p><strong>Last, ice cream is put on the fruit.</strong></p>
+<p>ice cream 在这里是不可数名词</p>
+</div></div>
+<p>上述步骤对课文中的表达进行了适当简化和被动改写，并非声称被动句就是课文原句。</p>
+<h3 id="chapter-26-3">26.3 同一篇文章的两种写法</h3>
+<p><strong>写法一：告诉别人怎么做</strong></p>
+<p>How to Make Fruit Salad</p>
+<p>First, wash the fruit.</p>
+<p>Next, cut the fruit into small pieces.</p>
+<p>Then, put all the fruit on a plate.</p>
+<p>Finally, put ice cream on the fruit.</p>
+<p>Enjoy your fruit salad!</p>
+<p><strong>写法二：介绍制作流程</strong></p>
+<p>How Fruit Salad Is Made</p>
+<p>First, the fruit is washed.</p>
+<p>Next, the fruit is cut into small pieces.</p>
+<p>Then, all the fruit is put on a plate.</p>
+<p>Finally, ice cream is put on the fruit.</p>
+<p>The fruit salad is ready!</p>
+<p>第一篇文章采用祈使句，适合作为操作说明。</p>
+<p>第二篇文章采用一般现在时的被动语态，适合介绍制作过程。</p>
+<h3 id="chapter-26-4">26.4 逐词精读一个被动句</h3>
+<p>The fruit is cut into small pieces.</p>
+<p>水果被切成小块。</p>
+<table>
+<thead>
+<tr>
+<th>单词</th>
+<th>词性</th>
+<th>句子中的工作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The</td>
+<td>冠词</td>
+<td>限定 fruit</td>
+</tr>
+<tr>
+<td>fruit</td>
+<td>名词</td>
+<td>主语中心词</td>
+</tr>
+<tr>
+<td>is</td>
+<td>助动词</td>
+<td>构成被动谓语</td>
+</tr>
+<tr>
+<td>cut</td>
+<td>动词过去分词</td>
+<td>表达切的动作</td>
+</tr>
+<tr>
+<td>into</td>
+<td>介词</td>
+<td>引出变化结果</td>
+</tr>
+<tr>
+<td>small</td>
+<td>形容词</td>
+<td>修饰 pieces</td>
+</tr>
+<tr>
+<td>pieces</td>
+<td>复数名词</td>
+<td>into 的介词宾语中心词</td>
+</tr>
+</tbody>
+</table>
+<div class="blocks"><div class="tile orange"><b>The fruit</b><small>主语 S</small></div><div class="tile blue"><b>is cut</b><small>完整谓语 V</small></div><div class="tile purple"><b>into small pieces</b><small>结果性介词短语</small></div></div>
+<p>cut into pieces 是十分实用的生活英语表达，表示切成块。</p>
+<h2 id="chapter-27">二十七、课文情境拓展：How Zongzi Is Made</h2>
+<p>制作粽子。</p>
+<p>这是 Day 32 高级课程大纲指定的第二个教学场景。</p>
+<p>在这个场景中，我们尝试使用被动语态介绍一种传统食物的制作过程。下面的英语短文为课程补充范文，不是未经核实的教材原文。</p>
+<h3 id="chapter-27-1">27.1 制作步骤</h3>
+<svg class="diagram" viewbox="0 0 340 165" xmlns="http://www.w3.org/2000/svg"><rect fill="#EEF1DF" height="157" rx="14" width="332" x="4" y="4"></rect><path d="M24 77 Q39 33 89 17 Q81 62 24 77Z" fill="#82A467"></path><path d="M37 65 Q58 45 82 24" fill="none" stroke="#567D49" stroke-width="2"></path><path d="M33 95 Q72 42 117 48 Q84 90 33 95Z" fill="#9AB77B"></path><path d="M42 89 L104 52" stroke="#668A55" stroke-width="2"></path><ellipse cx="171" cy="102" fill="#CCAE81" rx="55" ry="18"></ellipse><path d="M116 102 Q125 147 171 145 Q217 147 226 102" fill="#B18F63"></path><ellipse cx="171" cy="101" fill="#F6E9CD" rx="49" ry="15"></ellipse><ellipse cx="143" cy="98" fill="#FFFDF4" rx="5" ry="2.5" transform="rotate(25 143 98)"></ellipse><ellipse cx="155" cy="92" fill="#FFFDF4" rx="5" ry="2.5" transform="rotate(25 155 92)"></ellipse><ellipse cx="167" cy="101" fill="#FFFDF4" rx="5" ry="2.5" transform="rotate(25 167 101)"></ellipse><ellipse cx="180" cy="95" fill="#FFFDF4" rx="5" ry="2.5" transform="rotate(25 180 95)"></ellipse><ellipse cx="194" cy="102" fill="#FFFDF4" rx="5" ry="2.5" transform="rotate(25 194 102)"></ellipse><ellipse cx="158" cy="107" fill="#FFFDF4" rx="5" ry="2.5" transform="rotate(25 158 107)"></ellipse><ellipse cx="181" cy="108" fill="#FFFDF4" rx="5" ry="2.5" transform="rotate(25 181 108)"></ellipse><path d="M263 26 L316 110 L234 127Z" fill="#76985F" stroke="#547548" stroke-width="2"></path><path d="M263 26 L266 115 L316 110" fill="#9AB77B" stroke="#547548" stroke-width="1.4"></path><path d="M249 65 L294 78 L247 98 M263 27 L266 115" fill="none" stroke="#DFCA94" stroke-width="3"></path><path d="M299 13 Q320 19 309 36" fill="none" stroke="#D4A65C" stroke-width="2"></path><g fill="#5C6E49" font-size="11" text-anchor="middle"><text x="63" y="144">leaves</text><text x="171" y="72">rice</text><text x="278" y="144">zongzi</text></g></svg>
+<p>粽叶、糯米与包好的粽子</p>
+<table>
+<thead>
+<tr>
+<th>词汇</th>
+<th>词性</th>
+<th>中文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rice</td>
+<td>n.</td>
+<td>米</td>
+</tr>
+<tr>
+<td>leaf / leaves</td>
+<td>n.</td>
+<td>叶子</td>
+</tr>
+<tr>
+<td>soak</td>
+<td>v.</td>
+<td>浸泡</td>
+</tr>
+<tr>
+<td>wrap</td>
+<td>v.</td>
+<td>包裹</td>
+</tr>
+<tr>
+<td>tie</td>
+<td>v.</td>
+<td>捆扎</td>
+</tr>
+<tr>
+<td>cook</td>
+<td>v.</td>
+<td>烹煮</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chapter-27-2">27.2 制作流程短文</h3>
+<p>How Zongzi Is Made</p>
+<p>First, the rice is washed and soaked in water.</p>
+<p>首先，糯米被清洗并浸泡在水中。</p>
+<p>Next, the rice is wrapped in leaves.</p>
+<p>接下来，糯米用叶子包起来。</p>
+<p>Then, the zongzi are tied with string.</p>
+<p>然后，粽子用绳子扎好。</p>
+<p>Finally, the zongzi are cooked.</p>
+<p>最后，粽子被煮熟。</p>
+<h3 id="chapter-27-3">27.3 流程图</h3>
+<div class="blocks"><div class="tile gray"><b>🌾 Step 1 · Wash and soak</b><small></small></div><div class="tile green"><b>The rice is washed and soaked.</b><small>清洗、浸泡糯米</small></div></div>
+<div class="arrow">↓</div>
+<div class="blocks"><div class="tile gray"><b>🍃 Step 2 · Wrap</b><small></small></div><div class="tile green"><b>The rice is wrapped in leaves.</b><small>用叶子包裹</small></div></div>
+<div class="arrow">↓</div>
+<div class="blocks"><div class="tile gray"><b>🧵 Step 3 · Tie</b><small></small></div><div class="tile green"><b>The zongzi are tied with string.</b><small>使用绳子捆扎</small></div></div>
+<div class="arrow">↓</div>
+<div class="blocks"><div class="tile gray"><b>🍲 Step 4 · Cook</b><small></small></div><div class="tile green"><b>The zongzi are cooked.</b><small>煮熟粽子</small></div></div>
+<h3 id="chapter-27-4">27.4 一个助动词，多个过去分词</h3>
+<p>The rice is washed and soaked in water.</p>
+<p>观察：</p>
+<div class="blocks"><div class="tile orange"><b>The rice</b></div><div class="tile blue"><b>is</b></div><div class="tile green"><b>washed</b></div><div class="tile gray"><b>and</b></div><div class="tile green"><b>soaked</b></div><div class="tile gray"><b>in water</b></div></div>
+<p>washed 与 soaked 是两个并列的过去分词，共享同一个助动词 is。</p>
+<p>也可以完整地表达为：</p>
+<p>The rice is washed and is soaked in water.</p>
+<p>但通常不需要重复相同的助动词。</p>
+<p>这和 Day 8 农场课文中一个主语对应多个并列动作的结构是相互联系的。</p>
+<h3 id="chapter-27-5">27.5 为什么有时用 is，有时用 are？</h3>
+<p>The rice <strong>is</strong> washed.</p>
+<p>rice 在这里是不可数名词。</p>
+<p>The zongzi <strong>are</strong> cooked.</p>
+<p>这里的 zongzi 指多个粽子，因此采用复数谓语 are。</p>
+<p>选择助动词之前，一定要先理解主语的数。</p>
+<h2 id="chapter-28">二十八、长句侦探：从被动语态到完整句子分析</h2>
+<p>高级阶段的最终目标，是能够阅读和理解复杂句子。</p>
+<p>我们先练习含有被动谓语的较长简单句。</p>
+<h3 id="chapter-28-1">28.1 例句一</h3>
+<p>Some interesting books have been sent to our new school.</p>
+<p>一些有趣的书已经被寄到了我们的新学校。</p>
+<div class="blocks"><div class="tile orange"><b>Some interesting books</b><small>主语 · 名词短语 · Some 数量限定词；interesting 形容词；books 中心名词</small></div><div class="tile blue"><b>have been sent</b><small>完整谓语 · 现在完成时的被动语态 · have 完成时；been 被动助词；sent 过去分词</small></div><div class="tile purple"><b>to our new school</b><small>介词短语 · 目的地</small></div></div>
+<p>句子虽然比较长，但核心骨架非常清楚：</p>
+<p>Books have been sent.</p>
+<h3 id="chapter-28-2">28.2 例句二</h3>
+<p>The beautiful pictures on the wall were painted by the children yesterday.</p>
+<p>墙上的那些漂亮图画是孩子们昨天画的。</p>
+<table>
+<thead>
+<tr>
+<th>成分</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>完整主语</td>
+<td>The beautiful pictures on the wall</td>
+</tr>
+<tr>
+<td>主语中心词</td>
+<td>pictures</td>
+</tr>
+<tr>
+<td>形容词定语</td>
+<td>beautiful</td>
+</tr>
+<tr>
+<td>后置定语</td>
+<td>on the wall</td>
+</tr>
+<tr>
+<td>完整谓语</td>
+<td>were painted</td>
+</tr>
+<tr>
+<td>执行者</td>
+<td>by the children</td>
+</tr>
+<tr>
+<td>时间状语</td>
+<td>yesterday</td>
+</tr>
+<tr>
+<td>时态</td>
+<td>一般过去时</td>
+</tr>
+<tr>
+<td>语态</td>
+<td>被动语态</td>
+</tr>
+</tbody>
+</table>
+<p>为什么用 were 而不用 was？</p>
+<p>因为真正决定主谓一致的是 pictures，而不是 wall。</p>
+<p>这正是 Day 29 复杂主谓一致的实际应用。</p>
+<h3 id="chapter-28-3">28.3 五步阅读分析法</h3>
+<ol>
+<li>找出完整的主语名词短语。</li>
+<li>找到主语中心词，判断单复数。</li>
+<li>圈出完整谓语，不要只圈一个动词。</li>
+<li>分别判断时态和语态。</li>
+<li>寻找执行者、时间、地点、方式等补充信息。</li>
+</ol>
+<h2 id="chapter-29">二十九、今日知识地图</h2>
+<svg class="diagram" viewbox="0 0 360 604" xmlns="http://www.w3.org/2000/svg"><rect fill="#365E89" height="50" rx="12" width="208" x="76" y="6"></rect><text fill="#FFFFFF" font-size="15" font-weight="bold" text-anchor="middle" x="180" y="27">语态 Voice</text><text fill="#E3ECF6" font-size="11" text-anchor="middle" x="180" y="44">从谁的角度描述动作？</text><g fill="none" stroke="#9BA8B6" stroke-width="1.5"><path d="M180 56 V70 H87 V82 M180 70 H273 V82"></path><path d="M273 143 V157 H180 V169"></path><path d="M180 217 V232 H88 V244 M180 232 H272 V244"></path><path d="M88 293 V308 H180 M272 293 V308 H180 V324"></path><path d="M180 372 V388 H88 V402 M180 388 H272 V402"></path><path d="M88 457 V477 H180 M272 457 V477 H180 V494"></path></g><rect fill="#DFF2E5" height="61" rx="9" width="164" x="5" y="82"></rect><rect fill="#FCE8D5" height="61" rx="9" width="164" x="191" y="82"></rect><g font-size="13" font-weight="bold" text-anchor="middle"><text fill="#24623C" x="87" y="101">主动语态</text><text fill="#24623C" font-size="11" x="87" y="119">执行者作主语</text><text fill="#24623C" font-size="11" x="87" y="133">S + V + O</text><text fill="#B45A19" x="273" y="101">被动语态</text><text fill="#B45A19" font-size="11" x="273" y="119">承受者作主语</text><text fill="#B45A19" font-size="11" x="273" y="133">S + be + V-pp</text></g><rect fill="#DFEBFC" height="48" rx="9" width="246" x="57" y="169"></rect><text fill="#245DB3" font-size="13" font-weight="bold" text-anchor="middle" x="180" y="188">被动语态核心</text><text fill="#245DB3" font-size="12" text-anchor="middle" x="180" y="204">be + 过去分词</text><rect fill="#DFEBFC" height="49" rx="9" width="166" x="5" y="244"></rect><rect fill="#FCE8D5" height="49" rx="9" width="166" x="189" y="244"></rect><g text-anchor="middle"><text fill="#245DB3" font-size="13" font-weight="bold" x="88" y="263">助动词结构</text><text fill="#245DB3" font-size="10" x="88" y="280">时态、主谓一致</text><text fill="#B45A19" font-size="13" font-weight="bold" x="272" y="263">过去分词</text><text fill="#B45A19" font-size="10" x="272" y="280">规则变化、不规则变化</text></g><rect fill="#E4E8F3" height="48" rx="9" width="254" x="53" y="324"></rect><text fill="#4B5B87" font-size="13" font-weight="bold" text-anchor="middle" x="180" y="342">时态 × 语态</text><text fill="#4B5B87" font-size="10" text-anchor="middle" x="180" y="359">六大时态 + 情态动词</text><rect fill="#E1EFDD" height="55" rx="9" width="166" x="5" y="402"></rect><rect fill="#E1EFDD" height="55" rx="9" width="166" x="189" y="402"></rect><g text-anchor="middle"><text fill="#326445" font-size="13" font-weight="bold" x="88" y="422">主动变被动</text><text fill="#326445" font-size="10" x="88" y="437">宾语提前 · 时态保留</text><text fill="#326445" font-size="10" x="88" y="449">be + V-pp · by</text><text fill="#326445" font-size="13" font-weight="bold" x="272" y="422">句型转换</text><text fill="#326445" font-size="10" x="272" y="437">否定 · 一般疑问</text><text fill="#326445" font-size="10" x="272" y="449">处理第一个助动词</text></g><rect fill="#F2E8D4" height="49" rx="9" width="304" x="28" y="494"></rect><text fill="#84643A" font-size="13" font-weight="bold" text-anchor="middle" x="180" y="513">实际应用</text><text fill="#84643A" font-size="11" text-anchor="middle" x="180" y="530">制作流程 · 新闻事件 · 规则 · 阅读写作</text><path d="M180 543 V558" stroke="#94A3B8" stroke-width="1.5"></path><rect fill="none" height="37" rx="8" stroke="#94A3B8" stroke-dasharray="5 3" width="260" x="50" y="558"></rect><text font-size="12" text-anchor="middle" x="180" y="581">Day 33 · 特殊被动结构与使用边界</text></svg>
+<h2 id="chapter-30">三十、必背必写</h2>
+<h3 id="chapter-30-1">30.1 五个核心母句</h3>
+<p>与 Day 8 一样，我们不要求孩子只记住语法名称，而要真正能够背诵和默写完整句子。</p>
+<table>
+<thead>
+<tr>
+<th>核心母句</th>
+<th>中文</th>
+<th>核心知识</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The fruit is washed first.</td>
+<td>首先清洗水果。</td>
+<td>一般现在时被动</td>
+</tr>
+<tr>
+<td>The picture was painted by Tom.</td>
+<td>这幅画是汤姆画的。</td>
+<td>一般过去时被动</td>
+</tr>
+<tr>
+<td>The classroom will be cleaned tomorrow.</td>
+<td>教室将在明天被打扫。</td>
+<td>一般将来时被动</td>
+</tr>
+<tr>
+<td>The fruit has been washed.</td>
+<td>水果已经洗好了。</td>
+<td>现在完成时被动</td>
+</tr>
+<tr>
+<td>The rules must be followed.</td>
+<td>规则必须遵守。</td>
+<td>情态动词被动</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chapter-30-2">30.2 两个进阶母句</h3>
+<table>
+<thead>
+<tr>
+<th>母句</th>
+<th>中文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A new bridge is being built.</td>
+<td>一座新桥正在建造。</td>
+</tr>
+<tr>
+<td>The windows were being cleaned.</td>
+<td>当时窗户正在被清洁。</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chapter-30-3">30.3 核心母句背写实验室</h3>
+<div class="lab" data-data='[["首先清洗水果。", ["The fruit is washed first."], ""], ["这幅画是汤姆画的。", ["The picture was painted by Tom."], ""], ["教室将在明天被打扫。", ["The classroom will be cleaned tomorrow."], ""], ["水果已经洗好了。", ["The fruit has been washed."], ""], ["规则必须遵守。", ["The rules must be followed."], ""], ["一座新桥正在建造。", ["A new bridge is being built."], ""], ["当时窗户正在被清洁。", ["The windows were being cleaned."], ""]]' data-kind="write" id="mothers"><h3>核心母句默写</h3><p class="muted">按目标母句匹配，忽略大小写和句末标点。其他语法正确的表达可由老师核对。</p><div class="labbody"></div></div>
+<h3 id="chapter-30-4">30.4 六大时态结构默写</h3>
+<p>请不看前面的表格，独立写出以下结构。</p>
+<div class="lab" data-data='[["一般现在时：The fruit ___", ["is washed"], ""], ["一般过去时：The fruit ___", ["was washed"], ""], ["一般将来时：The fruit ___", ["will be washed"], ""], ["现在进行时：The fruit ___", ["is being washed"], ""], ["过去进行时：The fruit ___", ["was being washed"], ""], ["现在完成时：The fruit ___", ["has been washed"], ""], ["can 的被动形式：The fruit ___", ["can be washed"], ""], ["must 的被动形式：The fruit ___", ["must be washed"], ""]]' data-kind="write" id="predicates"><h3>六大时态结构默写</h3><p class="muted">主语统一为 The fruit，核心动词为 wash。</p><div class="labbody"></div></div>
+<h2 id="chapter-31">三十一、综合训练</h2>
+<h3 id="chapter-31-1">第一关：判断主动语态还是被动语态</h3>
+<p>本关训练的是观察角度，而不是根据句子中有没有 be 机械判断。</p>
+<div class="lab" data-data='[["Mum washes the fruit.", ["主动", "被动", "主系表"], 0, "Mum 是动作执行者。"], ["The fruit is washed first.", ["主动", "被动", "主系表"], 1, "is washed 构成一般现在时的被动语态。"], ["Tom is making a kite.", ["主动", "被动", "主系表"], 0, "is making 是现在进行时的主动谓语。"], ["A kite was made yesterday.", ["主动", "被动", "主系表"], 1, "was made 是一般过去时的被动谓语。"], ["The children have cleaned the room.", ["主动", "被动", "主系表"], 0, "have cleaned 是现在完成时的主动谓语。"], ["The room has been cleaned.", ["主动", "被动", "主系表"], 1, "has been cleaned 是现在完成时的被动谓语。"], ["We can reuse paper.", ["主动", "被动", "主系表"], 0, "We 执行 reuse 这个动作。"], ["Paper can be reused.", ["主动", "被动", "主系表"], 1, "can be reused 是情态动词的被动结构。"], ["The girl is happy.", ["主动", "被动", "主系表"], 2, "is 是系动词，happy 是形容词表语。"], ["The boy is interested in science.", ["主动", "被动", "主系表"], 2, "通常表达男孩的兴趣状态，interested 具有形容词性质。"]]' data-kind="mc" id="qa"><h3>第一关 · 语态观察员</h3><p class="muted"></p><div class="labbody"></div></div>
+<h3 id="chapter-31-2">第二关：选择正确的被动结构</h3>
+<div class="lab" data-data='[["The fruit ___ first.", ["is wash", "is washed", "are washed"], 1, "fruit 在这里为不可数名词，使用 is washed。"], ["The apples ___ every morning.", ["is washed", "are washed", "are wash"], 1, "apples 是复数，使用 are。"], ["The letter ___ yesterday.", ["was written", "was wrote", "is written"], 0, "yesterday 提示过去时间，write 的过去分词是 written。"], ["The classroom ___ tomorrow.", ["will cleaned", "will be clean", "will be cleaned"], 2, "将来时被动：will be + 过去分词。"], ["Look! A new bridge ___ now.", ["is built", "is being built", "has built"], 1, "现在正在建造，使用现在进行时的被动。"], ["The windows ___ at eight yesterday morning.", ["were being cleaned", "are being cleaned", "was being cleaned"], 0, "过去进行时被动，复数主语用 were。"], ["The books ___ already.", ["has been sent", "have sent", "have been sent"], 2, "复数主语，现在完成时被动。"], ["The rules must ___.", ["be followed", "are followed", "be follow"], 0, "must + be + 过去分词。"], ["This book can ___.", ["read", "be read", "is read"], 1, "can 后接原形 be。"], ["A picture is ___ by the children.", ["painting", "paint", "painted"], 2, "被动语态使用过去分词 painted。"]]' data-kind="mc" id="qb"><h3>第二关 · 谓语积木工程师</h3><p class="muted"></p><div class="labbody"></div></div>
+<h3 id="chapter-31-3">第三关：主动句改被动句</h3>
+<p>要求：保留原句时态、时间状语和指定执行者，写出完整的被动句。</p>
+<div class="lab" data-data='[["Mum washes the fruit.", ["The fruit is washed by Mum."], ""], ["Tom made two kites yesterday.", ["Two kites were made by Tom yesterday."], ""], ["She wrote a letter.", ["A letter was written by her."], ""], ["We will clean the classroom tomorrow.", ["The classroom will be cleaned by us tomorrow."], ""], ["The workers are building a bridge.", ["A bridge is being built by the workers."], ""], ["They were cleaning the windows.", ["The windows were being cleaned by them."], ""], ["He has finished the work.", ["The work has been finished by him."], ""], ["We must follow the rules.", ["The rules must be followed by us."], ""], ["She helped me.", ["I was helped by her."], ""], ["They can reuse paper.", ["Paper can be reused by them."], ""]]' data-kind="write" id="qc"><h3>第三关 · 主动变被动</h3><p class="muted">自动匹配采用标准参考语序。其他合理语序或表达请人工核对。</p><div class="labbody"></div></div>
+<h3 id="chapter-31-4">第四关：肯定、否定与疑问句转换</h3>
+<div class="lab" data-data="[[&quot;The fruit is washed. — 改为否定句&quot;, [&quot;The fruit is not washed.&quot;, &quot;The fruit isn't washed.&quot;], &quot;&quot;], [&quot;The letters were written. — 改为一般疑问句&quot;, [&quot;Were the letters written?&quot;], &quot;&quot;], [&quot;The work will be finished. — 改为否定句&quot;, [&quot;The work will not be finished.&quot;, &quot;The work won't be finished.&quot;], &quot;&quot;], [&quot;The bridge is being built. — 改为一般疑问句&quot;, [&quot;Is the bridge being built?&quot;], &quot;&quot;], [&quot;The windows were being cleaned. — 改为否定句&quot;, [&quot;The windows were not being cleaned.&quot;, &quot;The windows weren't being cleaned.&quot;], &quot;&quot;], [&quot;The books have been sent. — 改为一般疑问句&quot;, [&quot;Have the books been sent?&quot;], &quot;&quot;], [&quot;The door can be opened. — 改为否定句&quot;, [&quot;The door cannot be opened.&quot;, &quot;The door can't be opened.&quot;], &quot;&quot;], [&quot;The rules must be followed. — 改为一般疑问句&quot;, [&quot;Must the rules be followed?&quot;], &quot;&quot;]]" data-kind="write" id="qd"><h3>第四关 · 句型变身</h3><p class="muted"></p><div class="labbody"></div></div>
+<h3 id="chapter-31-5">第五关：语法医生</h3>
+<p>下面的句子中，每一句都存在被动语态相关错误。请找出错误并修正。</p>
+<div class="lab" data-data='[["The fruit is wash.", ["The fruit is washed."], "be 后使用过去分词。"], ["Two letters was written yesterday.", ["Two letters were written yesterday."], "letters 为复数，使用 were。"], ["The book was wrote by Tom.", ["The book was written by Tom."], "wrote 是过去式，written 是过去分词。"], ["The classroom will cleaned tomorrow.", ["The classroom will be cleaned tomorrow."], "will 与过去分词之间缺少 be。"], ["The fruit is been washed now.", ["The fruit is being washed now."], "正在发生的被动动作需要 being。"], ["The work has being finished.", ["The work has been finished."], "完成时中 be 使用过去分词 been。"], ["The door can be open by Tom.", ["The door can be opened by Tom."], "这里表达开门动作，open 应改为 opened。"], ["Does the fruit is washed every day?", ["Is the fruit washed every day?"], "被动句已有助动词 is，不需要 does。"], ["We are helped by he.", ["We are helped by him."], "介词 by 后面使用宾格。"], ["The fish is tasted good.", ["The fish tastes good."], "taste 在此处为系动词，good 是表语。"]]' data-kind="write" id="qe"><h3>第五关 · Grammar Doctor</h3><p class="muted"></p><div class="labbody"></div></div>
+<h3 id="chapter-31-6">第六关：理解意思，选择合适的时态与语态</h3>
+<p>这一关不再直接告诉你应该使用哪一种结构，而需要先理解中文表达。</p>
+<div class="lab" data-data="[[&quot;这座桥昨天建成了。&quot;, [&quot;The bridge was built yesterday.&quot;, &quot;The bridge is being built now.&quot;, &quot;The bridge will be built tomorrow.&quot;], 0, &quot;&quot;], [&quot;这座桥现在正在建造。&quot;, [&quot;The bridge is built.&quot;, &quot;The bridge is being built.&quot;, &quot;The bridge has been built.&quot;], 1, &quot;&quot;], [&quot;这座桥已经建成了。&quot;, [&quot;The bridge has been built.&quot;, &quot;The bridge is being built.&quot;, &quot;The bridge will be built.&quot;], 0, &quot;&quot;], [&quot;这些窗户必须清洁。&quot;, [&quot;The windows must clean.&quot;, &quot;The windows must be cleaned.&quot;, &quot;The windows are being cleaned.&quot;], 1, &quot;&quot;], [&quot;昨天八点，窗户正在被清洁。&quot;, [&quot;The windows have been cleaned.&quot;, &quot;The windows were cleaned at eight yesterday.&quot;, &quot;The windows were being cleaned at eight yesterday.&quot;], 2, &quot;&quot;], [&quot;我每天读书。&quot;, [&quot;I read books every day.&quot;, &quot;Books are read by me now.&quot;, &quot;I am read every day.&quot;], 0, &quot;&quot;], [&quot;她现在很高兴。&quot;, [&quot;She is made happy every day.&quot;, &quot;She is happy now.&quot;, &quot;She is being happy by Tom.&quot;], 1, &quot;&quot;], [&quot;水果还没有洗好。&quot;, [&quot;The fruit hasn't washed.&quot;, &quot;The fruit hasn't been washed yet.&quot;, &quot;The fruit isn't washing.&quot;], 1, &quot;&quot;]]" data-kind="mc" id="qf"><h3>第六关 · 情境判断</h3><p class="muted"></p><div class="labbody"></div></div>
+<p>六关共56道综合题。建议第一轮优先完成第一至第三关，再根据错误类型选择后续训练，而不是要求孩子一次完成全部题目。</p>
+<h2 id="chapter-32">三十二、独立表达：我的水果沙拉制作说明</h2>
+<p>My Fruit Salad</p>
+<svg class="diagram" viewbox="0 0 340 178" xmlns="http://www.w3.org/2000/svg"><rect fill="#F2EBDC" height="168" rx="15" width="330" x="5" y="5"></rect><ellipse cx="170" cy="113" fill="#DCC8A9" opacity=".5" rx="116" ry="45"></ellipse><ellipse cx="170" cy="94" fill="#FFFFFF" rx="111" ry="43" stroke="#C2D2D0" stroke-width="2"></ellipse><ellipse cx="170" cy="94" fill="#EAF2EA" rx="94" ry="34"></ellipse><rect fill="#DF7866" height="20" rx="6" transform="rotate(-5 107 80)" width="22" x="96" y="70"></rect><rect fill="#E8BC51" height="20" rx="6" transform="rotate(-4 133 65)" width="22" x="122" y="55"></rect><rect fill="#96B665" height="20" rx="6" transform="rotate(-2 160 79)" width="22" x="149" y="69"></rect><rect fill="#AC86BF" height="20" rx="6" transform="rotate(-2 185 64)" width="22" x="174" y="54"></rect><rect fill="#E99E50" height="20" rx="6" transform="rotate(4 216 78)" width="22" x="205" y="68"></rect><rect fill="#D96C5D" height="20" rx="6" transform="rotate(2 239 96)" width="22" x="228" y="86"></rect><rect fill="#A080BC" height="20" rx="6" transform="rotate(8 120 109)" width="22" x="109" y="99"></rect><rect fill="#EBB852" height="20" rx="6" transform="rotate(8 145 111)" width="22" x="134" y="101"></rect><rect fill="#D96C5D" height="20" rx="6" transform="rotate(12 174 113)" width="22" x="163" y="103"></rect><rect fill="#9AB964" height="20" rx="6" transform="rotate(10 197 103)" width="22" x="186" y="93"></rect><rect fill="#DBA04F" height="20" rx="6" transform="rotate(7 219 111)" width="22" x="208" y="101"></rect><circle cx="171" cy="78" fill="#F4DCC4" r="29" stroke="#E3C2A2"></circle><path d="M159 59 Q150 66 151 73" fill="none" stroke="#FFF7EE" stroke-linecap="round" stroke-width="5"></path><path d="M168 49 Q150 30 147 46 Q157 54 168 49 M172 48 Q189 29 194 44 Q183 53 172 48" fill="#7FA460"></path><text fill="#816648" font-size="13" font-weight="bold" text-anchor="middle" x="170" y="151">My Fruit Salad</text></svg>
+<h3 id="chapter-32-1">32.1 写作任务</h3>
+<p>请使用一般现在时的被动语态，介绍水果沙拉的制作过程。</p>
+<p>至少写四个步骤，使用 first、next、then、finally 连接。</p>
+<h3 id="chapter-32-2">32.2 写作词汇</h3>
+<table>
+<thead>
+<tr>
+<th>单词</th>
+<th>词性</th>
+<th>中文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>first</td>
+<td>adv.</td>
+<td>首先</td>
+</tr>
+<tr>
+<td>next</td>
+<td>adv.</td>
+<td>接下来</td>
+</tr>
+<tr>
+<td>then</td>
+<td>adv.</td>
+<td>然后</td>
+</tr>
+<tr>
+<td>finally</td>
+<td>adv.</td>
+<td>最后</td>
+</tr>
+<tr>
+<td>wash</td>
+<td>v.</td>
+<td>清洗</td>
+</tr>
+<tr>
+<td>cut</td>
+<td>v.</td>
+<td>切</td>
+</tr>
+<tr>
+<td>put</td>
+<td>v.</td>
+<td>放置</td>
+</tr>
+<tr>
+<td>mix</td>
+<td>v.</td>
+<td>混合</td>
+</tr>
+<tr>
+<td>plate</td>
+<td>n.</td>
+<td>盘子</td>
+</tr>
+<tr>
+<td>piece</td>
+<td>n.</td>
+<td>块、片</td>
+</tr>
+<tr>
+<td>ready</td>
+<td>adj.</td>
+<td>准备好的</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chapter-32-3">32.3 独立写作实验室</h3>
+<div class="lab" data-data='{"labels": ["How My Fruit Salad Is Made"], "placeholders": ["First, ...\nNext, ...\nThen, ...\nFinally, ..."], "ref": "How My Fruit Salad Is Made\n\nFirst, the fruit is washed.\nNext, the apples and bananas are cut into small pieces.\nThen, all the fruit is put on a plate.\nFinally, some ice cream is added.\nThe fruit salad is ready!", "prompt": "请根据 Day 32 的语法知识逐句批改下面孩子写的水果沙拉制作说明，标出词性、完整谓语、时态、语态和错误原因："}' data-kind="essay" id="essay"><h3>How My Fruit Salad Is Made</h3><p class="muted">使用 First、Next、Then、Finally 四个步骤。参考短文可按自己的食材和实际制作步骤修改。</p><div class="labbody"></div></div>
+<h3 id="chapter-32-4">32.4 写作检查清单</h3>
+<div class="lab" data-data='["每个句子都有清楚的主语。", "使用了 first、next、then、finally。", "正确选择 is 或 are。", "被动谓语中的实义动词使用过去分词。", "步骤按照合理顺序排列。", "句首大写，句末有标点。"]' data-kind="check" id="writingcheck"><h3>我的作文检查</h3><p class="muted"></p><div class="labbody"></div></div>
+<h2 id="chapter-33">三十三、独立表达升级：同一件事情的两种报道</h2>
+<p>A New School Library</p>
+<p>一座新的学校图书馆。</p>
+<svg class="diagram" viewbox="0 0 340 175" xmlns="http://www.w3.org/2000/svg"><rect fill="#E3EFF5" height="167" rx="14" width="332" x="4" y="4"></rect><circle cx="288" cy="34" fill="#F1CF73" r="19"></circle><path d="M10 139 Q60 120 110 140 Q210 118 330 141 V166 H10Z" fill="#A8C995"></path><rect fill="#E6D4BA" height="94" stroke="#B7A68E" width="214" x="63" y="57"></rect><path d="M51 57 L170 17 L289 57Z" fill="#7E9DAF" stroke="#658596" stroke-width="2"></path><rect fill="#F9F5EA" height="23" rx="4" width="96" x="122" y="63"></rect><text fill="#4C6B7E" font-size="15" font-weight="bold" text-anchor="middle" x="170" y="79">LIBRARY</text><rect fill="#A7C7DB" height="31" stroke="#7D9EB0" stroke-width="2" width="23" x="78" y="96"></rect><path d="M89 96 V127 M78 111 H101" stroke="#F2F6F7"></path><rect fill="#A7C7DB" height="31" stroke="#7D9EB0" stroke-width="2" width="23" x="115" y="96"></rect><path d="M126 96 V127 M115 111 H138" stroke="#F2F6F7"></path><rect fill="#A7C7DB" height="31" stroke="#7D9EB0" stroke-width="2" width="23" x="203" y="96"></rect><path d="M214 96 V127 M203 111 H226" stroke="#F2F6F7"></path><rect fill="#A7C7DB" height="31" stroke="#7D9EB0" stroke-width="2" width="23" x="240" y="96"></rect><path d="M251 96 V127 M240 111 H263" stroke="#F2F6F7"></path><rect fill="#A18D78" height="54" rx="2" width="40" x="150" y="97"></rect><path d="M170 97 V151" stroke="#DDC7A9" stroke-width="2"></path><path d="M142 151 H198 V156 H142Z M134 156 H206 V162 H134Z" fill="#B6AD9F"></path><rect fill="#8A7456" height="30" width="6" x="22" y="117"></rect><circle cx="25" cy="105" fill="#7CA66C" r="20"></circle><rect fill="#8A7456" height="30" width="6" x="301" y="117"></rect><circle cx="304" cy="105" fill="#7CA66C" r="20"></circle></svg>
+<p>假设我们的学校正在建设一座新图书馆。</p>
+<h3 id="chapter-33-1">33.1 从建设者的角度介绍</h3>
+<p>The workers started the work last month.</p>
+<p>The workers are building a new library now.</p>
+<p>They will put many books in the library.</p>
+<p>They will open the library next year.</p>
+<p>这篇短文的重点是工作人员做了什么。</p>
+<h3 id="chapter-33-2">33.2 从图书馆的角度介绍</h3>
+<p>The work was started last month.</p>
+<p>A new library is being built now.</p>
+<p>Many books will be put in the library.</p>
+<p>The library will be opened next year.</p>
+<p>这篇短文的重点是新图书馆经历了什么，以及接下来会发生什么。</p>
+<h3 id="chapter-33-3">33.3 综合语法分析</h3>
+<table>
+<thead>
+<tr>
+<th>完整谓语</th>
+<th>时态</th>
+<th>语态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>started</td>
+<td>一般过去时</td>
+<td>主动</td>
+</tr>
+<tr>
+<td>was started</td>
+<td>一般过去时</td>
+<td>被动</td>
+</tr>
+<tr>
+<td>are building</td>
+<td>现在进行时</td>
+<td>主动</td>
+</tr>
+<tr>
+<td>is being built</td>
+<td>现在进行时</td>
+<td>被动</td>
+</tr>
+<tr>
+<td>will put</td>
+<td>一般将来时</td>
+<td>主动</td>
+</tr>
+<tr>
+<td>will be put</td>
+<td>一般将来时</td>
+<td>被动</td>
+</tr>
+<tr>
+<td>will open</td>
+<td>一般将来时</td>
+<td>主动</td>
+</tr>
+<tr>
+<td>will be opened</td>
+<td>一般将来时</td>
+<td>被动</td>
+</tr>
+</tbody>
+</table>
+<h3 id="chapter-33-4">33.4 自主写作挑战</h3>
+<div class="lab" data-data='{"labels": ["第一篇：介绍人物做了什么", "第二篇：介绍物品经历了什么"], "placeholders": ["使用主动语态写三至四句话。", "尝试使用相应的被动语态。"], "prompt": "请按照 Day 32 主动与被动语态的课程标准，逐句对照批改两段英语作文，检查是否表达同一事件、是否保留时态、主谓一致及过去分词是否正确。"}' data-kind="essay" id="news"><h3>改变叙述角度</h3><p class="muted">选择教室打扫、制作风筝、绘画或其他熟悉的场景。</p><div class="labbody"></div></div>
+<p>写作的最终目的不是把每个主动句都改成被动句，而是根据文章需要选择更自然的表达角度。</p>
+<h2 id="chapter-34">三十四、Day 32 一页 Cheat Sheet</h2>
+<p><em>Active &amp; Passive Voice</em></p>
+<h3 id="chapter-34-1">主动语态与被动语态速查表</h3>
+<p>01 · 核心思想</p>
+<div class="blocks"><div class="tile green"><b>主动语态</b><small>执行者作主语 · S + V + O</small></div><div class="tile orange"><b>被动语态</b><small>承受者作主语 · S + be + V-pp</small></div></div>
+<p>02 · 六大时态与情态动词</p>
+<div class="blocks"><div class="tile gray"><b>一般现在时</b></div><div class="tile blue"><b>am / is / are</b></div><div class="tile orange"><b>done</b></div></div>
+<div class="blocks"><div class="tile gray"><b>一般过去时</b></div><div class="tile blue"><b>was / were</b></div><div class="tile orange"><b>done</b></div></div>
+<div class="blocks"><div class="tile gray"><b>一般将来时</b></div><div class="tile blue"><b>will be</b></div><div class="tile orange"><b>done</b></div></div>
+<div class="blocks"><div class="tile gray"><b>现在进行时</b></div><div class="tile blue"><b>am / is / are being</b></div><div class="tile orange"><b>done</b></div></div>
+<div class="blocks"><div class="tile gray"><b>过去进行时</b></div><div class="tile blue"><b>was / were being</b></div><div class="tile orange"><b>done</b></div></div>
+<div class="blocks"><div class="tile gray"><b>现在完成时</b></div><div class="tile blue"><b>have / has been</b></div><div class="tile orange"><b>done</b></div></div>
+<div class="blocks"><div class="tile gray"><b>情态动词</b></div><div class="tile blue"><b>can / must / should be</b></div><div class="tile orange"><b>done</b></div></div>
+<p>03 · 主动变被动</p>
+<div class="blocks"><div class="tile gray"><b>找宾语 → 宾语变主语</b></div><div class="tile gray"><b>确定时态和数 → 构造被动助词</b></div><div class="tile gray"><b>实义动词变过去分词 → 按需添加 by</b></div></div>
+<p>04 · being 与 been</p>
+<div class="blocks"><div class="tile gray"><b>being</b><small>进行时 · is being washed</small></div><div class="tile gray"><b>been</b><small>完成时 · has been washed</small></div></div>
+<p>05 · 句型转换</p>
+<p>否定：第一个助动词后加 not。</p>
+<p>疑问：第一个助动词移到主语前。</p>
+<p>不再添加 do / does / did。</p>
+<p>06 · 使用边界</p>
+<p>没有合适宾语，不能机械套用普通被动转换公式。</p>
+<p>be + 过去分词形式也可能描述状态。</p>
+<p>by 短语按表达需要保留或省略。</p>
+<h2 id="chapter-35">三十五、今日学习成果</h2>
+<div class="lab" data-data='["理解语态 — 能够解释主动语态与被动语态的本质区别。", "识别句型 — 能够区分动作执行者、承受者和主语。", "掌握公式 — 能够背写 be + 过去分词。", "拼写能力 — 能够正确写出常见不规则动词的过去分词。", "主谓一致 — 能够根据新主语选择 is、are、was、were。", "六大时态 — 能够写出六大时态对应的被动结构。", "助动词辨析 — 能够区分 being 与 been。", "情态动词 — 能够使用 can、must、should 的被动语态。", "语态转换 — 能够独立完成主动变被动的五步操作。", "句型转换 — 能够正确构造被动句的否定与疑问。", "知识边界 — 知道某些动词结构不能机械改为被动句。", "背写能力 — 能够独立默写五个核心母句。", "阅读能力 — 能够分析含有被动语态的较长句子。", "独立表达 — 能够使用被动语态介绍一种食物的制作过程。"]' data-kind="check" id="goals"><h3>Day 32 学习成果</h3><p class="muted">请根据实际掌握情况勾选</p><div class="labbody"></div></div>
+<h3 id="chapter-35-1">分层掌握标准</h3>
+<table>
+<thead>
+<tr>
+<th>层级</th>
+<th>学习成果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Level 1 · 认识</td>
+<td>能看懂简单的主动句和被动句</td>
+</tr>
+<tr>
+<td>Level 2 · 理解</td>
+<td>能解释 be + 过去分词的结构</td>
+</tr>
+<tr>
+<td>Level 3 · 背写</td>
+<td>能正确默写核心母句和时态公式</td>
+</tr>
+<tr>
+<td>Level 4 · 应用</td>
+<td>能完成六大时态的语态转换</td>
+</tr>
+<tr>
+<td>Level 5 · 创造</td>
+<td>能自主选择语态，完成阅读与写作</td>
+</tr>
+</tbody>
+</table>
+<p>对于小学阶段的孩子，本课应优先做到 Level 1–3，再逐步进入 Level 4–5。过去进行时的被动、较复杂的结构分析可以作为拓展内容反复巩固。</p>
+<h2 id="chapter-36">三十六、Day 32 与前后课程的关系</h2>
+<p>被动语态不是一个孤立的新知识点，而是过去31天所学知识的一次综合应用。</p>
+<div class="blocks"><div class="tile gray"><b>Day 2–3</b><small></small></div><div class="tile blue"><b>五大基本句型</b><small>找到主语、谓语、宾语</small></div></div>
+<div class="blocks"><div class="tile gray"><b>Day 6</b><small></small></div><div class="tile blue"><b>代词</b><small>主格与宾格的变化</small></div></div>
+<div class="blocks"><div class="tile gray"><b>Day 7</b><small></small></div><div class="tile blue"><b>动词与助动词</b><small>理解 be、have 的语法工作</small></div></div>
+<div class="blocks"><div class="tile gray"><b>Day 8–25</b><small></small></div><div class="tile blue"><b>六大时态</b><small>保留原句时态</small></div></div>
+<div class="blocks"><div class="tile gray"><b>Day 26</b><small></small></div><div class="tile blue"><b>情态动词</b><small>modal + be + V-pp</small></div></div>
+<div class="blocks"><div class="tile gray"><b>Day 29</b><small></small></div><div class="tile blue"><b>复杂主谓一致</b><small>根据新主语中心词选择助动词</small></div></div>
+<div class="blocks"><div class="tile gray"><b>Day 31</b><small></small></div><div class="tile blue"><b>过去分词</b><small>提供被动谓语所需要的动词材料</small></div></div>
+<div class="blocks"><div class="tile gray"><b>DAY 32 · 今天</b><small></small></div><div class="tile blue"><b>主动与被动语态</b><small>动词材料 × 完整谓语 × 时态 × 句子结构</small></div></div>
+<div class="blocks"><div class="tile gray"><b>DAY 33 · 下一课</b><small></small></div><div class="tile orange"><b>被动语态深入实验</b><small>双宾语、特殊宾补、材料、用途及使用边界</small></div></div>
+<p>明天我们将研究以下几个新问题：</p>
+<table>
+<thead>
+<tr>
+<th>Day 33 的探索问题</th>
+<th>对应知识</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I was given a book. 为什么可以这样写？</td>
+<td>双宾语的被动</td>
+</tr>
+<tr>
+<td>He was made to work. 为什么 to 又出现了？</td>
+<td>特殊宾补的被动</td>
+</tr>
+<tr>
+<td>made of 与 made from 有什么区别？</td>
+<td>材料与原料</td>
+</tr>
+<tr>
+<td>made in China 表达什么？</td>
+<td>产地</td>
+</tr>
+<tr>
+<td>used to do 与 be used to doing 有什么区别？</td>
+<td>三种 used to 结构</td>
+</tr>
+<tr>
+<td>The car needs washing. 为什么没有使用被动形式？</td>
+<td>主动形式表达被动意义</td>
+</tr>
+<tr>
+<td>为什么某些动词不能直接使用被动语态？</td>
+<td>被动语态的边界</td>
+</tr>
+</tbody>
+</table>
+<h2 id="chapter-37">三十七、最终记忆口诀</h2>
+<div class="rhyme"><b>被动语态八句口诀</b><br/>主动被动看角度，<br/>执行承受要分清。<br/>宾语提前作主语，<br/>时态保留看新主。<br/>be 加过去分词形，<br/>being 进行 been 完成。<br/>否定疑问找首助，<br/>by 后宾格记心中。</div>
+<p>今天真正需要内化的不是七张公式表，而是三个基本问题：</p>
+<p><strong>第一，句子的主语是在执行动作，还是在承受动作？</strong></p>
+<p><strong>第二，整个谓语表示什么时态？</strong></p>
+<p><strong>第三，怎样把被动助动词 be 和实义动词的过去分词正确组合起来？</strong></p>
+<p>只要这三个问题能够回答清楚，就能从理解出发，自主推导大部分常见的被动语态结构。</p>
+<hr/>
+<p>本课已按照归档中的 Day 8 教学模式展开，包括情境导入、结构图解、知识推导、互动实验、课文精读、知识地图、母句背写、分层训练、独立写作及学习成果评估。</p>
+<p>内容范围依据上传的高级14天 V2.0 总体大纲以及第三、第五份语法讲义确定。水果沙拉部分结合归档内的四上课文摘录，粽子制作及其他情境属于补充教学设计；本课中的 SVG 图解为新绘制的教学示意图，并非教材原图。Day 33 的特殊被动结构暂不提前展开。</p>
+<div class="notice">导出说明：依据聊天内容重建的单文件离线 HTML。可直接复用的 SVG 源形状及练习数据已内嵌，部分布局与图解为等效重建；无法保证聊天原生组件的像素、动画及交互完全一致。在线 AI 作文批改改为复制提示与作文。未取得聊天页面原始归档，无法进行逐字节无损验证。</div></article></main><script>const $=(s,p=document)=>p.querySelector(s),$$=(s,p=document)=>[...p.querySelectorAll(s)];const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const norm=s=>String(s||'').trim().toLowerCase().replace(/[’‘]/g,"'").replace(/[.!?。！？]+$/,'').trim().replace(/\s+/g,' ');const key='day32-reconstruction-v1';let store={};try{store=JSON.parse(localStorage.getItem(key)||'{}')}catch{}function save(){try{localStorage.setItem(key,JSON.stringify(store))}catch{}}function state(id,def={}){return store[id]||(store[id]=def)}function tiles(w,c=['green','blue','orange']){return '<div class="blocks">'+w.map((x,i)=>`<div class="tile ${c[i%c.length]}"><b>${E(x)}</b></div>`).join('')+'</div>'}const cap=s=>s.charAt(0).toUpperCase()+s.slice(1),low=s=>s.charAt(0).toLowerCase()+s.slice(1);const btn=(s,a,cls='')=>`<button type="button" class="${cls}" data-act="${a}">${E(s)}</button>`;function select(items,value,field){return `<select data-field="${field}">${items.map((v,i)=>`<option value="${i}" ${i==value?'selected':''}>${E(v)}</option>`).join('')}</select>`}function choices(items,value,field){return `<div class="choice">${items.map((v,i)=>`<button type="button" data-field="${field}" data-value="${i}" class="${i==value?'selected':''}">${E(v)}</button>`).join('')}</div>`}const tNames=['一般现在时','一般过去时','一般将来时','现在进行时','过去进行时','现在完成时'];const hints=['日常或常规发生的动作','过去发生的动作','将来发生的动作','现在正在进行的动作','过去某个时刻正在进行的动作','过去的动作与现在存在联系'];
+for(const lab of $$('.lab')){let d=JSON.parse(lab.dataset.data),kind=lab.dataset.kind,id=lab.id,b=$('.labbody',lab),s=state(id,{});let render=()=>{};
+if(kind==='mc'||kind==='write'){s.answers??={};render=()=>{let score=0;b.innerHTML=d.map((q,i)=>{let answer=s.answers[i]??'',correct=kind==='mc'?String(q[2])===String(answer):q[1].some(x=>norm(x)===norm(answer));if(correct)score++;return `<div class="question"><div>${i+1}. ${E(q[0])}</div>${kind==='mc'?q[1].map((o,j)=>`<label class="option"><input type="radio" name="${id}-${i}" data-answer="${i}" value="${j}" ${String(answer)===String(j)?'checked':''}>${E(o)}</label>`).join(''):`${s.show?`<div class="muted">${E(q[1][0])}</div>`:''}<input type="text" data-answer="${i}" value="${E(answer)}" placeholder="请写出答案" autocomplete="off" autocapitalize="off" spellcheck="false">`}${s.checked?`<div class="result ${correct?'correct':'wrong'}">${correct?'正确。':'参考：'+E(kind==='mc'?q[1][q[2]]:q[1][0])} ${E(kind==='mc'?q[3]:q[2])}</div>`:''}</div>`}).join('')+`<div class="controls">${btn('检查答案','check')}${btn('重新挑战','reset','secondary')}${id==='mothers'?btn(s.show?'隐藏原句':'显示原句','show','secondary'):''}</div>${s.checked?`<div class="score">${score} / ${d.length}</div>`:''}`};}
+else if(kind==='flash'){s.i??=0;s.answers??={};s.checked??=false;render=()=>{let q=d[s.i],val=s.answers[s.i]||'',correct=norm(val)===q[2];b.innerHTML=`<div class="muted">${s.i+1} / ${d.length}</div><div class="progress"><i style="width:${(s.i+1)/d.length*100}%"></i></div><div class="labcenter"><small>动词原形 · ${E(q[3])}</small><h2 style="margin:8px 0;padding:0;border:0">${E(q[0])}</h2><small>过去式：${E(q[1])}</small></div><label>请写出过去分词<input type="text" data-answer="${s.i}" value="${E(val)}" placeholder="Past participle" autocomplete="off"></label>${s.checked?`<div class="result ${correct?'correct':'wrong'}">${correct?'正确！':'正确答案：'+E(q[2])}<br>${E(q.slice(0,3).join(' → '))}</div>`:''}<div class="controls">${btn('检查拼写','check')}${btn('下一个','next','secondary')}${btn('重做','reset','secondary')}</div><small>已检查 ${Object.keys(s.done||{}).length} 个动词，正确 ${Object.values(s.done||{}).filter(Boolean).length} 个。</small>`};}
+else if(kind==='voice'){s.event??=0;s.voice??=0;render=()=>{let q=d[s.event],v=s.voice===0;let a=q[1]==='The children'?'the children':q[1];b.innerHTML=`<label>选择一个事件</label>${choices(d.map(q=>q[0]),s.event,'event')}${choices(['主动视角','被动视角'],s.voice,'voice')}<svg class="diagram" viewBox="0 0 320 120"><rect x="8" y="6" width="304" height="108" rx="15" fill="#94A3B8" opacity=".08"/><rect x="${v?18:202}" y="10" width="100" height="90" rx="13" fill="none" stroke="${v?'#16A34A':'#EA8A36'}" stroke-width="2.5" stroke-dasharray="6 4"/><text x="68" y="59" text-anchor="middle" font-size="36">🧑</text><text x="252" y="59" text-anchor="middle" font-size="36">${q[8]}</text><path d="M125 49 H193 L184 41 M193 49 L184 57" fill="none" stroke="#64748B" stroke-width="2"/><text x="160" y="37" font-size="12" text-anchor="middle">${E(q[2])}</text><text x="68" y="82" font-size="11" text-anchor="middle">执行者</text><text x="252" y="82" font-size="11" text-anchor="middle">承受者</text><text x="160" y="111" font-size="10" text-anchor="middle">动作方向始终不变</text></svg>${tiles(v?[q[1],q[2],q[3]]:[q[4],q[5],'by '+a],v?['green','blue','orange']:['orange','blue','green'])}<p>${E(v?q[6]:q[7])}</p><p>${v?'观察：动作执行者被放在主语位置。':'观察：原来的宾语成为新主语，谓语变成 be + 过去分词。'}</p>`};}
+else if(kind==='builder'){s.event??=0;s.step??=0;render=()=>{let q=d[s.event],t=s.step;b.innerHTML=select(d.map(q=>q.slice(0,3).join(' ')+'.'),s.event,'event')+'<small>主动句</small>'+tiles(q.slice(0,3))+'<div class="arrow">↓</div><small>被动句构建区</small>'+tiles([t>=1?q[3]:'新主语',t>=2?q[4]:'助动词',t>=3?q[5]:'过去分词',t>=4?q[6]:'by 短语'],['orange','blue','blue','green'])+`<b>${['先找出原句的宾语','宾语已经变成新主语','根据原时态和新主语构造助动词','实义动词已经改为过去分词','转换完成'][t]}</b><p>${E(['思考：谁或什么承受了这个动作？','思考：原句是什么时态？新主语是单数还是复数？',q[7],'思考：过去分词是否拼写正确？原来的执行者怎样表达？',q.slice(3,7).join(' ')+'.'][t])}</p><div class="controls"><button data-act="prev" ${t===0?'disabled':''} class="secondary">上一步</button><button data-act="next" ${t===4?'disabled':''}>下一步</button>${btn('重置','reset','secondary')}</div><small>步骤 ${t} / 4（已预先标出原句骨架）</small>`};}
+else if(kind==='tense'){s.event??=0;s.num??=0;s.tense??=0;s.voice??=1;render=()=>{let q=d[s.event],p=s.num===1,t=s.tense,act=s.voice===0,o=q[p?2:1],a=[[q[4]],[q[5]],['will',q[3]],['is',q[6]],['was',q[6]],['has',q[7]]][t],pa=[[p?'are':'is',q[7]],[p?'were':'was',q[7]],['will','be',q[7]],[p?'are':'is','being',q[7]],[p?'were':'was','being',q[7]],[p?'have':'has','been',q[7]]][t],aw=['Tom',...a,o],pw=[cap(o),...pa,'by Tom'];b.innerHTML='<label>选择动作</label>'+select(d.map(x=>x[0]),s.event,'event')+'<label>选择动作涉及的数量</label>'+choices(['一个','两个'],s.num,'num')+'<label>选择时态</label>'+choices(tNames,s.tense,'tense')+'<label>选择观察角度</label>'+choices(['主动语态','被动语态'],s.voice,'voice')+`<small>${tNames[t]} · ${act?'主动':'被动'}语态</small>`+tiles(act?aw:pw,act?['green',...a.map(()=> 'blue'),'orange']:['orange',...pa.map(()=> 'blue'),'green'])+`<p><b>${E((act?aw:pw).join(' '))}.</b></p><small>${hints[t]}</small><hr><small>对应的另一种语态</small><p>${E((act?pw:aw).join(' '))}.</p>`};}
+else if(kind==='forms'){s.event??=0;s.mode??=0;render=()=>{let [n,sub,a,r,sh,pro]=d[s.event],m=s.mode,words=m===2?[cap(a),low(sub),r+'?']:m===1?[sub,a,'not',r+'.']:[sub,a,r+'.'];b.innerHTML=select(d.map(x=>x[0]),s.event,'event')+choices(['肯定句','否定句','一般疑问'],m,'mode')+tiles(words,m===2?['blue','gray','gray']:m===1?['gray','blue','red','gray']:['gray','blue','gray'])+`<p>${m===0?'先找到完整谓语，蓝色积木是第一个助动词。':m===1?'在 '+a+' 后面添加 not，剩余谓语不变。':'将 '+a+' 移到主语前面，剩余谓语不变。'}</p>${m===1?`<small>缩写：${E(sub+' '+sh+' '+r+'.')}</small>`:m===2?`<p>Yes, ${pro} ${a}.</p><p>No, ${pro} ${a==='must'?"needn't":E(sh)}.</p>${a==='must'?'<small>mustn’t 表示禁止，不等于不必。</small>':''}`:''}`};}
+else if(kind==='check'){s.answers??={};render=()=>{let cnt=Object.values(s.answers).filter(Boolean).length;b.innerHTML=`<div class="score">${cnt} / ${d.length} · ${Math.round(cnt/d.length*100)}%</div><div class="progress"><i style="width:${cnt/d.length*100}%"></i></div>`+d.map((q,i)=>`<label class="option"><input type="checkbox" data-answer="${i}" ${s.answers[i]?'checked':''}>${E(q)}</label>`).join('')+`<div class="controls">${btn('重新评估','reset','secondary')}</div>`};}
+else if(kind==='essay'){s.answers??={};render=()=>{b.innerHTML=d.labels.map((l,i)=>`<label>${E(l)}<textarea data-answer="${i}" placeholder="${E(d.placeholders[i])}" rows="${d.labels.length===1?8:4}">${E(s.answers[i]||'')}</textarea></label>`).join('')+`<div class="controls">${d.ref?btn(s.show?'隐藏参考短文':'查看参考短文','show','secondary'):''}${btn('复制作文及批改提示','copy')}</div>${s.show&&d.ref?`<div class="ref">${E(d.ref)}</div>`:''}<div class="result" id="${id}-msg"></div><small>离线版不能直接调用在线 ChatGPT 批改。可复制提示及作文，粘贴回聊天中进行逐句批改。</small>`};}
+render();lab.addEventListener('input',e=>{let el=e.target;if(el.dataset.answer!==undefined&&el.type!=='radio'&&el.type!=='checkbox'){s.answers??={};s.answers[el.dataset.answer]=el.value;s.checked=false;save();const score=$('.score',b);if(score&&kind==='write')score.textContent='已修改，请重新检查';}});lab.addEventListener('change',e=>{let el=e.target;if(el.dataset.answer!==undefined&&(el.type==='radio'||el.type==='checkbox')){s.answers??={};s.answers[el.dataset.answer]=el.type==='checkbox'?el.checked:el.value;s.checked=false;save();render()}else if(el.dataset.field!==undefined&&el.tagName==='SELECT'){s[el.dataset.field]=+el.value;if(kind==='builder')s.step=0;save();render()}});lab.addEventListener('click',async e=>{const el=e.target.closest('button');if(!el)return;let a=el.dataset.act;if(el.dataset.field!==undefined){s[el.dataset.field]=+el.dataset.value;if(kind==='builder'&&el.dataset.field==='event')s.step=0;save();render();return}if(a==='check'){s.checked=true;if(kind==='flash'){s.done??={};s.done[s.i]=norm(s.answers[s.i])===d[s.i][2]}}else if(a==='reset'){if(kind==='builder')s.step=0;else {s.answers={};s.checked=false;s.show=false;if(kind==='flash'){s.i=0;s.done={}}}}else if(a==='next'){if(kind==='flash'){s.i=(s.i+1)%d.length;s.checked=false}else if(kind==='builder')s.step=Math.min(4,s.step+1)}else if(a==='prev'){s.step=Math.max(0,s.step-1)}else if(a==='show'){s.show=!s.show}else if(a==='copy'){let txt=d.prompt+'\n'+d.labels.map((l,i)=>l+'：\n'+(s.answers[i]||'')).join('\n\n');try{await navigator.clipboard.writeText(txt);$('#'+id+'-msg').textContent='已复制，可以粘贴到聊天中。'}catch{let ta=document.createElement('textarea');ta.value=txt;b.append(ta);ta.select();try{document.execCommand('copy');$('#'+id+'-msg').textContent='已尝试复制；也可手动复制下方文字。'}catch{} }return}save();render()});}
+const heads=$$('.page h2,.page h3').filter(h=>!h.closest('.lab'));const topheads=$$('.page>h2');const nav=$('#toc'),links=$$('#toc a');function update(){let pos=scrollY+100,cur=heads[0];for(let h of heads){if(h.getBoundingClientRect().top+scrollY<=pos)cur=h;else break}let idx=0;for(let h of topheads){if(h.getBoundingClientRect().top+scrollY<=pos)idx++;else break}let denom=Math.max(1,document.documentElement.scrollHeight-innerHeight),pct=Math.min(100,Math.round(scrollY/denom*100));$('#read-progress').style.width=pct+'%';$('#read-percent').textContent=pct+'%';$('#section-progress').textContent=`第 ${Math.max(1,idx)} / ${topheads.length} 章`;$('#current').textContent=cur?cur.textContent:'课程导读';links.forEach(a=>a.classList.toggle('active',cur&&a.hash==='#'+cur.id));let active=links.find(a=>a.classList.contains('active'));if(active&&active.closest('details'))active.closest('details').open=true;store.scroll=scrollY;save()};let ticking=false;addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(()=>{update();ticking=false});ticking=true}},{passive:true});function toggle(){document.body.classList.toggle('hide-nav');store.navHidden=document.body.classList.contains('hide-nav');save()}$('#toggle').onclick=toggle;$('#close-nav').onclick=toggle;$('#open-all').onclick=()=>$$('details',nav).forEach(d=>d.open=true);$('#close-all').onclick=()=>$$('details',nav).forEach(d=>d.open=false);nav.addEventListener('click',e=>{if(e.target.closest('a')&&innerWidth<=850&&!document.body.classList.contains('hide-nav'))toggle()});if(store.navHidden===true||(store.navHidden===undefined&&innerWidth<=850))document.body.classList.add('hide-nav');let last=store.scroll||0;requestAnimationFrame(()=>{if(!location.hash&&last>0)window.scrollTo(0,last);update()});</script><script id="sx-study-script" data-course="grammar-day-32">
+(() => {
+"use strict";
+function createInk(article, onChange) {
+  const controls = '[data-ink-ignore],[data-ink-control]';
+  const ignored = controls + ',[data-scratch-key],.sx-paper';
+  const blocks = new Map();
+  const keys = new WeakMap();
+  let section = 'intro', ordinal = 0;
+  for (const element of article.children) {
+    if (element.matches(ignored)) continue;
+    if (element.matches('h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]')) {
+      section = element.id;
+      ordinal = 0;
+    }
+    const key = section + ':' + ordinal++;
+    blocks.set(key, element);
+    keys.set(element, key);
+  }
+
+  let mode = 'read', color = '#2358a4', thickness = 1;
+  let strokes = [], past = [], future = [], gesture = null, frame = 0;
+  const nested = 'img,svg,canvas,td,th,figure,fieldset,.question,.calcrow,.exercise,.formula,p,li,h1,h2,h3,h4,h5,h6,section';
+  const children = node => Array.from(node.children).filter(child => !child.matches(ignored));
+
+  function targetAt(node, y) {
+    const pad = node.closest('[data-scratch-key]');
+    if (pad) return {element: pad, key: 'pad/' + pad.dataset.scratchKey};
+    let block = node;
+    while (block && block.parentElement !== article) block = block.parentElement;
+    if (!keys.has(block)) {
+      if (node !== article) return null;
+      let closest, gap = Infinity;
+      for (const el of blocks.values()) {
+        const b = el.getBoundingClientRect();
+        if (!b.width || !b.height) continue;
+        const d = Math.max(b.top - y, y - b.bottom, 0);
+        if (d < gap) { closest = el; gap = d; }
+        if (b.top > y && closest) break;
+      }
+      return closest ? {element:closest, key:keys.get(closest)} : null;
+    }
+    const nearest = node.closest(nested);
+    const element = nearest && block.contains(nearest) ? nearest : block;
+    const route = [];
+    for (let child = element; child !== block; child = child.parentElement)
+      route.unshift(children(child.parentElement).indexOf(child));
+    return {element, key: [keys.get(block), ...route].join('/')};
+  }
+  function resolve(key) {
+    if (key.startsWith('pad/')) return article.querySelector('[data-scratch-key="' + CSS.escape(key.slice(4)) + '"]');
+    const [block, ...route] = key.split('/');
+    let el = blocks.get(block);
+    for (const index of route) {
+      if (!el) return null;
+      el = children(el)[index];
+    }
+    return el;
+  }
+  const rounded = n => Math.round(n * 100000) / 100000;
+  const screenPoint = (point, box) => [box.left + point[0] * box.width, box.top + point[1] * box.height];
+  // Each mark lives in its paragraph, question or diagram's scroll container.
+  // Safari can move it with the page even while JavaScript animation is paused.
+  const views = new Map();
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const hostSelector = 'p,li,h1,h2,h3,h4,h5,h6,td,th,div,section,article,main,figure,fieldset,details,blockquote';
+  function removeView(stroke) {
+    views.get(stroke)?.layer.remove();
+    views.delete(stroke);
+  }
+
+  function drawStroke(stroke) {
+    const element = resolve(stroke.key);
+    const box = element?.getBoundingClientRect();
+    const host = element?.closest(hostSelector);
+    if (!box?.width || !box.height || !host || !stroke.points.length) {
+      removeView(stroke);
+      return;
+    }
+    let view = views.get(stroke);
+    if (!view || view.layer.parentElement !== host) {
+      removeView(stroke);
+      if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
+      const layer = document.createElement('span');
+      layer.dataset.inkIgnore = '';
+      layer.dataset.studyInk = '';
+      layer.setAttribute('aria-hidden', 'true');
+      layer.style.cssText = 'all:initial;position:absolute;display:block;top:0;left:0;width:1px;height:1px;overflow:visible;z-index:2;pointer-events:none';
+      const svg = document.createElementNS(svgNS, 'svg');
+      svg.setAttribute('width', '1');
+      svg.setAttribute('height', '1');
+      svg.style.cssText = 'display:block;overflow:visible;pointer-events:none';
+      layer.attachShadow({mode:'open'}).append(svg);
+      host.append(layer);
+      view = {layer, svg};
+      views.set(stroke, view);
+    }
+
+    const origin = view.layer.getBoundingClientRect();
+    if (!origin.width || !origin.height) return;
+    const offsetX = (box.left - origin.left) / origin.width;
+    const offsetY = (box.top - origin.top) / origin.height;
+    const w = box.width / origin.width, h = box.height / origin.height;
+    const points = stroke.points;
+    const last = points[points.length - 1];
+    const geometry = [w,h,offsetX,offsetY,points.length,...last].join(',');
+    if (geometry === view.geometry) return;
+    view.geometry = geometry;
+    const position = p => (offsetX + p[0] * w).toFixed(2) + ' ' + (offsetY + p[1] * h).toFixed(2);
+    const highlighter = stroke.tool === 'highlight';
+    const width = p => highlighter ? 16 * (stroke.highlightStyle ? stroke.thickness : 1)
+      : (stroke.thickness || 1) * (1.3 + 3 * p[2]);
+    const group = document.createElementNS(svgNS, 'g');
+    const color = highlighter && !stroke.highlightStyle ? '#ffc824' : stroke.color;
+    group.setAttribute('stroke',color);
+    group.setAttribute('stroke-linecap','round');
+    group.setAttribute('stroke-linejoin','round');
+    group.setAttribute('fill','none');
+    if (highlighter) group.setAttribute('opacity','0.38');
+    if (points.length === 1) {
+      const dot = document.createElementNS(svgNS,'circle');
+      dot.setAttribute('cx',offsetX + points[0][0] * w);
+      dot.setAttribute('cy',offsetY + points[0][1] * h);
+      dot.setAttribute('r',width(points[0]) / 2);
+      dot.setAttribute('stroke','none');
+      dot.setAttribute('fill',color);
+      group.append(dot);
+    } else {
+      // Combine adjacent samples of the same width into a single SVG path.
+      let path = null, pathWidth, commands;
+      for (let i = 1; i < points.length; i++) {
+        const lineWidth = width(points[i]);
+        if (lineWidth !== pathWidth) {
+          if (path) path.setAttribute('d',commands.join(' '));
+          path = document.createElementNS(svgNS,'path');
+          path.setAttribute('stroke-width',lineWidth);
+          group.append(path);
+          pathWidth = lineWidth;
+          commands = ['M' + position(points[i-1])];
+        }
+        commands.push('L' + position(points[i]));
+      }
+      path.setAttribute('d',commands.join(' '));
+    }
+    view.svg.replaceChildren(group);
+  }
+
+  let redrawSaved = true;
+  function paint() {
+    frame = 0;
+    if (mode === 'read') return;
+    if (redrawSaved) {
+      const active = new Set(strokes);
+      if (gesture?.stroke) active.add(gesture.stroke);
+      for (const stroke of views.keys()) if (!active.has(stroke)) removeView(stroke);
+      for (const stroke of strokes) drawStroke(stroke);
+      redrawSaved = false;
+    }
+    if (gesture?.stroke) drawStroke(gesture.stroke);
+  }
+  function invalidate(full = true) {
+    if (full !== false) redrawSaved = true;
+    if (mode !== 'read' && !frame) frame = requestAnimationFrame(paint);
+  }
+  window.addEventListener('resize', invalidate);
+  article.addEventListener('load', invalidate, true);
+  new ResizeObserver(invalidate).observe(article);
+  new MutationObserver(records => {
+    const fromLesson = r => r.type !== 'childList' ||
+      [...r.addedNodes, ...r.removedNodes].some(node => !node.matches?.('[data-study-ink]'));
+    if (records.some(fromLesson)) invalidate();
+  }).observe(article, {subtree:true, childList:true, attributes:true, characterData:true});
+
+  function distance(point, a, b) {
+    const dx = b[0] - a[0], dy = b[1] - a[1];
+    const t = Math.max(0, Math.min(1, ((point[0] - a[0]) * dx + (point[1] - a[1]) * dy) / (dx * dx + dy * dy || 1)));
+    return Math.hypot(point[0] - a[0] - t * dx, point[1] - a[1] - t * dy);
+  }
+  function hit(a, b, c, d, radius) {
+    const cross = (p, q, r) => (q[0]-p[0])*(r[1]-p[1]) - (q[1]-p[1])*(r[0]-p[0]);
+    return (cross(a,b,c)*cross(a,b,d)<0 && cross(c,d,a)*cross(c,d,b)<0) ||
+      Math.min(distance(a,c,d), distance(b,c,d), distance(c,a,b), distance(d,a,b)) <= radius;
+  }
+  function eraseAt(x, y) {
+    const end = [x, y], start = gesture.previous || end;
+    const remaining = strokes.filter(stroke => {
+      const box = resolve(stroke.key)?.getBoundingClientRect();
+      if (!box?.width || !box.height) return true;
+      let a = screenPoint(stroke.points[0], box);
+      const radius = stroke.tool === 'highlight' ? 14 : 9;
+      for (const point of stroke.points) {
+        const b = screenPoint(point, box);
+        if (hit(start, end, a, b, radius)) return false;
+        a = b;
+      }
+      return true;
+    });
+    if (remaining.length !== strokes.length) strokes = remaining;
+    gesture.previous = end;
+  }
+  function sample(event) {
+    if (!gesture.stroke) eraseAt(event.clientX, event.clientY);
+    else {
+      const box = gesture.element.getBoundingClientRect();
+      if (!box.width || !box.height) return;
+      const points = gesture.stroke.points;
+      const pressure = event.pointerType === 'pen' && event.pressure > 0 ? event.pressure : points[points.length - 1]?.[2] ?? 0.5;
+      const p = [rounded((event.clientX - box.left) / box.width), rounded((event.clientY - box.top) / box.height), Math.round(pressure * 100) / 100];
+      const last = points[points.length - 1];
+      if (last && Math.hypot((p[0]-last[0])*box.width, (p[1]-last[1])*box.height) < 0.18) return;
+      if (gesture.stroke.tool === 'line' && points.length === 2) points[1] = p;
+      else points.push(p);
+    }
+    invalidate(!gesture.stroke);
+  }
+  function finish(cancelled) {
+    if (!gesture) return;
+    const current = gesture;
+    gesture = null;
+    if (cancelled) strokes = current.before;
+    else if (current.stroke?.points.length) strokes = [...strokes, current.stroke];
+    if (strokes !== current.before) {
+      past.push(current.before);
+      if (past.length > 60) past.shift();
+      future = [];
+      onChange();
+    }
+    if (current.id != null && article.hasPointerCapture(current.id)) article.releasePointerCapture(current.id);
+    invalidate();
+  }
+  function begin(node, point, id, erase) {
+    const target = targetAt(node, point.clientY);
+    if (!target) return false;
+    const box = target.element.getBoundingClientRect();
+    if (!box.width || !box.height) return false;
+    gesture = {id, element:target.element, before:strokes, touchId:null,
+      stroke:mode === 'eraser' || erase ? null : {key:target.key, tool:mode, color, thickness, highlightStyle:mode === 'highlight', points:[]}};
+    sample(point);
+    return true;
+  }
+  article.addEventListener('pointerdown', event => {
+    if (mode === 'read' || gesture || event.pointerType === 'touch' || event.target.closest(controls)) return;
+    const erase = event.pointerType === 'pen' && (event.button === 5 || (event.buttons & 32));
+    if (event.button !== 0 && !erase) return;
+    if (!begin(event.target, event, event.pointerId, erase)) return;
+    event.preventDefault();
+    event.stopPropagation();
+    try { article.setPointerCapture(event.pointerId); } catch {}
+  }, true);
+  article.addEventListener('pointermove', event => {
+    if (gesture?.id !== event.pointerId || gesture.touchId !== null) return;
+    event.preventDefault();
+    event.stopPropagation();
+    for (const point of event.getCoalescedEvents?.() || []) sample(point);
+    sample(event);
+  }, true);
+  article.addEventListener('pointerup', event => {
+    if (gesture?.id !== event.pointerId || gesture.touchId !== null) return;
+    event.preventDefault();
+    event.stopPropagation();
+    sample(event);
+    finish(false);
+  }, true);
+  for (const name of ['pointercancel','lostpointercapture']) {
+    article.addEventListener(name, event => {
+      if (gesture?.id === event.pointerId && gesture.touchId === null) finish(false);
+    });
+  }
+  // On iPad the stylus Touch stream can outlive pointer capture. Once it
+  // arrives it owns this contact, so both event families never commit twice.
+  function stylusInput(event) {
+    if (mode === 'read' || event.target.closest(controls)) return;
+    const touch = Array.from(event.changedTouches).find(t => t.touchType === 'stylus');
+    if (!touch) {
+      // Leave ordinary finger swipes to Safari, including momentum scrolling.
+      if (gesture && event.cancelable) event.preventDefault();
+      return;
+    }
+    if (event.cancelable) event.preventDefault();
+    const point = {clientX:touch.clientX, clientY:touch.clientY, pressure:touch.force, pointerType:'pen'};
+    if (event.type === 'touchstart' && gesture?.touchId != null && gesture.touchId !== touch.identifier)
+      finish(false);
+    if (!gesture) {
+      if (event.type !== 'touchstart' && event.type !== 'touchmove') return;
+      if (!begin(touch.target || event.target, point, null, false)) return;
+    }
+    if (gesture.touchId !== null && gesture.touchId !== touch.identifier) return;
+    gesture.touchId = touch.identifier;
+    if (event.type !== 'touchcancel') sample(point);
+    if (event.type === 'touchend' || event.type === 'touchcancel') finish(false);
+  }
+  for (const name of ['touchstart','touchmove','touchend','touchcancel'])
+    article.addEventListener(name, stylusInput, {capture:true, passive:false});
+  for (const name of ['click','dragstart','selectstart','contextmenu']) {
+    article.addEventListener(name, event => {
+      if (mode === 'read' || event.target.closest(controls)) return;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+    }, true);
+  }
+
+  return {
+    flush() { finish(false); },
+    locate() {
+      const stroke = strokes[strokes.length - 1];
+      if (!stroke) return;
+      const el = resolve(stroke.key);
+      if (!el) return;
+      const paper = el.closest('.sx-paper');
+      if (paper && el.hidden) paper.querySelector('button').click();
+      for (let n = el.parentElement; n && n !== article; n = n.parentElement)
+        if (n.tagName === 'DETAILS') n.open = true;
+      const b = el.getBoundingClientRect();
+      window.scrollBy({top:b.top + b.height * stroke.points[0][1] - innerHeight / 2, behavior:'instant'});
+      invalidate();
+    },
+    setTool(name) {
+      finish(false);
+      mode = name;
+      if (mode === 'read') for (const stroke of views.keys()) removeView(stroke);
+      article.style.cursor = mode === 'read' ? '' : 'crosshair';
+      invalidate();
+    },
+    setThickness(value) { thickness = value; },
+    setColor(value) { color = value; },
+    getHistory() { return {undo:!!past.length, redo:!!future.length}; },
+    undo() {
+      finish(false);
+      if (!past.length) return;
+      future.push(strokes);
+      strokes = past.pop();
+      invalidate();
+      onChange();
+    },
+    redo() {
+      finish(false);
+      if (!future.length) return;
+      past.push(strokes);
+      strokes = future.pop();
+      invalidate();
+      onChange();
+    },
+    getStrokes() { return strokes; },
+    restore(saved) {
+      finish(true);
+      if (!Array.isArray(saved)) return;
+      strokes = saved.filter(s => s && typeof s.key === 'string' && s.key.length < 1024 &&
+        ['pen','line','highlight'].includes(s.tool) && typeof s.color === 'string' &&
+        Array.isArray(s.points) && s.points.length && s.points.every(p =>
+          Array.isArray(p) && p.length === 3 && p.every(Number.isFinite) && p[2] >= 0 && p[2] <= 1));
+      past = [];
+      future = [];
+      invalidate();
+    }
+  };
+}
+
+
+function createStudyPaper(article, onChange) {
+  const papers = new Map();
+  const checklist = [...article.querySelectorAll('input.review, input.reviewCheck, input.rev')];
+  const headingSelector = 'h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]';
+  const questionSelector = 'fieldset,.calcrow,.question,.exercise,.checkrow,div.q,li.q,.quizrow,.quiz-row,.quizline,.quiz > details';
+  const textOf = node => node?.textContent.replace(/\s+/g, ' ').trim() || '';
+  let chapter = {id: 'start', title: ''};
+  let number = 0;
+
+  function apply(paper, open, format) {
+    paper.toggle.setAttribute('aria-expanded', String(open));
+    paper.toggle.textContent = open ? '收起草稿纸' : '展开草稿纸';
+    paper.surface.hidden = !open;
+    paper.format.hidden = !open;
+    paper.format.value = format;
+    paper.surface.dataset.format = format;
+  }
+
+  const items = [...article.querySelectorAll(headingSelector + ',' + questionSelector)];
+  // Some lessons use a single quiz that replaces its question on every turn.
+  // Put its paper outside the replaceable content.
+  if (!items.some(element => element.matches(questionSelector))) {
+    const next = [...article.querySelectorAll('button')].find(button => button.textContent.includes('下一题'));
+    const quiz = next?.closest('.widget,.visual,.interactive') || article.lastElementChild;
+    if (quiz) items.push(quiz);
+  }
+  for (const element of items) {
+    if (element.matches(headingSelector)) {
+      chapter = {id: element.id, title: textOf(element)};
+      number = 0;
+      continue;
+    }
+    if (element.querySelector(questionSelector)) continue;
+    if (element.matches('.checkrow') && !element.querySelector('details')) continue;
+    number += 1;
+    const key = 'paper-' + chapter.id + '-' + number;
+    const title = textOf(element.querySelector('legend,p,label')) || chapter.title + ' · 第' + number + '题';
+    const wrap = document.createElement('div');
+    wrap.className = 'sx-paper';
+    const controls = document.createElement('div');
+    controls.className = 'sx-paper-controls';
+    controls.setAttribute('data-ink-control', '');
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.setAttribute('aria-controls', 'sx-' + key);
+    const format = document.createElement('select');
+    format.setAttribute('aria-label', '草稿纸样式');
+    format.append(new Option('方格纸', 'grid'), new Option('空白纸', 'plain'));
+    const surface = document.createElement('div');
+    surface.id = 'sx-' + key;
+    surface.className = 'sx-paper-surface';
+    surface.dataset.scratchKey = key;
+    surface.setAttribute('role', 'group');
+    surface.setAttribute('aria-label', '第' + number + '题草稿纸');
+    controls.append(toggle, format);
+    wrap.append(controls, surface);
+    element.after(wrap);
+    const paper = {key, chapter, title, element, toggle, format, surface};
+    papers.set(key, paper);
+    apply(paper, false, 'grid');
+    toggle.addEventListener('click', () => {
+      apply(paper, surface.hidden, format.value);
+      onChange();
+    });
+    format.addEventListener('change', () => {
+      apply(paper, true, format.value);
+      onChange();
+    });
+  }
+
+  function getState() {
+    const state = {};
+    for (const paper of papers.values()) {
+      if (!paper.surface.hidden || paper.format.value !== 'grid') {
+        state[paper.key] = {open: !paper.surface.hidden, format: paper.format.value};
+      }
+    }
+    return state;
+  }
+
+  function restore(state) {
+    for (const paper of papers.values()) {
+      const value = state?.[paper.key];
+      apply(paper, value?.open === true, value?.format === 'plain' ? 'plain' : 'grid');
+    }
+  }
+
+  function getExercises() {
+    const questions = [];
+    for (const {key, chapter, title, element} of papers.values()) {
+      const entry = {key, chapter: chapter.title, title};
+      const input = element.querySelector('input');
+      if (input) {
+        entry.answer = input.type === 'radio'
+          ? textOf(element.querySelector('input:checked')?.closest('label'))
+          : input.value.trim();
+        entry.answered = entry.answer !== '';
+      }
+      const feedback = element.querySelector('.feedback');
+      if (feedback && !feedback.hidden && textOf(feedback)) entry.feedback = textOf(feedback);
+      const references = [...element.querySelectorAll('details')];
+      if (references.length) {
+        entry.referenceOpen = references.some(detail => detail.open);
+        entry.openReferences = references.filter(detail => detail.open).map(detail => textOf(detail.querySelector('summary')));
+      }
+      questions.push(entry);
+    }
+    return {questions, checklist: checklist.map(input => ({
+      id: input.id, title: textOf(input.closest('label')), checked: input.checked
+    }))};
+  }
+
+  return {getState, restore, getExercises};
+}
+
+
+const article = document.querySelector('main article, article main') || document.querySelector('main, article');
+article.dataset.sxContent = '';
+const courseId = document.currentScript.dataset.course;
+const courseName = document.title;
+const storageKey = 'sx4-study-v1-' + courseId;
+const bar = document.createElement('div');
+bar.dataset.sxToolbar = '';
+bar.setAttribute('role', 'group');
+bar.setAttribute('aria-label', '学习工具');
+bar.innerHTML = `
+  <div class="sx-group"><a class="sx-index" href="../index.html">课程索引</a></div>
+  <div class="sx-group" role="group" aria-label="学习模式">
+    <button data-tool="read">阅读</button><button data-tool="pen">手写</button><button data-tool="highlight">荧光笔</button><button data-tool="line">直线</button><button data-tool="eraser">橡皮</button>
+  </div>
+  <div class="sx-group">
+    <div class="sx-colors"><button class="sx-current-color" aria-expanded="false" aria-label="画笔颜色"><i class="sx-swatch"></i>笔色 / 粗细</button><div class="sx-palette" role="group" aria-label="画笔颜色" hidden></div></div>
+    <button data-cmd="undo">撤销</button><button data-cmd="redo">重做</button>
+  </div>
+  <div class="sx-group"><button data-cmd="locate" hidden title="显示最近一笔的位置"></button><button data-cmd="save">保存</button><button data-cmd="export">导出记录</button></div>`;
+document.body.prepend(bar);
+const toast = document.createElement('div');
+toast.className = 'sx-toast';
+toast.setAttribute('role', 'status');
+toast.hidden = true;
+document.body.append(toast);
+let toastTimer;
+function notice(text, persist = false) {
+  clearTimeout(toastTimer);
+  toast.textContent = text;
+  toast.hidden = false;
+  if (!persist) toastTimer = setTimeout(() => { toast.hidden = true; }, 2400);
+}
+
+let dirty = false;
+let writeTimer;
+let lastStored = null;
+const paper = createStudyPaper(article, changed);
+const ink = createInk(article, changed);
+const button = name => bar.querySelector('[data-cmd="' + name + '"]');
+let tool = 'read';
+function syncHistory() {
+  const history = ink.getHistory();
+  const n = ink.getStrokes().length;
+  button('locate').hidden = !n;
+  button('locate').textContent = '定位笔迹 (' + n + ')';
+  button('undo').disabled = tool === 'read' || !history.undo;
+  button('redo').disabled = tool === 'read' || !history.redo;
+}
+function changed() {
+  dirty = true;
+  syncHistory();
+  clearTimeout(writeTimer);
+  writeTimer = setTimeout(() => save(false), 350);
+}
+function snapshot() {
+  return {version:1, course:courseId, savedAt:new Date().toISOString(),
+    strokes:ink.getStrokes(), paper:paper.getState()};
+}
+function save(manual) {
+  if (manual) ink.flush();
+  clearTimeout(writeTimer);
+  if (!dirty && !manual) return;
+  try {
+    if (localStorage.getItem(storageKey) !== lastStored) {
+      notice('此课件在另一页面有新记录。请先导出本页记录。', true);
+      return;
+    }
+    const serialized = JSON.stringify(snapshot());
+    localStorage.setItem(storageKey, serialized);
+    if (manual && localStorage.getItem(storageKey) !== serialized) throw new Error('Save verification failed');
+    lastStored = serialized;
+    dirty = false;
+    if (manual) notice('已保存 ' + ink.getStrokes().length + ' 笔及草稿');
+  } catch {
+    notice('此浏览器未能保存批注，请用「导出记录」备份。', true);
+  }
+}
+function loadRecord(raw) {
+  if (raw) {
+    const record = JSON.parse(raw);
+    if (record.version !== 1 || record.course !== courseId || !Array.isArray(record.strokes))
+      throw new Error('Invalid course record');
+    paper.restore(record.paper);
+    ink.restore(record.strokes);
+  }
+  lastStored = raw;
+  dirty = false;
+  clearTimeout(writeTimer);
+}
+try { loadRecord(localStorage.getItem(storageKey)); }
+catch { notice('无法读取本地批注，可用「导出记录」保存本次学习。', true); }
+window.addEventListener('storage', event => {
+  if (event.key !== storageKey || dirty || !event.newValue) return;
+  try { loadRecord(event.newValue); syncHistory(); } catch { notice('其他页面的批注读取失败'); }
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden') finishSession();
+});
+function finishSession() { ink.flush(); save(false); }
+window.addEventListener('pagehide', finishSession);
+
+const picker = bar.querySelector('.sx-current-color');
+const palette = bar.querySelector('.sx-palette');
+const colors = [['蓝色','#224e96'], ['红色','#bb352d'], ['墨色','#21323d'], ['绿色','#257347']];
+const widths = [['细',0.6], ['标准',1], ['粗',1.8]];
+const highlightColors = [['黄色','#ffc824'], ['粉色','#ef75a4'], ['绿色','#55bd71'], ['蓝色','#55a4e3']];
+let highlightColor = highlightColors[0][1], highlightWidth = 1;
+let brushColor = colors[0][1], brushWidth = 1;
+try {
+  const saved = JSON.parse(localStorage.getItem('sx4-brush') || '{}');
+  if (colors.some(([,value]) => value === saved.color)) brushColor = saved.color;
+  if (widths.some(([,value]) => value === saved.width)) brushWidth = saved.width;
+} catch {}
+try {
+  const saved = JSON.parse(localStorage.getItem('sx4-highlighter') || '{}');
+  if (highlightColors.some(([,value]) => value === saved.color)) highlightColor = saved.color;
+  if (widths.some(([,value]) => value === saved.width)) highlightWidth = saved.width;
+} catch {}
+function applyBrush(remember) {
+  const highlighting = tool === 'highlight';
+  const selectedColor = highlighting ? highlightColor : brushColor;
+  const selectedWidth = highlighting ? highlightWidth : brushWidth;
+  const choices = highlighting ? highlightColors : colors;
+  ink.setColor(selectedColor);
+  ink.setThickness(selectedWidth);
+  picker.style.setProperty('--swatch', selectedColor);
+  palette.style.setProperty('--swatch', selectedColor);
+  palette.style.setProperty('--sample-width', (highlighting ? 10 * selectedWidth : 2.8 * selectedWidth) + 'px');
+  palette.style.setProperty('--sample-opacity', highlighting ? '0.45' : '1');
+  const colorName = choices.find(([,value]) => value === selectedColor)[0];
+  const widthName = widths.find(([,value]) => value === selectedWidth)[0];
+  picker.setAttribute('aria-label',(highlighting ? '荧光笔' : '画笔') + '颜色和粗细，当前' + colorName + '、' + widthName);
+  for (const b of palette.querySelectorAll('[data-color]')) {
+    const visible = b.dataset.palette === (highlighting ? 'highlight' : 'pen');
+    b.hidden = !visible;
+    b.setAttribute('aria-pressed', String(visible && b.dataset.color === selectedColor));
+  }
+  for (const b of palette.querySelectorAll('[data-width]'))
+    b.setAttribute('aria-pressed', String(Number(b.dataset.width) === selectedWidth));
+  if (remember) {
+    try { localStorage.setItem(highlighting ? 'sx4-highlighter' : 'sx4-brush', JSON.stringify({color:selectedColor,width:selectedWidth})); } catch {}
+  }
+}
+function closePalette() {
+  palette.hidden = true;
+  picker.setAttribute('aria-expanded','false');
+}
+for (const [paletteName, options] of [['pen', colors], ['highlight', highlightColors]]) {
+  for (const [name,color] of options) {
+    const swatch = document.createElement('button');
+    swatch.dataset.color = color;
+    swatch.dataset.palette = paletteName;
+    swatch.title = name;
+    swatch.setAttribute('aria-label', name);
+    swatch.style.setProperty('--swatch',color);
+    swatch.innerHTML = '<i class="sx-swatch"></i>';
+    swatch.onclick = () => {
+      if (paletteName === 'highlight') highlightColor = color;
+      else brushColor = color;
+      applyBrush(true);
+    };
+    palette.append(swatch);
+  }
+}
+const widthRow = document.createElement('div');
+widthRow.className = 'sx-widths';
+for (const [label, width] of widths) {
+  const option = document.createElement('button');
+  option.textContent = label;
+  option.dataset.width = width;
+  option.onclick = () => {
+    if (tool === 'highlight') highlightWidth = width;
+    else brushWidth = width;
+    applyBrush(true);
+  };
+  widthRow.append(option);
+}
+const previewLine = document.createElement('div');
+previewLine.className = 'sx-preview-line';
+previewLine.setAttribute('aria-hidden','true');
+palette.append(widthRow, previewLine);
+picker.onclick = () => {
+  palette.hidden = !palette.hidden;
+  picker.setAttribute('aria-expanded', String(!palette.hidden));
+  if (!palette.hidden) {
+    const rect = picker.getBoundingClientRect();
+    palette.style.left = Math.max(6, Math.min(rect.left, innerWidth - palette.offsetWidth - 6)) + 'px';
+    palette.style.bottom = (innerHeight - rect.top + 5) + 'px';
+  }
+};
+document.addEventListener('pointerdown', event => {
+  if (!palette.hidden && !event.target.closest('.sx-colors')) closePalette();
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && !palette.hidden) { closePalette(); picker.focus(); }
+});
+function selectTool(name) {
+  closePalette();
+  tool = name;
+  document.body.classList.toggle('sx-writing', name !== 'read');
+  ink.setTool(name);
+  picker.disabled = !['pen','line','highlight'].includes(name);
+  applyBrush(false);
+  for (const option of bar.querySelectorAll('[data-tool]'))
+    option.setAttribute('aria-pressed', String(option.dataset.tool === name));
+  syncHistory();
+}
+const entry = document.createElement('button');
+entry.type = 'button';
+entry.setAttribute('data-ink-control', '');
+entry.textContent = '✎ 开始手写';
+entry.style.cssText = 'display:inline-block;padding:10px 18px;margin:8px 0;color:white;background:#2358a4;border:0;border-radius:8px;font:600 16px system-ui;cursor:pointer';
+entry.onclick = () => { selectTool('pen'); notice('已开启手写，用 Apple Pencil 在正文上书写'); };
+const title = article.querySelector('h1,h2');
+if (title) title.after(entry);
+bar.querySelectorAll('[data-tool]').forEach(option => {
+  if (option.dataset.tool === 'eraser') option.title = '切换橡皮，再点一次回到手写';
+  option.onclick = () => selectTool(tool === 'eraser' && option.dataset.tool === 'eraser' ? 'pen' : option.dataset.tool);
+});
+button('undo').onclick = () => { ink.undo(); syncHistory(); };
+button('redo').onclick = () => { ink.redo(); syncHistory(); };
+button('save').onclick = () => save(true);
+button('export').onclick = () => {
+  const record = {...snapshot(), title:courseName, exercises:paper.getExercises()};
+  const blob = new Blob([JSON.stringify(record,null,2)],{type:'application/json;charset=utf-8'});
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = '英语学习-' + courseId + '-学习记录-' + record.savedAt.slice(0,10) + '.json';
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url),60000);
+  notice('已生成含笔迹和练习情况的学习记录');
+};
+
+function fit() {
+  document.documentElement.style.setProperty('--sx-bar-height', bar.offsetHeight + 'px');
+  closePalette();
+}
+document.documentElement.classList.add('sx-ready');
+applyBrush(false);
+selectTool(ink.getStrokes().length ? 'pen' : 'read');
+button('locate').onclick = () => { selectTool('pen'); ink.locate(); };
+fit();
+window.addEventListener('resize',fit);
+if ('ResizeObserver' in window) new ResizeObserver(fit).observe(bar);
+
+})();
+</script></body></html>
